@@ -70,7 +70,7 @@ Layer 1 is the everyday reality experienced by citizens, spacers, and operatives
 * **The Draco Fusion Drive (35–39 AA)**: Stormdrinker shared bio-fusion principles with the SRC $\rightarrow$ first interplanetary flight of the *Birdy*. Cloudspire founded in 45 AA beneath his perch.
 
 ### 2. The 10 Lineages & Ideological Divide
-* **Founding Templates**: **Human**, **Craggen** (stout, mineral skin, crystalline eyes), **Naga** (reptilian, crests), **Sylvan** (muscular, manes, tusks, chlorophyllic skin).
+* **Founding Templates**: **Human**, **Craggen** (stout, mineral skin, crystalline eyes), **Naga** (reptilian, crests), **Sylvan** (tall, green-elf features, pointed ears, leafy manes, chlorophyllic skin — no tusks; tusks belong only to Trolls/Orks).
 * **Integrationist Hybrids**: **Drakeling** (Human/Naga), **Elf** (Human/Sylvan), **Gnome** (Human/Craggen), **Dwarf** (Craggen/Sylvan), **Kobold** (Craggen/Naga), **Troll** (Sylvan/Naga).
 * **Integrationism vs. Preservationism**: Integrationism embraces cultural and genetic blending at Crossroads and Cloudspire. Preservationism is driven by filial reverence—the vow to keep ancestral bloodlines and cultures pure to honor dead homeworlds.
 

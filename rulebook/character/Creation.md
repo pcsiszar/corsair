@@ -68,7 +68,7 @@ Choose a race for your character. Your race represents your character's biologic
     - Gain **+2 points** distributed between **Finesse** and **Knowledge** (+2/+0, +1/+1, or +0/+2).
 - **Naga:** *Cold-blooded, bipedal reptilians adorned with vibrant, decorative cranial crests.*
     - Gain **+2 points** distributed between **Agility** and **Instinct** (+2/+0, +1/+1, or +0/+2).
-- **Sylvan:** *Imposing, powerful humanoids marked by majestic manes, tusks, and chlorophyllic skin.*
+- **Sylvan:** *Imposing, powerful humanoids marked by majestic manes, pointed ears, and chlorophyllic skin.*
     - Gain **+2 points** distributed between **Strength** and **Presence** (+2/+0, +1/+1, or +0/+2).
 - **Drakeling:** *Nimble, scaly humanoids bearing swept horns and expressive, serpentine tails.*
     - Gain **+2 XP** (for a total of 8 starting XP), plus **+1 Agility** or **+1 Instinct**.
