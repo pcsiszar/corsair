@@ -6,10 +6,10 @@ A collection of standalone short stories capturing the lived experience, cosmic 
 
 ### Anthology
 
-1. **[A Point of Order on the Twenty-Seventh Hour](A_Point_of_Order_on_the_Twenty-Seventh_Hour.md)**
+1. **[Municipal Roadblock](Municipal_Roadblock.md)**
    * *Location:* Crossroads Council Hall, Landfall (The Fume Cluster)
    * *Featuring:* Speaker Jesse Haddon, Councilwoman Vaelith, Brom of the Stone-Carvers, Magistrate Ssisera, Goldheart the void dragon, and an apologetic Corsair cell.
-   * *Synopsis:* On an ordinary afternoon in Crossroads, the municipal council debates a laundry-sooting shuttle tax while a celestial eclipse looms—until a runaway scrap-runner crashes through the stained-glass ceiling clutching stolen alien tech, with two breathless Corsairs dropping in hot on his heels.
+   * *Synopsis:* On an ordinary afternoon in Crossroads on Landfall, the municipal council fiercely debates funding a new commuter rail line out to the industrial outskirts while a celestial eclipse looms—until a fleeing fugitive crashes through the stained-glass ceiling and tries to take the Speaker hostage, with two breathless Corsairs dropping in hot on his heels.
 
 2. **[The Mathematics of the Great Tithe](The_Mathematics_of_the_Great_Tithe.md)**
    * *Location:* Cargo hold of the *Rust-Weevil*, burning towards The Hoard across the Wanabo DMZ

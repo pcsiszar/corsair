@@ -33,7 +33,7 @@
         - [Sustained Effects](#sustained-effects)
         - [Success Effects](#success-effects)
         - [Removing Effects](#removing-effects)
-- *Interlude: [A Point of Order on the Twenty-Seventh Hour](stories/A_Point_of_Order_on_the_Twenty-Seventh_Hour.md)*
+- *Interlude: [Municipal Roadblock](stories/Municipal_Roadblock.md)*
 - [Part II: Character Creation & Classes](#part-ii-character-creation--classes)
     - [Player Characters](character/Player_Characters.md)
         - [Character Creation](character/Creation.md) ([Character Sheet](character/Character_Sheet.html) · [Crew Sheet](character/Crew_Sheet.html))
@@ -491,13 +491,13 @@ A Sustained Blocker is removed as soon as an action it was meant to block is suc
 
 ---
 
-## Interlude: A Point of Order on the Twenty-Seventh Hour
+## Interlude: Municipal Roadblock
 
 > *"The council hall had survived orbital bombardments, three separate regime changes, and seventy years of corrosive acid fog from the lower geysers, but it had never encountered a runaway scrap-runner at terminal velocity."*
 
-On an ordinary afternoon in Crossroads on Landfall, the municipal council debates a laundry-sooting shuttle tax while a celestial eclipse looms—until a runaway scrap-runner crashes through the stained-glass ceiling clutching stolen alien tech, with two breathless Corsairs dropping in hot on his heels.
+On an ordinary afternoon in Crossroads on Landfall, the municipal council fiercely debates funding a new commuter rail line out to the industrial outskirts while a celestial eclipse looms—until a fleeing fugitive crashes through the stained-glass ceiling and tries to take the Speaker hostage, with two breathless Corsairs dropping in hot on his heels.
 
-Read the story: **[A Point of Order on the Twenty-Seventh Hour](stories/A_Point_of_Order_on_the_Twenty-Seventh_Hour.md)**
+Read the story: **[Municipal Roadblock](stories/Municipal_Roadblock.md)**
 
 ---
 

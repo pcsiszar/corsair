@@ -1022,7 +1022,7 @@ sbGuideCol1.addText("•  Scenes, Pacing & Action Points: Zooming between Day-to
 sbGuideCol1.addParagraphBreak();
 sbGuideCol1.addText("•  Effects: Activating dynamic tactical opportunities by sacrificing Hits on Action Rolls (Chain, Upgrade/Downgrade, Blocker) and Success Rolls (Crit, Push).");
 sbGuideCol1.addParagraphBreak();
-sbGuideCol1.addText("•  Interlude: A Point of Order on the Twenty-Seventh Hour.");
+sbGuideCol1.addText("•  Interlude: Municipal Roadblock.");
 sbGuideCol1.addParagraphBreak();
 
 // Part II: Character Creation & Classes (H3 with 70 pt spaceBefore!)

@@ -8,10 +8,10 @@ To understand the great powers that divide the heavens—the battle fleets, the 
 
 ---
 
-> ### A Point of Order on the Twenty-Seventh Hour
-> For a narrative introduction to how these forces collide on an ordinary afternoon in Crossroads—featuring Speaker Jesse Haddon, council squabbles over laundry, a runaway scrap-runner, an apologetic Corsair cell, and Goldheart the void dragon—see the short story:
+> ### Municipal Roadblock
+> For a narrative introduction to how these forces collide on an ordinary afternoon in Crossroads—featuring Speaker Jesse Haddon, council squabbles over a new commuter rail line, a fleeing fugitive, an apologetic Corsair cell, and Goldheart the void dragon—see the short story:
 > 
-> 📖 **[A Point of Order on the Twenty-Seventh Hour](../../stories/A_Point_of_Order_on_the_Twenty-Seventh_Hour.md)**
+> 📖 **[Municipal Roadblock](../../stories/Municipal_Roadblock.md)**
 
 ---
 

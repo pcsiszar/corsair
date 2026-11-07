@@ -86,7 +86,7 @@ The fundamental mechanics that power every test, decision, and scene in the game
 * **[Core Mechanics](Rulebook.md#core-mechanics):** The foundational rules of Attributes, Attribute Pairs, Simple Tests (binary success), Success Tests (degree of achievement), Complex Tests (action + quality), Upgrades & Downgrades, [Contests](core/Contest.md), [Gambits](core/Gambit.md), and [Teamwork](core/Teamwork.md).
 * **[Scenes, Pacing & Action Points](Rulebook.md#scenes-pacing-and-action):** Zooming between Day-to-Day shifts and high-stakes Moment-to-Moment rounds, the 3 Action Point economy, turn swaps, teamwork actions, and delayed actions.
 * **[Effects](Rulebook.md#effects):** Activating dynamic tactical opportunities by sacrificing Hits on Action Rolls (Chain, Upgrade/Downgrade, Blocker) and Success Rolls (Crit, Push).
-* **Interlude:** *[A Point of Order on the Twenty-Seventh Hour](stories/A_Point_of_Order_on_the_Twenty-Seventh_Hour.md)*
+* **Interlude:** *[Municipal Roadblock](stories/Municipal_Roadblock.md)*
 
 ### [Part II: Character Creation & Classes](character/Player_Characters.md)
 Everything you need to conceive, build, and advance your Corsair operative.
