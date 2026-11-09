@@ -87,3 +87,7 @@ This pair showcases the extreme effects of gravitational tidal friction on plane
   the outer hemisphere is a frozen wasteland, while the Inner Face features a single, geothermally maintained circular
   ocean. This coastal ring is the only habitable region, pinned between the encroaching glacial walls and the
   tidal-warmed sea.
+
+---
+
+*(For the broader macro-engineering of the Sphere and the neighboring clusters, see [Locations Archive](README.md), [The Sphere: Macro-Engineering](Sphere.md), [The X'ara Cluster](X'ara.md), and [The Wanabo Cluster](Wanabo.md).)*

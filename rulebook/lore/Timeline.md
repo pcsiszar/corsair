@@ -185,15 +185,15 @@ To prevent conflict and establish a diplomatic buffer between the civilizations,
 
 #### 455 AA — Expansion into Wanabo
 
-Pushing outward along the Middle Ring of the Sphere, Newcomer prospectors and corporate pioneers reached the third gas giant: **Wanabo**. The moon of **Kazahn** became an unregulated frontier of subterranean boomtowns, black markets, and outlaw claims, while neighboring **Karak** remained a perilous wilderness.
+Pushing outward along the Middle Ring of the Sphere, Newcomer pioneers reached the third gas giant: **Wanabo**. Colonists established their first peaceful agrarian settlement on the temperate moon of **Homestead**, while on the primary moon of **Karmine**—a world of three-kilometer-deep red sandstone canyons and boiling geothermal geyser basins—the cliffside settlement of **Brimstone** rapidly grew into an unregulated frontier of black markets, steam-powered drydocks, and outlaw claims. Soon after, seismic surveys revealed that Karmine's sister moon **Deadlock** harbored the densest concentration of intact subterranean Precursor Vaults in the known Sphere.
 
 #### 465 AA — First Contact with the Orkish Empire
 
-In the void beyond Wanabo, Newcomer explorers encountered the armored battle-cruisers of the **Orkish Empire**. The Orks emerged as a fiercely militaristic, conquest-driven warrior civilization hailing from the outer void. Governed by a brutal martial hierarchy of Supreme Warlords, their doctrine held that strength of arms was the only legitimate arbiter of galactic sovereignty.
+In the void beyond Wanabo, Newcomer explorers encountered the armored battle-cruisers of the **Orkish Empire** hailing from the outer **Vrakka** cluster. The Orks emerged as a fiercely militaristic, conquest-driven warrior civilization. Governed by a brutal martial hierarchy under **Emperor Vrakketh**, their doctrine held that strength of arms was the only legitimate arbiter of galactic sovereignty.
 
 #### 485–505 AA — The Great Frontier War
 
-Tensions over Wanabo’s rich helium-3 fields boiled over into a grinding, 20-year interstellar war. The Flotilla's disciplined kinetic doctrine clashed with the massive, armored ram-prows and overwhelming assault doctrine of the Orkish Warlords. Decisive battles across the trenches of Kazahn and the orbital corridors of Wanabo ground both militaries down to near-exhaustion.
+Tensions over Wanabo’s rich helium-3 fields and the priceless Precursor repositories beneath **Deadlock** boiled over into a grinding, 20-year interstellar war. The Flotilla's disciplined kinetic doctrine clashed with the massive, armored ram-prows and overwhelming assault doctrine of the Orkish Warlords. Decisive battles across the cratered trenches of Deadlock—where relentless orbital bombardment cracked the planetary bedrock open into the underlying Vaults—and the orbital corridors of Wanabo ground both militaries down to near-exhaustion.
 
 #### 508 AA — The Evergaol Incursion & The Great Last Stand
 
@@ -205,7 +205,7 @@ The burning *Evergaol* crashed violently into the surface of Landfall, gouging a
 
 #### 509 AA — The Great Truce
 
-Horrified by the dreadnought's destructive power and hollowed out by wartime casualties, the Flotilla Admiralty and the Orkish Empire signed **the Great Truce**. The treaty established an uneasy, heavily militarized border across Wanabo, with both sides retreating to rebuild.
+Horrified by the dreadnought's destructive power and hollowed out by wartime casualties, the Flotilla Admiralty and the Orkish Empire signed **the Great Truce** (*The Truce of Iron and Ash*). The treaty declared the entire Wanabo six-moon cluster a demilitarized buffer zone: **Deadlock** was sealed under a mutual exclusion quarantine forbidding either superpower from touching its breached Vaults; the industrial forge-moon of **Anvil** was placed under the **Iron-Share Consortium** (an independent corporate governance with a majority Orkish executive board and Flotilla-nominated minority auditors); the trailing moons of **Greenhome** (home to the indigenous feline **Kasha** and their protective Precursor Shard, **The Recluse**) and Blight-corrupted **Tartarus Luna** were locked under strict non-interference and bio-hazard quarantines; and neighboring **Karmine** was left to flourish as a lawless free-port under the shadow rule of the spymaster **Cinder**.
 
 #### 518 AA — The Present Day: The New Wave of Corsairs
 

@@ -5,7 +5,7 @@
 | JURISDICTION: NEIGHBORING STAR SYSTEMS, DEMILITARIZED ZONES, & QUARANTINED MOONS  |
 | AUTHORITY: THE SACRED VIGIL, IMPERIAL DECREES, THE GREAT TITHE, & FLOTILLA TREATIES|
 | PRIMARY POWERS: THE ANCESTRALS OF X'ARA, THE ORKISH EMPIRE, THE SCAVENGER CLANS,   |
-|                 THE LITHARI OF KARST                                              |
+|                 THE LITHARI OF KARST, THE KASHA OF GREENHOME                      |
 +-----------------------------------------------------------------------------------+
 ```
 
@@ -69,11 +69,11 @@ Vrakketh is a legendary, terrifying figure across the Wanabo frontier. A towerin
 Beneath the Emperor, Clan Warlords command regional battle fleets and planetary garrisons across the outer rim, competing fiercely for his favor. Imperial law is brief, absolute, and executed on the spot: treason, cowardice, and insubordination carry the mandatory penalty of public execution; disputes between officers are settled in ritual melee combat before their assembled troops.
 
 ### Territory & Military Doctrine
-The Empire holds sovereign dominion over the outer systems beyond Wanabo, maintaining heavily fortified garrisons across the scarred frontier moons of **Kazahn** and **Karak**.
+The Empire holds sovereign dominion over the **Vrakka** cluster (known to Newcomer spacers as *The Iron Ring*) beyond the western edge of Wanabo. Inside the demilitarized Wanabo buffer itself, Orkish industrial clans hold the fifty-one-percent majority stake in the **Iron-Share Consortium** governing the bleak industrial forge-moon of **Anvil** alongside Flotilla-nominated minority auditors, while rogue Orkish Free-Companies pack the cliffside tiers of **Karmine**.
 
 * **The Iron Rams:** Orkish naval doctrine rejects delicate, long-range skirmishing. Their warships—colossal, heavy-displacement battlecruisers encased in meters of crude rolled-steel armor—are built around massive, solid-tungsten **Forward Ram-Prows**. In combat, Ork captains burn their oversized fusion drives directly toward the enemy at maximum acceleration, absorbing point-blank kinetic fire before literally ramming through the opponent's hull, followed immediately by dozens of armored **Boarding Torpedoes** that vomit squads of howling, heavy-armored shock troopers into the enemy ship's corridors.
-* **Bipedal Combat Walkers:** On planetary surfaces, the Orks deploy heavy two-legged battlemechs—armored, diesel-fusion walking fortresses equipped with pneumatic siege hammers and heavy rotary autocannons that pulverized Flotilla trench lines during the war.
-* **The Wanabo Demilitarized Zone:** A tense, heavily mined buffer sector negotiated ten years ago under the Great Truce, separating Newcomer and Orkish space, patrolled by nervous pickets from both sides.
+* **Bipedal Combat Walkers:** On planetary surfaces, the Orks deploy heavy two-legged battlemechs—armored, diesel-fusion walking fortresses equipped with pneumatic siege hammers and heavy rotary autocannons that pulverized Flotilla trench lines across **Deadlock** during the war.
+* **The Wanabo Demilitarized Zone & The Deadlock Interdiction:** Under the Great Truce of 509 AA, the entire six-moon Wanabo cluster was declared an unclaimed neutral buffer zone, with the war-shattered Vault moon of **Deadlock** sealed under a strict mutual exclusion quarantine. While regular imperial legions cannot legally enter Wanabo, veterans and mercenary cohorts pack the cliffside tiers of **Brimstone** on neighboring **Karmine**, staging illicit salvage runs across the binary gap.
 
 ### Relationship with Corsairs
 Formally, the Orkish Empire is bound to the Flotilla by **the Great Truce (509 AA)**—signed by Emperor Vrakketh and the Flotilla Admiralty after the apocalyptic crash of the *Evergaol*, where Orkish heavy rams and Flotilla battlecruisers were forced into a desperate battlefield alliance alongside Goldheart and Stormdrinker to drag the ancient dreadnought down. 
@@ -116,32 +116,34 @@ Yet, veteran Corsairs know that Scavs can occasionally be bargained with. Scavs 
 
 ---
 
-## 4. The Lithari of Karst
+## 4. The Protected Indigenous Peoples: The Lithari & The Kasha
 
-### Civil Profile & The Primitive Cradle
-While the Ancestrals, Orks, and Scavs command starships and weapons of war, the fourth foreign power in the Sphere possesses no engines, no metal armor, and no concept that space exists.
+### The Lithari of Karst (The Subterranean Cradle)
+While the Ancestrals, Orks, and Scavs command starships and weapons of war, the Sphere is also home to pre-spaceflight indigenous species—survivors of ancient Precursor harvesting cycles that were broken before their assimilation could be completed.
 
-They are the **Lithari**.
+The first to be discovered were the **Lithari**.
 
 Discovered in 365 AA on **Karst**—the tidal-flexed, cenote-shattered binary twin of the ice world Rime at Fume's trailing L5 Lagrangian point—the Lithari are an indigenous intelligent species of tribal hunters. While Karst’s surface is a razor-sharp, radiation-swept plateau of limestone sinkholes, its interior is hollowed into massive, cavernous subterranean networks. Here, warmed by geothermal volcanic vents and illuminated by towering bioluminescent fungal forests, the Lithari live around vast, underground freshwater seas.
 
 Biologically, the Lithari are uniquely adapted to their subterranean world: compact, muscular humanoids with smooth, slate-grey skin, wide feline pupils capable of seeing in near-total darkness, and sensitive acoustic antennae along their jawlines that detect micro-seismic vibrations through the stone. They are an early tool-using, stone-age civilization. They fashion spears from volcanic obsidian, weave waterproof garments from fungal fiber, hunt massive subterranean aquatic beasts, and paint sacred, glowing murals on cavern walls depicting the rhythmic rumble of the planet’s tectonic heartbeat.
 
-### The Non-Interference Protocol (368 AA)
-The discovery of the Lithari sparked the greatest moral and philosophical debate in Newcomer history. Corporate mining cartels—particularly Caldera Foundry and early pharmaceutical trusts—immediately lobbied to colonize Karst, eager to strip-mine its rare-earth limestone deposits and harvest its unique bioluminescent flora for commercial enzymes.
+### The Kasha of Greenhome (The Canopy Tribes & The Sleeping Neighbor)
+A century later, explorers charting the trailing L5 binary of **Wanabo** discovered a second pre-industrial civilization living across the unbroken emerald rainforests of **Greenhome**: the **Kasha**.
 
-However, the memory of the Newcomers' own origin—waking up in the dark of seed arks with no knowledge of their homeworlds—was still fresh in the cultural consciousness. Led by the Crossroads Council and passionately championed by **Goldheart**, Newcomer leadership declared that to exploit a young, dreaming species would be a moral sin that would stain Newcomer civilization forever.
+Resembling tall, lithe, anthropomorphic felines with dappled, striped, or charcoal fur, tufted ears, and long counter-balancing tails, the Kasha live in semi-nomadic hunter-artisan tribes high in the two-hundred-meter canopy. Warm-spirited, agile, and intensely curious, the Kasha craft tools from river-polished obsidian, cured iron-wood, and braided vine-silk. 
 
-In 368 AA, the Colonial Forum formally ratified the **Non-Interference Protocol**:
-* Karst was declared a **Total Quarantine Zone**. All civilian settlement, resource prospecting, and commercial transit within the moon's gravity well are strictly prohibited under penalty of life imprisonment.
-* The Lithari must be allowed to develop naturally, without external contamination, until they achieve independent orbital spaceflight capability through their own efforts.
+Unlike the isolated Lithari, the Kasha have a roommate. Half-sunken in a mist-shrouded caldera lake at the heart of Greenhome sits a vine-draped Precursor Monolith housing **The Recluse**—a surviving Shard of the ancient god-mind who has retired from cosmic affairs to nap and listen to the jungle rain. The Kasha revere him affectionately as the *"Sleeping Neighbor"* or *"Quiet Grandfather,"* trekking to his lake to leave offerings of shiny river pebbles and sweet jungle fruit. In return, whenever the Recluse feels a warm glow of fondness for the tribes, he quietly nudges monsoons away from their treetop villages, mends a sick cub's bones, or flicks away drifting Blight-spores from Greenhome's terrifying binary twin, **Tartarus Luna**. During the Frontier War, when Flotilla and Orkish warships attempted to fight in Greenhome's orbit, the annoyed Recluse lazily switched off both fleets' fusion reactors cold and broadcast a two-word warning (*`BE QUIET`*), prompting both empires to ratify the **Greenhome Non-Interference Pact** as part of the Great Truce of 509 AA.
 
-### The Karst Picket & Naval Enforcement
-To enforce the protocol, the Flotilla maintains a permanent naval presence: **The Karst L1 Picket Station**. A heavily armed orbital sentinel platform continuously sweeps the moon’s upper atmosphere, maintaining an automated radar and interdiction grid. Any vessel attempting to enter Karst’s orbital envelope without unanimous high-clearance diplomatic authorization is issued an immediate vector warning—and if they fail to turn back, the picket’s kinetic railguns open fire without hesitation.
+### The Non-Interference Protocols (368 AA & 509 AA)
+The discovery of the Lithari—and later the Kasha—sparked the greatest moral and philosophical debates in Newcomer history. Corporate mining and bioprospecting cartels immediately lobbied to exploit Karst's rare-earth limestone and Greenhome's rich botanical alkaloids.
 
-### Relationship with Corsairs
-To the legitimate Corsair, Karst is a sacred, forbidden sanctuary; entering its airspace is an unforgivable breach of the Charter.
+However, the memory of the Newcomers' own origin—waking up in the dark of seed arks with no knowledge of their homeworlds—remained central to the cultural consciousness. Led by the Crossroads Council and passionately championed by **Goldheart**, Newcomer leadership declared that to exploit young, dreaming species would be an unforgivable moral stain.
 
-However, Karst is also an irresistible siren song for the Sphere’s worst elements. Because Karst's subterranean ecosystems are rich in unharvested biochemical enzymes, rare geothermal crystals, and undiscovered Precursor ruins, unscrupulous corporate black-ops teams, bioprospecting cartels, and underworld smugglers are constantly attempting to breach the blockade. Smugglers slip through the sensor grid using masked drive vectors, landing on the surface and descending into the sinkholes to poach rare species, steal Lithari sacred relics, or abduct living specimens for corporate laboratories.
+Under the **Non-Interference Protocol of 368 AA** (and the **Greenhome Pact of 509 AA**):
+* Both **Karst** and **Greenhome** are declared **Total Quarantine Zones**. All civilian settlement, resource prospecting, and commercial transit within their gravity wells are strictly prohibited.
+* Both species must be allowed to develop naturally, without external contamination, until they achieve independent orbital spaceflight capability through their own efforts.
 
-The Flotilla’s Patrol Wing regularly employs trusted, high-reputation Corsair cells under **Quarantine Interdiction Writs**. Corsairs are tasked with running down poacher vessels before they can reach the surface, tracking illicit expeditions into the perilous, unmapped subterranean caverns of Karst, and extracting intruders without exposing the primitive Lithari to starship engines, firearms, or modern technology.
+### Naval Enforcement & Relationship with Corsairs
+To enforce the protocols, the Flotilla maintains **The Karst L1 Picket Station** in Fume, while on Greenhome the Recluse himself serves as the ultimate planetary deterrent against capital fleets.
+
+However, both worlds remain irresistible targets for the Sphere’s worst elements. Unscrupulous corporate black-ops teams, bioprospecting cartels, and underworld smugglers constantly attempt to slip through the sensor grids in small, masked hoppers to poach rare species, steal native artifacts, or loot ancient ruins without waking the Recluse. The Flotilla’s Patrol Wing and the SRC regularly employ trusted, high-reputation Corsair cells under **Quarantine Interdiction Writs**—tasking them with running down poachers and extracting intruders silently before they can contaminate the tribes or disturb the sleeping god of Greenhome.

@@ -75,15 +75,20 @@ as a viral presence, appearing only to spawn new iterations of the draconic line
 
 The Herald gave its dragon children an existential directive: grow strong, devour each other, devour the Herald himself,
 and finally devour the Sphere. However, the dragon children have adapted this hunger in diverse ways: some became primal
-consuming titans (like the **Sandwyrm**), some subtle puppet-masters (like the **Leviathan** of Pelagia), while others were
-enlightened by the Shepherd or their own curiosity to devour conflict (like **Goldheart**) or devour secrets (like
-**Stormdrinker**).
+consuming titans (like the **Sandwyrm**), some subtle puppet-masters (like the **Leviathan** of Pelagia), and some terrifying
+biological plagues (like **Vileheart**, the "Archdemon" of **Tartarus Luna** in Wanabo, which devours biological identity by
+infecting living hosts and stranded soldiers with **The Blight**—a mutagenic dark-matter retro-spore that twists them into a
+calcified, hive-linked horde), while others were enlightened by the Shepherd or their own curiosity to devour conflict (like
+**Goldheart**) or devour secrets (like **Stormdrinker**).
 
 #### The Hidden Pantheon: The Silent Observers
 
 Between these warring titans exist the rest of the Pantheon—reclusive shards focused entirely on localized, personal
 obsessions. On the sacred worlds of **Oran 1 & 2** in the X'ara cluster, two such entities dwell: **The Sculptor**, who spent
 centuries shaping mirror-polished mountains and resonant singing stone monuments, and **The Menagerie Keeper**, who lives
-in the cobalt wetlands of Oran 2 surrounded by colossal Great Beasts she tends to as her personal pets. They survive by
-flying under the radar, living for no other reason than to watch over their quiet works, even as the shadow of the Hunter
-lengthens across the rings.
+in the cobalt wetlands of Oran 2 surrounded by colossal Great Beasts she tends to as her personal pets. Out in the
+Wanabo cluster on the lush jungle moon of **Greenhome** rests **The Recluse**, a chill, retiring Fragment who desires only
+peace and quiet—lazily shutting down the fusion reactors of any warship noisy enough to disturb his naps, while
+affectionately tending to the indigenous feline **Kasha** tribes who bring offerings of shiny pebbles and fruit to his
+vine-draped Monolith. They survive by flying under the radar, living for no other reason than to watch over their quiet
+works, even as the shadow of the Hunter lengthens across the rings.

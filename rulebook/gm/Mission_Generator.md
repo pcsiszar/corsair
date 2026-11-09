@@ -13,26 +13,27 @@
 
 ## Contract Location
 
-|  | Type                                |
-|:-|:------------------------------------|
-|  | Landfall (Home Planet)              |
-|  | Nimbus (Cyberpunk Cloud World)      |
-|  | Pelagia (Feudal Waterworld)         |
-|  | Suncatcher (Desert world)           |
-|  | Karst (Fungal Shadow World)         |
-|  | Rime (Icy Mountain & Tundra World)  |
-|  | Irul'lia (Culture Blender World)    |
-|  | Avon'Ria (Sculpted World)           |
-|  | Avon'Roa (Misty Beast World)        |
-|  | Oran'Ria (Volcanic Agro World)      |
-|  | Oran'Roa (Plateou and Canyon World) |
-|  | Karak (Mountain World)              |
-|  | Kazahn (Inverted Arch World)        |
-|  | Laugard (Shifting Island World)     |
-|  | Vanathen (Storm World)              |
-|  | Xylem (Junlge World)                |
-|  | Qwahrein (Crystal World)            |
-|  | Outside Flotilla Space              |
+|  | Type                                                        |
+|:-|:------------------------------------------------------------|
+|  | Landfall (Temperate Cradle & Evergaol Crash Site — Fume)    |
+|  | Nimbus (High-Plateau Arcology & Fog Ravine World — Fume)    |
+|  | Pelagia (Floating Pontoon & Deep Trench Waterworld — Fume)  |
+|  | Suncatcher (Arid Crater-Mine & Badlands World — Fume)       |
+|  | Karst (Quarantined Cenote & Subterranean World — Fume)      |
+|  | Rime (Glacial Sheet & Geothermal Ring-Sea World — Fume)     |
+|  | Irul'lia (Ancestral Spire & Taiga Capital World — X'ara)    |
+|  | Irul'oa (Glassed Savanna & Deep Foundry World — X'ara)      |
+|  | Avon'ria (Relic Impact & Ritual Vigil World — X'ara)        |
+|  | Avon'oa (Copper-Moss & Cultural Festival World — X'ara)     |
+|  | Oran'ria (Tidal Megawave & Sculpted Monument World — X'ara) |
+|  | Oran'oa (Cobalt Wetland & Great Beast Sanctuary — X'ara)    |
+|  | Karmine (Red-Canyon & Geothermal Crime Hub — Wanabo)        |
+|  | Deadlock (Quarantined War-Trench & Vault Moon — Wanabo)     |
+|  | Homestead (Rebuilding Agrarian First Colony — Wanabo)       |
+|  | Anvil (Ork-Majority Corporate Forge World — Wanabo)         |
+|  | Greenhome (Quarantined Kasha Jungle & Recluse Moon — Wanabo)|
+|  | Tartarus Luna (Blighted Archdemon Bio-Hazard Moon — Wanabo) |
+|  | Deep Drift / Outside Chartered Space                        |
 
 ## Mission Type
 

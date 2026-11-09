@@ -186,15 +186,15 @@ To prevent conflict and quarantine Newcomer influence away from the sacred capit
 
 #### 455 AA — Expansion into Wanabo
 
-Pushing outward along the Middle Ring of the Sphere, Newcomer prospectors and corporate pioneers reach the third gas giant: **Wanabo**. The moon of **Kazahn** becomes an unregulated frontier of subterranean boomtowns, black markets, and outlaw claims, while neighboring **Karak** remains a perilous wilderness.
+Pushing outward along the Middle Ring of the Sphere, Newcomer pioneers reach the third gas giant: **Wanabo**. Colonists establish their first agrarian settlement on the temperate moon of **Homestead**, while on the red-canyon and geothermal moon of **Karmine**, the cliffside boomtown of **Brimstone** becomes an unregulated frontier of black markets and outlaw claims. Seismic surveys soon reveal that Karmine's sister moon **Deadlock** conceals the highest density of intact Precursor Vault repositories in the sector.
 
 #### 465 AA — First Contact with the Orkish Empire
 
-In the void beyond Wanabo, Newcomer explorers encounter the battle-cruisers of the **Orkish Empire**. The Orks are the sole surviving lineage of **Garden Node B**—the Shepherd's tragic second resurrection attempt, which was aborted when the **Hunter** ambushed and captured the Shepherd. Left without guidance, the resurrected species tore each other apart in an apocalyptic survival war until only the iron-willed, brutal Orks remained.
+In the void beyond Wanabo, Newcomer explorers encounter the battle-cruisers of the **Orkish Empire** hailing from the outer **Vrakka** cluster (**Garden Node B**)—the Shepherd's tragic second resurrection attempt, which was aborted when the **Hunter** ambushed and captured the Shepherd. Left without guidance, the resurrected species tore each other apart in an apocalyptic survival war until only the iron-willed, brutal Orks remained under the rule of **Emperor Vrakketh**.
 
 #### 485–505 AA — The Great Frontier War
 
-Tensions over Wanabo’s rich helium-3 fields boil over into a grinding, 20-year interstellar war. The Flotilla's disciplined kinetic doctrine clashes with the massive, armored ram-prows and overwhelming assault doctrine of the Orkish Warlords. Decisive battles across the trenches of Kazahn and the orbital corridors of Wanabo grind both militaries down to near-exhaustion.
+Tensions over Wanabo’s rich helium-3 fields and the Precursor Vault complexes buried beneath **Deadlock** boil over into a grinding, 20-year interstellar war. The Flotilla's disciplined kinetic doctrine clashes with the massive, armored ram-prows and overwhelming assault doctrine of the Orkish Warlords. Decisive battles across the trenches of Deadlock—where orbital kinetic strikes crack the bedrock open into active Vault corridors—and the orbital corridors of Wanabo grind both militaries down to near-exhaustion.
 
 #### 508 AA — The Evergaol Incursion & The Great Last Stand
 
@@ -206,7 +206,7 @@ The burning *Evergaol* crashes violently into the surface of Landfall, gouging a
 
 #### 509 AA — The Great Truce
 
-Horrified by the cosmic power of the Monolith and hollowed out by casualties, the Flotilla Admiralty and the Orkish Empire sign **the Great Truce**. The treaty establishes an uneasy, heavily militarized border across Wanabo, with both sides retreating to lick their wounds.
+Horrified by the cosmic power of the Monolith and hollowed out by casualties, the Flotilla Admiralty and the Orkish Empire sign **the Great Truce** (*The Truce of Iron and Ash*). The treaty declares the entire Wanabo six-moon cluster a demilitarized buffer zone: **Deadlock** is sealed under a mutual exclusion quarantine; the forge-world of **Anvil** is chartered under the **Iron-Share Consortium** (majority Orkish corporate board with Flotilla-nominated minority auditors); **Greenhome** (home to the pre-Meld feline **Kasha** and the retiring Shard **The Recluse**, who lazily shut down warships during the conflict) and **Tartarus Luna** (lair of the Blight-spreading Dragon Child **Vileheart**) are placed under strict quarantine; and neighboring **Karmine** thrives as a lawless staging ground for Vault scavengers under the watchful eye of the spymaster **Cinder**.
 
 #### 518 AA — The Present Day: The New Wave of Corsairs
 

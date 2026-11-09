@@ -49,8 +49,13 @@ Located across a 2.2-day transit corridor from Fume, **X'ara** is the ancient, s
 
 *(See full cluster dossier: [The X’ara Cluster](X'ara.md))*
 
-### 3. The Wanabo Buffer & The Outer Frontiers
-To the west of the civilized corridors lies **Wanabo**, a battered, asteroid-strewn system serving as the demilitarized buffer zone between the Flotilla and the **Orkish Empire**. Ravaged during the grueling decades of the Frontier War (485–508 AA), Wanabo is a frontier of contested mining claims, scarred orbital outposts, and tense military pickets where the fragile **Truce of Iron and Ash** is tested daily by rogue raiders, desperate scavengers, and deep-space prospectors.
+### 3. The Wanabo Cluster (The Lawless Frontier & Demilitarized Buffer)
+Located a 2.2-day transit burn west of Fume, **Wanabo** is the battered, unpoliced six-moon buffer zone separating Newcomer civilization from the **Orkish Empire** in the distant **Vrakka** cluster. Established as a demilitarized zone under the **Truce of Iron and Ash (509 AA)** after two decades of brutal conflict, neither superpower may station capital fleets or claim sovereignty here—turning the cluster into the Sphere's ultimate lawless frontier:
+* **The Primary Pair: Karmine & Deadlock**: **Karmine** is a dramatic world of three-kilometer-deep red sandstone canyons and hyper-active geothermal geyser basins, home to the vertical cliffside boomtown of **Brimstone**—the undisputed capital of frontier crime, smuggling, and mercenary trade, kept in check only by the Machiavellian utility-broker and spymaster known as **Cinder**. Across the 61,000-kilometer gap hangs **Deadlock**, the war-shattered moon containing the densest concentration of intact **Precursor Vaults** in the Sphere. Sealed under a strict mutual "no-touch" interdiction by both the Flotilla and the Empire, Deadlock's trench-scarred no-man's-land and breached subterranean ruins are constantly raided by small, cold-burning scavenger crews staging out of Karmine.
+* **The L4 Leading Pair: Homestead & Anvil**: The inhabited colonial and industrial outpost pair. **Homestead** is the peaceful, Earth-like moon where Newcomers established their first Wanabo colony in 455 AA—a world of rolling river valleys and timber towns still busily rebuilding its bombed-out bridges and plowing around rusted wartime walker hulls. Across the binary gap hangs **Anvil**, a bleak, strip-mined industrial forge-world governed under the Truce by the **Iron-Share Consortium**—an independent corporate authority with a majority Orkish executive board and Flotilla-nominated minority auditors, where scarred Ork warlords in executive coats play cutthroat boardroom politics in soot-choked cities.
+* **The L5 Trailing Pair: Greenhome & Tartarus Luna**: The quarantined forbidden pair. **Greenhome** is an unbroken emerald jungle moon inhabited by the **Kasha**—curious, semi-nomadic anthropomorphic feline tribes who escaped the Singularity's Meld and bring offerings of shiny pebbles and fruit to **The Recluse**, a chill Precursor Shard who lazily shut down the reactors of warring fleets during the war so he could nap in peace. Its sister moon, **Tartarus Luna**, is a volcanic ash-wasteland where the twisted Dragon Child **Vileheart (The Archdemon)** slumbers, spreading **The Blight** (*Black Marrow*)—a mutagenic dark-matter retro-spore plague that turns wildlife and stranded wartime regiments into a calcified, hive-linked horde of Blighted thralls.
+
+*(See full cluster dossier: [The Wanabo Cluster](Wanabo.md))*
 
 ---
 
@@ -87,5 +92,9 @@ To explore the celestial mechanics, orbital dynamics, planetary geographies, and
 * **Scope**: The Sovereign Bastion and Relic Repositories of the Ancestrals.
 * **Key Topics**: Central anchor X'ara; sovereign core worlds **Irul’lia & Irul’oa** (the lithium spires, administrative cores, and deep cloning vaults); convergence worlds **Avon’ria & Avon’oa** (debris graveyards, Sacred Vigil festivals, and Newcomer preservationist colonies); and the sacred sanctuary worlds of **Oran’ria & Oran’oa** (500-meter tidal waves, singing stone monuments, Great Beasts, and the slumbering Precursor).
 
+### 5. [The Wanabo Cluster: The Lawless Frontier and the Deadlock Vaults](Wanabo.md)
+* **Scope**: The Demilitarized Six-Moon Buffer Zone and Frontier Crime Hub.
+* **Key Topics**: Central anchor Wanabo and its shrapnel-choked rings; the Primary Pair (**Karmine**—red-rock canyons, prismatic geyser basins, the cliffside crime capital of **Brimstone**, and the spymaster **Cinder**—and **Deadlock**, the war-scarred Precursor Vault treasure trove under mutual interdiction); the L4 Leading Pair (**Homestead**, the rebuilding first Newcomer colony, and **Anvil**, the bleak industrial forge-world run by the Ork-majority / Flotilla-minority **Iron-Share Consortium**); and the L5 Trailing Pair (**Greenhome**, sanctuary of the feline **Kasha** and the Precursor Shard **The Recluse**, and **Tartarus Luna**, the bio-quarantined lair of the Blight-spreading Dragon Child **Vileheart**).
+
 ---
-*(Note: Detailed planetary gazetteers for Nimbus, Pelagia, and Suncatcher are scheduled for authoring in upcoming rulebook expansions.)*
+*(Note: Detailed planetary gazetteers for Nimbus, Pelagia, Suncatcher, and Karmine are scheduled for authoring in upcoming rulebook expansions.)*
