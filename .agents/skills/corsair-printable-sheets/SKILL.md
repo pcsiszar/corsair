@@ -15,7 +15,7 @@ This skill defines the workflow, CSS design system, component library, and autom
 1. **Always Use the Generator Script First**:
    Always scaffold a new sheet by invoking the provided Python script to ensure all CSS custom properties, Google Fonts, print media rules, and layout structures are included without omissions:
    ```powershell
-   python .agents/skills/corsair-printable-sheets/scripts/generate_sheet.py --output "rulebook/path/My_Sheet.html" --title "Sheet Title" --subtitle "Sheet Subtitle" --type reference
+   python .agents/skills/corsair-printable-sheets/scripts/generate_sheet.py --output "sheets/<category>/My_Sheet.html" --title "Sheet Title" --subtitle "Sheet Subtitle" --type reference
    ```
 2. **Strict A4 Single-Page Fit**:
    Sheets are intended to be printed directly onto standard **A4 paper (210mm × 297mm)**.
@@ -211,7 +211,7 @@ Standardized inline SVG glyphs from `assets/images/icons/mechanical/` (`ap.svg`,
    * Decide on column structure (`grid-1col`, `grid-2col`, `grid-split-left`, etc.).
 2. **Run Generator**:
    ```powershell
-   python .agents/skills/corsair-printable-sheets/scripts/generate_sheet.py --output "rulebook/<category>/<Sheet_Name>.html" --title "<Title>" --subtitle "<Subtitle>" --type <reference|character|class|crew|handout>
+   python .agents/skills/corsair-printable-sheets/scripts/generate_sheet.py --output "sheets/<category>/<Sheet_Name>.html" --title "<Title>" --subtitle "<Subtitle>" --type <reference|character|class|crew|handout>
    ```
 3. **Fill Custom Content**:
    * Insert game mechanics, rules, and tables into the generated HTML.

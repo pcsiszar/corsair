@@ -27,9 +27,9 @@ def run_corsair_design_pipeline():
         print(f"  [ERROR] Emblem not found at: {emblem_src}")
         return
 
-    # Stage background image from assets/backgrounds
+    # Stage background image from assets/images/backgrounds
     repo_dir = r"c:\Users\csisz\IdeaProjects\corsair"
-    bg_gravity_src = os.path.join(repo_dir, "assets", "backgrounds", "bg_gravity_contours.jpg")
+    bg_gravity_src = os.path.join(repo_dir, "assets", "images", "backgrounds", "bg_gravity_contours.jpg")
     bg_gravity_dest = os.path.join(desktop_assets, "bg_gravity_contours.jpg")
     if os.path.exists(bg_gravity_src):
         shutil.copy2(bg_gravity_src, bg_gravity_dest)

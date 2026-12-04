@@ -55,10 +55,11 @@ Mastercrafted equipment upgrades represent high-end precision aerospace machinin
 
 ## 5. Rulebook Architecture & Document Hierarchy
 
-* **`Equipment.md` as High-Level Hub:** Define universal concepts (e.g., Load capacity calculation `12 + (Strength × 2)`, general categories) in [Equipment.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/equipment/Equipment.md) and use direct markdown links to dedicated sub-chapter files.
-* **Dedicated Sub-Chapter Files:** Detail specific mechanics, tables, and narrative examples in dedicated files:
-  * [Melee.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/equipment/Melee.md)
-  * [Firearms.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/equipment/Firearms.md)
-  * [Armor.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/equipment/Armor.md)
-  * [Gear.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/equipment/Gear.md)
-* **Accompanying Printable Handouts:** Every major equipment category should maintain an A4 print-ready HTML reference sheet generated via the [`corsair-printable-sheets`](file:///c:/Users/csisz/IdeaProjects/corsair/.agents/skills/corsair-printable-sheets/SKILL.md) skill.
+* **Linear Numbered Sub-Chapter Files (`rulebook/05_armory/`):** Maintain zero markdown cross-links (`[label](path)`). Files flow sequentially in linear book order via `rulebook/book_manifest.yaml`:
+  * [01_load_and_equipment_rules.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/05_armory/01_load_and_equipment_rules.md): Load capacity (`12 + (Strength × 2)`), universal category rules, and field repairs.
+  * [02_melee_weapons.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/05_armory/02_melee_weapons.md)
+  * [03_firearms.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/05_armory/03_firearms.md)
+  * [04_armor.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/05_armory/04_armor.md)
+  * [05_tactical_gear.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/05_armory/05_tactical_gear.md)
+  * *(Note: Exotic Hardware lives in the GM section at [04_exotic_hardware.md](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/11_gm_threats_and_rewards/04_exotic_hardware.md).)*
+* **Accompanying Printable Handouts (`sheets/equipment/`):** Every major equipment category maintains an A4 print-ready HTML reference sheet in `sheets/equipment/` generated via the [`corsair-printable-sheets`](file:///c:/Users/csisz/IdeaProjects/corsair/.agents/skills/corsair-printable-sheets/SKILL.md) skill.

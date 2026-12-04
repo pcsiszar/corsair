@@ -28,10 +28,10 @@ This skill governs the production of commercial-grade, print-ready TTRPG books, 
 3. **The Mandatory MCP Preamble Handshake**:
    In every Affinity MCP session, you **MUST** call `read_sdk_documentation_topic` with `filename: "preamble"` before executing scripts or reading other SDK topics. The Affinity MCP server strictly rejects subsequent tool calls if this initial handshake is skipped.
 
-4. **Desktop Sandbox & Asset Staging Pattern**:
-   Affinity scripts run within an application sandbox that can only access files in the user's Desktop directory (`Application.userDesktopPath`).
-   - **Staging Inbound**: Orchestration scripts (Python) must copy art assets, logos, and raw data from the repository workspace to `~/Desktop/corsair_generated_assets/` before launching the Affinity JS script.
-   - **Staging Outbound**: The Affinity script saves the document to `Application.userDesktopPath + '/<filename>.afpub'`. The orchestration script immediately copies the completed `.afpub` and preview renders back to the repository (e.g., `affinity/`).
+4. **Manifest-Driven AST Pipeline & Desktop Sandbox Staging**:
+   - **Never retype or hardcode markdown prose into JavaScript strings.** All chapters and reading order are governed by [`rulebook/book_manifest.yaml`](file:///c:/Users/csisz/IdeaProjects/corsair/rulebook/book_manifest.yaml).
+   - **Compile Chapter AST First**: Run `python affinity/pipeline/md_to_ast.py --chapter <chapter_id>` (or `--all` / `--check`). This validates 100% file coverage and zero residual links, normalizes multi-file heading levels (`H1`–`H4`), and stages structured JSON AST blocks (`headings`, `paragraphs`, `lists`, `tables`, `callouts`) directly into `~/Desktop/corsair_generated_assets/ast/<chapter_id>.json`.
+   - **Desktop Sandbox**: Affinity scripts run within an application sandbox that can only access files in `Application.userDesktopPath`. Copy visual assets from `assets/images/` to `~/Desktop/corsair_generated_assets/` before launching the Affinity JS script, and copy generated `.afpub` chapters back to `affinity/chapters/` (with spread previews in `affinity/previews/`).
 
 5. **2-Column Baseline Grid & Continuous Flow**:
    - TTRPG rulebooks rely on 2-column spreads for readability. Always activate and snap body text to the **Document Baseline Grid** (e.g., 13 pt grid for 10.5 pt text with 13 pt leading). This keeps horizontal lines aligned across columns and spreads even when broken by subheadings or tables.

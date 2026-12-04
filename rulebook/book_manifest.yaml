@@ -1,0 +1,241 @@
+# Corsair Core Rulebook — Master Publication Manifest
+# Single Source of Truth for linear reading order and modular Affinity Publisher (.afbook / .afpub) translation.
+# Every source file starts at `#` (H1 of that file). Within a multi-file chapter:
+#   - The `#` heading of the FIRST file (`01_*.md`) maps to the Chapter Opener (H1 Banner).
+#   - The `#` heading of subsequent files (`02_*.md`+) maps to a Major Section (H2), shifting nested headings accordingly.
+
+book:
+  title: "Corsair Roleplaying Game"
+  version: "0.0.1"
+  afbook_target: "affinity/Corsair_Core_Rulebook.afbook"
+  style_source: "affinity/chapters/01_Core_Mechanics.afpub"
+
+sequence:
+  - id: "00_front_matter"
+    type: "front_matter"
+    title: "Front Matter & Setting Primer"
+    afpub: "affinity/chapters/00_Front_Matter.afpub"
+    layout: "mixed"  # 01_preamble is single-column; 02..04 are two-column spreads
+    files:
+      - "00_front_matter/01_preamble_and_credits.md"
+      - "00_front_matter/02_welcome_to_corsair.md"
+      - "00_front_matter/03_welcome_to_the_sphere.md"
+      - "00_front_matter/04_the_corsairs_of_the_sphere.md"
+
+  # =========================================================================
+  # PART I: CORE RULES & ENGINE
+  # =========================================================================
+  - id: "01_core_mechanics"
+    part: "Part I: Core Rules & Engine"
+    type: "chapter"
+    chapter_number: 1
+    title: "Core Mechanics"
+    afpub: "affinity/chapters/01_Core_Mechanics.afpub"
+    layout: "two_column"
+    files:
+      - "01_core_mechanics/01_tests_and_dice.md"
+      - "01_core_mechanics/02_scenes_pacing_and_action.md"
+      - "01_core_mechanics/03_effects.md"
+
+  - id: "interlude_01_municipal_roadblock"
+    type: "interlude"
+    title: "Municipal Roadblock"
+    afpub: "affinity/chapters/01b_Interlude_Municipal_Roadblock.afpub"
+    layout: "single_column"
+    files:
+      - "interludes/01_municipal_roadblock.md"
+
+  # =========================================================================
+  # PART II: CHARACTER CREATION & CLASSES
+  # =========================================================================
+  - id: "02_characters"
+    part: "Part II: Character Creation & Classes"
+    type: "chapter"
+    chapter_number: 2
+    title: "Player Characters"
+    afpub: "affinity/chapters/02_Characters.afpub"
+    layout: "two_column"
+    files:
+      - "02_characters/01_player_characters.md"
+      - "02_characters/02_condition_and_harm.md"
+      - "02_characters/03_character_creation.md"
+      - "02_characters/04_traits.md"
+      - "02_characters/05_advancement.md"
+
+  - id: "03_classes"
+    part: "Part II: Character Creation & Classes"
+    type: "chapter"
+    chapter_number: 3
+    title: "Classes & The MANTLE System"
+    afpub: "affinity/chapters/03_Classes.afpub"
+    layout: "two_column"
+    files:
+      - "03_classes/01_mantle_overview.md"
+      - "03_classes/02_conduit.md"
+      - "03_classes/03_hazard.md"
+      - "03_classes/04_pilot.md"
+      - "03_classes/05_vanguard.md"
+      - "03_classes/06_weaver.md"
+
+  - id: "interlude_02_post_war"
+    type: "interlude"
+    title: "Post War Head- and Heartaches"
+    afpub: "affinity/chapters/03b_Interlude_Post_War.afpub"
+    layout: "single_column"
+    files:
+      - "interludes/02_post_war_head_and_heartaches.md"
+
+  # =========================================================================
+  # PART III: TACTICAL OPERATIONS, HARDWARE & VOIDCRAFT
+  # =========================================================================
+  - id: "04_combat"
+    part: "Part III: Tactical Operations, Hardware & Voidcraft"
+    type: "chapter"
+    chapter_number: 4
+    title: "Tactical Combat"
+    afpub: "affinity/chapters/04_Combat.afpub"
+    layout: "two_column"
+    files:
+      - "04_combat/01_tactical_combat.md"
+
+  - id: "05_armory"
+    part: "Part III: Tactical Operations, Hardware & Voidcraft"
+    type: "chapter"
+    chapter_number: 5
+    title: "Personal Armory & Gear"
+    afpub: "affinity/chapters/05_Armory.afpub"
+    layout: "two_column"
+    files:
+      - "05_armory/01_load_and_equipment_rules.md"
+      - "05_armory/02_melee_weapons.md"
+      - "05_armory/03_firearms.md"
+      - "05_armory/04_armor.md"
+      - "05_armory/05_tactical_gear.md"
+
+  - id: "06_starships"
+    part: "Part III: Tactical Operations, Hardware & Voidcraft"
+    type: "chapter"
+    chapter_number: 6
+    title: "Starships & Space Combat"
+    afpub: "affinity/chapters/06_Starships.afpub"
+    layout: "two_column"
+    files:
+      - "06_starships/01_ship_rules_and_combat.md"
+      - "06_starships/02_ship_weapons.md"
+      - "06_starships/03_internal_modules.md"
+      - "06_starships/04_hangar_bay.md"
+
+  - id: "07_downtime"
+    part: "Part III: Tactical Operations, Hardware & Voidcraft"
+    type: "chapter"
+    chapter_number: 7
+    title: "Downtime & Crew Operations"
+    afpub: "affinity/chapters/07_Downtime.afpub"
+    layout: "two_column"
+    files:
+      - "07_downtime/01_downtime_and_logistics.md"
+      - "07_downtime/02_freelance_gigs_and_example.md"
+
+  - id: "interlude_03_great_tithe"
+    type: "interlude"
+    title: "The Mathematics of the Great Tithe"
+    afpub: "affinity/chapters/07b_Interlude_Great_Tithe.afpub"
+    layout: "single_column"
+    files:
+      - "interludes/03_the_mathematics_of_the_great_tithe.md"
+
+  # =========================================================================
+  # PART IV: WORLDS OF THE SPHERE (PUBLIC SETTING & LORE)
+  # =========================================================================
+  - id: "08_gazetteer"
+    part: "Part IV: Worlds of the Sphere"
+    type: "chapter"
+    chapter_number: 8
+    title: "Planetary Gazetteer"
+    afpub: "affinity/chapters/08_Gazetteer.afpub"
+    layout: "two_column"
+    files:
+      - "08_gazetteer/01_corridors_of_the_sphere.md"
+      - "08_gazetteer/02_sphere_macro_engineering.md"
+      - "08_gazetteer/03_fume_cluster.md"
+      - "08_gazetteer/04_landfall.md"
+      - "08_gazetteer/05_xara_cluster.md"
+      - "08_gazetteer/06_wanabo_primary_pair.md"
+      - "08_gazetteer/07_wanabo_trojan_pairs.md"
+
+  - id: "09_factions_and_history"
+    part: "Part IV: Worlds of the Sphere"
+    type: "chapter"
+    chapter_number: 9
+    title: "Factions & History"
+    afpub: "affinity/chapters/09_Factions.afpub"
+    layout: "two_column"
+    files:
+      - "09_factions_and_history/01_powers_of_the_sphere.md"
+      - "09_factions_and_history/02_the_flotilla.md"
+      - "09_factions_and_history/03_sovereign_colonies.md"
+      - "09_factions_and_history/04_megacorporations.md"
+      - "09_factions_and_history/05_civilian_institutions.md"
+      - "09_factions_and_history/06_underworld_syndicates.md"
+      - "09_factions_and_history/07_alien_powers.md"
+      - "09_factions_and_history/08_timeline_of_the_sphere.md"
+
+  - id: "interlude_04_space_tourism"
+    type: "interlude"
+    title: "Space Tourism"
+    afpub: "affinity/chapters/09b_Interlude_Space_Tourism.afpub"
+    layout: "single_column"
+    files:
+      - "interludes/04_space_tourism.md"
+
+  # =========================================================================
+  # PART V: RUNNING THE GAME & CLASSIFIED VAULT (GM SECTION)
+  # =========================================================================
+  - id: "10_gm_operations"
+    part: "Part V: Running the Game & Classified Vault"
+    type: "chapter"
+    chapter_number: 10
+    title: "Running the Game"
+    afpub: "affinity/chapters/10_GM_Operations.afpub"
+    layout: "two_column"
+    files:
+      - "10_gm_operations/01_tracks_and_clocks.md"
+      - "10_gm_operations/02_time_management_rules.md"
+      - "10_gm_operations/03_time_management_examples.md"
+      - "10_gm_operations/04_social_interactions.md"
+      - "10_gm_operations/05_stealth_and_disguises.md"
+      - "10_gm_operations/06_security_alarms_and_example.md"
+      - "10_gm_operations/07_investigation_and_exploration.md"
+      - "10_gm_operations/08_tactical_chases.md"
+      - "10_gm_operations/09_macro_manhunts_and_walkthrough.md"
+
+  - id: "11_gm_threats_and_rewards"
+    part: "Part V: Running the Game & Classified Vault"
+    type: "chapter"
+    chapter_number: 11
+    title: "Adversaries, Contracts & Exotic Hardware"
+    afpub: "affinity/chapters/11_GM_Threats_and_Rewards.afpub"
+    layout: "two_column"
+    files:
+      - "11_gm_threats_and_rewards/01_npc_guidelines.md"
+      - "11_gm_threats_and_rewards/02_bestiary_core_and_fume.md"
+      - "11_gm_threats_and_rewards/03_bestiary_frontier_and_vaults.md"
+      - "11_gm_threats_and_rewards/04_exotic_hardware.md"
+      - "11_gm_threats_and_rewards/05_mission_generator.md"
+      - "11_gm_threats_and_rewards/06_open_play_contracts.md"
+
+  - id: "12_forbidden_archives"
+    part: "Part V: Running the Game & Classified Vault"
+    type: "chapter"
+    chapter_number: 12
+    title: "The Forbidden Archives"
+    afpub: "affinity/chapters/12_Forbidden_Archives.afpub"
+    layout: "two_column"
+    files:
+      - "12_forbidden_archives/01_precursors.md"
+      - "12_forbidden_archives/02_singularity.md"
+      - "12_forbidden_archives/03_pantheon.md"
+      - "12_forbidden_archives/04_fracture.md"
+      - "12_forbidden_archives/05_shepherd.md"
+      - "12_forbidden_archives/06_secret_timeline.md"
+
