@@ -4,6 +4,8 @@ In *Corsair*, your Class is not an abstract RPG profession, cultural caste, or p
 
 While civilian spacers and commercial security guards rely on standard vac-suits and off-the-shelf ballistic armor, Corsair operatives and fleet specialists wear MANTLEs. These fully integrated tactical rigs synchronize directly with the wearer's central nervous system, translating split-second subconscious impulses into overwhelming kinetic, thermal, chemical, or molecular force.
 
+On the surface, a MANTLE is built from recognizable hardware: armored plating, servos, pressure valves, and insulated cabling. Sealed inside every frame, however, are components adapted from Precursor designs whose inner workings remain only partially understood. Conventional engineering explains how a rig aims, vents, or locks into place, yet every MANTLE routinely draws more power, sheds more heat, and bends physical limits further than its compact frame should allow—quietly tapping into something in the surrounding space that ordinary science has yet to fully explain.
+
 ---
 
 ## 1. The Neural Control Chip (NCC)
@@ -13,80 +15,41 @@ At the heart of every MANTLE rig lies the **Neural Control Chip (NCC)**. Permane
 Operating a MANTLE is not like picking up a rifle or donning a set of body armor; it requires extensive neuro-physical conditioning, biometric calibration, and mental discipline. When an operative jacks into their chassis, the NCC establishes a closed-loop telemetry bridge:
 * **Reflex Synchronization:** Actuator servos, capacitor banks, and manifold solenoids respond to motor intentions at the speed of neuro-chemical impulse—bypassing the mechanical latency of physical triggers or levers.
 * **Sensory Telemetry:** The operative feels the condition of their chassis as a natural extension of their physical anatomy. A Conduit feels electrostatic charge prickling along their peripheral nerves; a Hazard perceives fluid pressure within their Catalyst Chamber as visceral chest tension; a Pilot senses external drone hull-stress as direct proprioceptive pressure.
-* **Air-Gapped Isolation:** Because early neural experiments in human history proved vulnerable to electronic intrusion, all NCC architectures utilize strict, air-gapped optical buses. A MANTLE never communicates with external wireless networks without hardware-isolated firewalls, protecting the operative's brain from cyber-warfare intrusion or rogue signal resonance.
+* **Air-Gapped Isolation:** All NCC architectures utilize strict, air-gapped optical buses. A MANTLE never communicates with external wireless networks without hardware-isolated firewalls, protecting the operative's brain from remote hacking or electronic intrusion.
 
 Once surgically installed and bonded to the operative's spinal column, the Neural Control Chip remains a permanent part of the character's body, ready to interface with any authorized MANTLE chassis they acquire.
 
 ---
 
-## 2. Origins & Discovery: The Port Zenith Breakthrough
-
-The technology underpinning modern MANTLE rigs was born out of survival and desperation across two centuries of Newcomer history.
-
-### The Vault Discoveries & The Early Covenant (14–60 AA)
-Following the founding of Crossroads and the historic alliance with Stormdrinker on Nimbus, early Newcomer researchers venturing into dormant Precursor Vaults discovered fragments of ancient, air-gapped optical-neural bus architecture. While the cosmic purpose of these relics was kept contained under the Covenant's charter to prevent cosmic beacons from firing, cyberneticists studied their inert conductive pathways, laying the theoretical groundwork for bio-compatible neural interfaces.
-
-### The Scavenger Incursions & The Abe-Redmane Skunkworks (315–320 AA)
-In 315 AA, the peaceful expansion of the Fume cluster was shattered by the **Scavenger Incursions**—brutal raider armadas composed of biologically modified Scav clans. When Scav boarding parties sacked Cloudspire and ambushed civilian transports, Newcomer defense militias were outmatched in close-quarters void combat by the raiders' terrifying biological reaction speeds.
-
-Facing fleet extinction, Commander **Velen Redmane** rallied an independent coalition of spacers and engineers at the **Port Zenith Orbital Engineering Yards**, suspended in the upper atmosphere of Landfall. Redmane commissioned Chief Fleet-Engineer **Kira Abe** to weaponize vault-derived neural bus conduits into an emergency combat harness. 
-
-Working around the clock in Port Zenith’s zero-gravity skunkworks, Abe’s team created the first generation of closed-loop **MANTLE** prototypes. By linking heavy tactical systems directly into the wearer’s motor reflexes, strike teams could match and exceed Scav agility in zero-g boarding actions. Equipped with these experimental rigs, Redmane’s coalition routed the raiders at the decisive **Battle of Fume Rings (320 AA)**, leading directly to the birth of the Flotilla and the signing of the Skyline Accords (335 AA).
-
-### Two Centuries of Iterative Evolution
-In the two centuries following the Battle of Fume Rings, MANTLE technology evolved through continuous refinement across dozens of production blocks. Early military engineers incorporated dragon biology research—studying the efficient bio-electric resonance of dragon scales and nerve tissue—alongside new discoveries extracted from deep Precursor vaults and hard-won industrial telemetry from the Drift Wars. By the time of the Frontier War (485–508 AA), the MANTLE had matured into the defining tactical platform of modern void combat.
-
----
-
-## 3. The 518 AA Reality: Regulation, Sponsorship, & The Freelancer Network
-
-In the present day of **518 AA**—ten years after the Fall of the *Evergaol* and the signing of the Great Truce—the production, possession, and maintenance of MANTLE rigs are shaped by post-war realities.
-
-```
-+-------------------------------------------------------------------------------+
-|                      MANTLE ACQUISITION PIPELINES (518 AA)                    |
-+-------------------------------------------------------------------------------+
-| 1. SPONSOR CANDIDATE PIPELINES                                                |
-|    Official patron underwrites NCC surgery and issues a certified fleet rig   |
-|    during advanced operative training, pending Oversight Committee charter.   |
-+-------------------------------------------------------------------------------+
-| 2. THE FREELANCER NETWORK                                                     |
-|    Grassroots fraternity of Corsair veterans and dockside armorers passing    |
-|    down repaired, surplused, or salvaged frames to promising aspirants.       |
-+-------------------------------------------------------------------------------+
-| 3. POST-WAR SALVAGE & BLACK MARKETS                                           |
-|    Decommissioned war stock or battlefield salvage from the Frontier War      |
-|    repaired in orbital chop-shops and retrofitted with jailbroken firmware.   |
-+-------------------------------------------------------------------------------+
-```
+## 2. Legal Status, Sponsorship, & Acquisition
 
 ### Flotilla Control & Legal Status
-Under the Law of the Void, the Colonial Forum and the Flotilla classify combat-grade MANTLEs as **Tier-1 Restricted Military Hardware**. Licensed production is tightly restricted to major orbital naval foundries (such as the Bastion Yards at Port Zenith), and unauthorized possession in orbital transit lanes carries severe criminal penalties. However, under the **Skyline Accords (335 AA)**, planetary governments hold sovereign authority within their atmospheric gravity wells, allowing surface colonies, private corporations, and frontier syndicates to license and deploy their own proprietary variants.
+Under the Law of the Void, the Colonial Forum and the Flotilla classify combat-grade MANTLEs as **Tier-1 Restricted Military Hardware**. Licensed production is tightly restricted to authorized orbital naval foundries, and unlicensed possession in orbital transit lanes carries severe criminal penalties. Under the **Skyline Accords**, however, planetary governments hold sovereign authority within their atmospheric gravity wells, allowing surface colonies, major corporations, and licensed security contractors to field and regulate their own proprietary variants.
 
-### How Corsairs Have MANTLEs
-For commissioned **Corsairs**, possessing a top-tier MANTLE is an official entitlement of their charter. When an operative joins a chartered cell, their individual Sponsor (Flotilla, Colonial administration, Megacorporation, Union, or Private patron) legally registers and underwrites their chassis, granting them cross-jurisdictional authorization to carry lethal tactical hardware across both orbital space and planetary soil.
+### How Corsairs Acquire MANTLEs
+For commissioned **Corsairs**, possessing a combat-grade MANTLE is an official entitlement of their charter. When an operative joins a chartered cell, their individual **Sponsor** (Flotilla, Colonial administration, Megacorporation, Union, or Private patron) legally registers and underwrites their chassis, granting them cross-jurisdictional authorization to carry and deploy lethal tactical hardware across both orbital space and planetary soil.
 
 ### How Freelancers Acquire MANTLEs
-Because MANTLE rigs are expensive and require permanent surgical implantation, how does an uncommissioned **Freelancer (Aspirant)** begin their career with one? In 518 AA, aspirants acquire their starting chassis through three primary avenues:
-1. **Sponsor Candidate Pipelines:** Many Freelancers were scouted as high-potential recruits by a prospective sponsor. The sponsor underwrote the candidate’s NCC surgical implant and issued a standard MANTLE frame during elite training. Although awaiting official charter confirmation from the Oversight Committee, the operative retains their suit while proving their worth in the field.
-2. **The Freelancer Network:** Across orbital concourses and frontier bazaars exists an informal, tight-knit fraternity of retired Corsairs, active veterans, mentors, and dockside armorers known as the **Freelancer Network**. Veteran Corsairs frequently spot promising newcomers, providing them with repaired frames, surplused military stock, or heirloom rigs to give them a fighting chance on the street. In exchange, aspirants honor the unwritten code of the Drift and respect the mentors who backed them.
-3. **Post-War Salvage:** The catastrophic fighting of the Frontier War and the crash of the *Evergaol* left thousands of decommissioned military frames scattered across salvage yards and rustfields. Resourceful mechanics frequently salvage ruined chassis, paying dockside cyber-clinics to scrub dead-man firmware locks and calibrate the rig to their NCC.
+Because MANTLE rigs are tightly regulated and require permanent surgical implantation, uncommissioned **Freelancers (Aspirants)** typically acquire their starting chassis through one of three avenues:
+1. **Sponsor Candidate Pipelines:** Many Freelancers are scouted as high-potential recruits by a prospective sponsor. The sponsor underwrites the candidate’s NCC surgical implant and issues a standard MANTLE frame during advanced training. While awaiting formal charter confirmation from the Oversight Committee, the operative retains their rig to prove their worth in the field.
+2. **The Freelancer Network:** Across orbital concourses and frontier bazaars operates an informal, tight-knit fraternity of retired Corsairs, active veterans, mentors, and dockside armorers known as the **Freelancer Network**. Veteran Corsairs routinely spot promising newcomers, providing them with repaired frames, surplused military stock, or heirloom rigs to give them a fighting chance. In exchange, aspirants honor the unwritten code of the profession and respect the mentors who vouched for them.
+3. **Salvage & Grey Markets:** Decommissioned military frames, corporate surplus, and derelict salvage regularly circulate through frontier scrapyards and grey-market brokers. Resourceful mechanics and operatives refurbish these battered chassis, paying dockside cyber-clinics to scrub manufacturer firmware locks and calibrate the rig to their NCC.
 
 ---
 
-## 4. The Five Bespoke Chassis Architectures
+## 3. The Five Bespoke Chassis Architectures
 
-While every MANTLE interfaces through the standardized Neural Control Chip, the physical chassis are **not** interchangeable modular shells. Each class represents an entirely bespoke, dedicated full-body frame engineered from aerospace alloys, micro-servos, and specialized tactical hardware:
+While every MANTLE interfaces through the standardized Neural Control Chip, the physical chassis are **not** interchangeable modular shells. Each class represents an entirely bespoke, dedicated full-body frame:
 
-* **The Conduit:** Engineered as a living capacitor suit, the Conduit chassis features spine-mounted graphene-dielectric plates, subcutaneous energy conduits tracing the limbs, and shoulder-mounted Peltier thermoelectric heat sinks that vent excess thermal and cryogenic bleed during high-voltage Amp and Burst cycles.
-* **The Hazard:** An armored chemical warfare harness housing a pressurized thoracic Catalyst Chamber, micro-solenoid mixing valves, hermetically sealed reagent reservoirs, and chemical-resistant fluoropolymer conduits routed to transdermal dermojet injectors and mist atomizers.
-* **The Pilot:** A motorized bio-mechanical exoskeleton frame equipped with cranial high-frequency telemetry uplinks, heavy solid-state battery banks, reinforced skeletal shock-absorbers, and dorsal magnetic docking clamps that host an autonomous, articulated Exodrone.
-* **The Vanguard:** A high-mobility kinetic assault platform featuring articulated dorsal locking collars, calf-to-spine inertial balance nodes, and micro-servo shock mounts built to catch, wield, and redirect the tremendous torque of a morphing multi-segment kinetic Board.
-* **The Weaver:** An advanced molecular fabrication chassis centered around thoracic titanium-ceramic reservoirs housing millions of microscopic alloy nanites, governed by high-frequency magnetic confinement conduits, subdermal micro-channels, and fluid-fabric kinetic shrouds.
+* **The Conduit:** A high-capacity energy suit lined with spine and limb capacitor plates, insulated cabling, and shoulder vents that store and release intense heat, cold, and electrical charge.
+* **The Hazard:** A pressurized chemical harness centered on a dorsal Catalyst Chamber, sealed base reservoirs, and arm-routed sprayers and injectors that synthesize volatile or restorative compounds on demand.
+* **The Pilot:** A reinforced exoskeleton harness with heavy battery banks and spinal docking clamps that host an articulated Exodrone capable of augmenting the wearer or detaching to fight independently.
+* **The Vanguard:** A kinetic assault rig built around shock-absorbing limb braces and a heavy, multi-segment dorsal Board that snaps rapidly between a shield, a thruster glider, and a cannon.
+* **The Weaver:** A fabrication rig built around pressurized rib canisters housing millions of microscopic metal nanites that flow like liquid and lock together into solid tools, weapons, and armor.
 
 ---
 
-## 5. Neuro-Physical Invariants & Mechanical Rules
+## 4. Neuro-Physical Invariants & Mechanical Rules
 
 Operating a MANTLE chassis is governed by strict physiological and technical rules:
 

@@ -87,7 +87,7 @@ Choose a race for your character. Your race represents your character's biologic
 
 Choose a class for your character. In *Corsair*, your class is not an abstract profession or biological caste, but an advanced proprietary **MANTLE** (*Modular Adaptive Neural Transmission Linked Equipment*)—a specialized, aerospace-grade cybernetic or technological chassis that interfaces directly with your central nervous system via a permanent **Neural Control Chip (NCC)** and spinal shunt.
 
-Every starting operative begins play equipped with their first MANTLE. Commissioned **Corsairs** receive an officially registered frame legally underwritten by their sponsor, while uncommissioned **Freelancers** acquire theirs through competitive Sponsor Candidate training pipelines, veteran hand-me-downs from the **Freelancer Network**, or refurbished post-war salvage.
+Every starting operative begins play equipped with their first MANTLE. Commissioned **Corsairs** receive an officially registered frame legally underwritten by their sponsor, while uncommissioned **Freelancers** acquire theirs through competitive Sponsor Candidate training pipelines, veteran hand-me-downs from the **Freelancer Network**, or refurbished grey-market salvage.
 
 Because an operative's synaptic bandwidth can only sustain one active telemetry mapping at a time without risking catastrophic **Synaptic Burnout**, you can only have **one active MANTLE chassis equipped at a time**. Operatives may purchase and calibrate additional bespoke chassis over their career for **100,000 Credits** each during campaign downtime.
 
