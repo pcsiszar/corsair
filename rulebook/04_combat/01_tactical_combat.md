@@ -167,20 +167,3 @@ There are three levels of cover:
 ### Destroying Cover
 
 Cover can be destroyed. Light, Medium, and Heavy Cover have 12, 24, and 36 health segments and an innate Protection of 4, 8, and 12 respectively when directly targeted. Attacking cover is a Success Test instead of a Complex one. For every 12 damage the cover takes, its provided Protection benefit is reduced by 1. Specialized breaching charges, anti-materiel weapons, and demolition explosives specifically ignore cover's innate Protection.
-
-### Cover Facing
-
-Using cover effectively is about more than just standing behind something; it's about angling yourself against incoming
-fire. The first time you take an attack where you'd benefit from the bonus, you draw a line from the attacker and
-whichever side of your space it crosses becomes side that grants you the bonus. This represents which side of the
-physical cover in your space you are on.
-
-When the line of attack crosses a corner, both adjecent sides become covering sides.
-
-On any subsequent attacks during the turn:
-
-* **Full Bonus:** If the line of attack crosses the covering side, you receive the full Protection bonus from the cover.
-* **Reduced Bonus:** If the line of attack crosses one of the two sides *adjacent* to the covering side, the
-  Protection bonus is reduced by 1 on a hex grid, and by 2 on a square grid.
-* **No Bonus:** If the line of attack crosses the side *not* adjacent to the covering side, you gain no benefit from the
-  cover against that attack. You are considered exposed.
