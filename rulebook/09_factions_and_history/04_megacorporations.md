@@ -64,7 +64,7 @@ Caldera controls the primary open-pit mining concessions of Suncatcher’s Great
 
 * **The Great Caldera Smelting Complex:** A subterranean city-scale foundry hollowed into Suncatcher’s crust, processing millions of tons of raw tungsten and titanium ore daily.
 * **Capital Ship Armaments:** The premier naval foundry for heavy kinetic ordnance, manufacturing the **"Sledgehammer" Flak Cannon**, the **"Anvil" Railgun Battery**, the **"Gigant" Heavy Railgun**, and the monstrous **"Mjolnir" Spinal Coilgun**.
-* **The CF "Cinder" Strike Frigate:** A rugged, heavily armored naval escort hull designed for close-range brawling and convoy protection.
+* **The CF "Cinder" Spinal Corvette:** A rugged, keel-mounted railgun corvette built for long-range interdiction and convoy escort.
 * **Small Arms & Armor:** Renowned for brutal, close-quarters boarding defense, producing heavy-bore rifles, trench shotguns, and cast ceramic-titanium battleplate.
 
 ### Relationship with Corsairs
@@ -150,7 +150,7 @@ KSK operates with cold, bureaucratic perfection. Every patent is fiercely protec
 Ker'Satz controls major life-support fabrication yards, orbital missile foundries, and heavy warship drydocks.
 
 * **Capital Missile & Torpedo Systems:** The dominant manufacturer of long-range space warfare munitions, including the **"Harpoon" Kinetic Missile**, the **"Lance" Kinetic Torpedo**, the **"Voidlance" Fusion Torpedo**, and the radar-absorbent **"Specter" Stealth Missile**.
-* **Capital Warship Architecture:** Designers of the heavily armored **KSK "Dagger" Long-Range Interdictor** and the gargantuan **KSK "Leviathan" Heavy Dreadnought**.
+* **Armored Patrol & Corvette Architecture:** Designers of the fast **KSK "Dagger" Long-Range Interdictor** and the heavily armored **KSK "Leviathan" Heavy Corvette** (alongside full-scale orbital warships built exclusively for the Flotilla).
 * **Life-Support Infrastructure:** Monopoly manufacturer of commercial environmental regulators, scrubbers, airlocks, and decompression safety valves.
 * **Ballistic Assault Chassis:** Heavy mechanized exosuits and siege armor designed to breach fortified bulkheads and survive point-blank explosive decompression.
 
@@ -179,7 +179,7 @@ CQV’s internal security and covert operations are handled by the **Silk Guard*
 Chidori-Qwei dominates the upper levels of Cloudspire’s fashion and avionics districts, alongside sterile, zero-gravity orbital laser labs.
 
 * **Directed-Energy Naval Armaments:** The system’s leading designer of shipboard laser weaponry, producing the **"Wasp" Pulse Laser**, the **"Solarflare" Laser Array**, the **"Eclipse" Particle Beam**, and the massive **"Prometheus" Heavy Laser Array**.
-* **CQV "Shinobi" Stealth Recon:** An ultra-sleek, radar-absorbent reconnaissance corvette engineered for covert surveillance and surgical deep-void insertions.
+* **CQV "Shinobi" Stealth Recon:** An ultra-sleek, radar-absorbent reconnaissance craft engineered for covert surveillance and surgical deep-void insertions.
 * **Smart-Fiber Combatwear:** High-end ballistic coats, armored evening suits, and pressurized smart-mesh flightsuits that provide concealed Tier-2 armor protection.
 * **Precision Tactical Firearms:** Lightweight polymer sidearms and smart-linked machine pistols featuring integrated micro-lasers and electronic biometric safeties.
 
@@ -207,7 +207,7 @@ Redfeather maintains a close, respectful working relationship with its labor uni
 ### Territory, Industry & Signature Assets
 Redfeather operates vast atmospheric assembly yards in Landfall's western basin, alongside orbital fitting stations at Port Zenith.
 
-* **The RF "Kestrel" Multi-Role Corvette:** The quintessential "Corsair’s first ship." Produced in vast numbers, the Kestrel is an agile, modular, and forgiving hull that serves as the backbone of the New Wave.
+* **The RF "Kestrel" Light Patrol Cutter:** The quintessential "Corsair’s first ship." Produced in vast numbers, the Kestrel is a compact, modular, and forgiving craft that serves as the backbone of the New Wave.
 * **The RF "Talon" Light Interceptor:** A high-maneuverability pursuit craft favored by planetary patrol squadrons and independent bounty hunters.
 * **The RF "Falcon" (Vulture) System Patrol Boat:** A durable, long-endurance patrol vessel widely used by colonial law enforcement and frontier security details.
 * **The Western Slipways:** Redfeather’s massive, surface-level manufacturing plants on Landfall, where automated gantry cranes assemble dozens of civilian hulls each month.

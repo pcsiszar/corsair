@@ -39,7 +39,7 @@ Corsair supports three distinct modes of play:
 * **Crew Objective:** Fulfilling sponsor petitions, balancing conflicting faction loyalties, answering to the Oversight Committee, and keeping the peace across the Sphere.
 
 ### 3. Rogue Corsairs (Outlaws)
-* **Status & Resources:** Outlaws operating on the fringes of the law with **ex-sponsors** and an unregistered, jury-rigged, or re-flagged **ship** (such as a GVI "Rusty Hook").
+* **Status & Resources:** Outlaws operating on the fringes of the law with **ex-sponsors** and an unregistered, jury-rigged, or re-flagged **ship** (such as a VW "Rusty Hook").
 * **Campaign Premise:** Former Corsairs who were stripped of their mandates by the Oversight Committee, broke regulations, went rogue, or walked away from corrupt superiors. The crew takes on **mostly legally questionable jobs at best**—black-market salvage, high-stakes smuggling, shadow ops, clandestine extraction, and privateering.
 * **Ex-Sponsors & Backchannels:** Rather than active sponsors, each player chooses an **Ex-Sponsor**. This represents the faction the operative formerly served and might still maintain contact with—leveraging backchannel favors, old comrades, mutual blackmail, or grey-market contracts while dodging official authorities.
 * **Crew Objective:** Evading Flotilla patrol cutters and bounty hunters, paying for illicit ship repairs and black-market ammunition, and surviving in the shadows of the Sphere.

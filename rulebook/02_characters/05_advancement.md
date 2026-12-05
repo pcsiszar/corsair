@@ -133,9 +133,9 @@ triggers a **Rank Evaluation** with your individual Sponsors.
 | Reached Rank | Required Rep | Discretionary Bonus *(Per Character)* | Sponsor Ship Funds *(Crew Pool)* | Unlocked Market Clearance                                                                |
 |--------------|--------------|---------------------------------------|----------------------------------|------------------------------------------------------------------------------------------|
 | **Grade C**  | **15 Rep**   | $\$20,000 \text{ Credits}$            | $\$5,000,000 \text{ Credits}$    | Regional trade networks, commercial hull modifications, standard heavy ordnance.         |
-| **Grade B**  | **40 Rep**   | $\$45,000 \text{ Credits}$            | $\$10,000,000 \text{ Credits}$   | System defense hardware, restricted electronic warfare packages, medium frigate hulls.   |
-| **Grade A**  | **75 Rep**   | $\$75,000 \text{ Credits}$            | $\$25,000,000 \text{ Credits}$   | Military-grade spinal mounts, classified stealth plating, heavy destroyer class chassis. |
-| **Grade S**  | **120 Rep**  | $\$100,000 \text{ Credits}$           | $\$50,000,000 \text{ Credits}$   | Experimental Sponsor black-tech, flagship-tier hulls, orbital-payload weaponry.          |
+| **Grade B**  | **40 Rep**   | $\$45,000 \text{ Credits}$            | $\$10,000,000 \text{ Credits}$   | System defense hardware, restricted electronic warfare packages, medium patrol cutter hulls. |
+| **Grade A**  | **75 Rep**   | $\$75,000 \text{ Credits}$            | $\$25,000,000 \text{ Credits}$   | Military-grade spinal mounts, classified stealth plating, armored gunboat and corvette hulls. |
+| **Grade S**  | **120 Rep**  | $\$100,000 \text{ Credits}$           | $\$50,000,000 \text{ Credits}$   | Experimental Sponsor black-tech, top-tier heavy corvettes, siege-payload weaponry.       |
 
 ## Post-Grade S Prestige
 

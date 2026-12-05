@@ -1,0 +1,5 @@
+{
+  "name": "affinity",
+  "displayName": "Affinity Publisher MCP",
+  "description": "Connects Antigravity to Affinity Publisher's embedded MCP server for automated DTP layout and spread rendering."
+}

@@ -57,9 +57,9 @@ Supplies can be procured at any civilized port, orbital station, or mining colon
 
 ### Cargo Capacities by Ship Size
 A vessel’s internal cargo volume limits the maximum number of Supplies it can haul:
-* **Small Ships (Interceptors, Couriers):** Maximum **10 Supply** (10 days runway)
-* **Medium Ships (Corvettes, Cutters):** Maximum **20 Supply** (20 days runway)
-* **Large Ships (Frigates, Heavy Transports):** Maximum **30 Supply** (30 days runway)
+* **Small Ships (Skiffs, Scouts, Interceptors):** Maximum **10 Supply** (10 days runway)
+* **Medium Ships (Cutters, Patrol Boats, Interdictors):** Maximum **20 Supply** (20 days runway)
+* **Large Ships (Gunboats, Heavy Corvettes):** Maximum **30 Supply** (30 days runway)
 
 ---
 
@@ -129,7 +129,7 @@ When operating far from civilized drydocks, the crew can perform patch repairs t
 ### Professional Drydock Overhauls
 When the vessel is berthed at an orbital station, naval shipyard, or planetary spaceport with heavy drydock gantries, the crew can contract a full overhaul:
 * **Time Required:** **1 Day-to-Day round** (24 hours berthed in drydock) per Hull track repaired.
-* **Restoration Rate:** Restores **1 full Hull track** completely, clearing all Light Wounds and all **Aggravated Wounds**.
+* **Restoration Rate:** Restores **1 full Hull track** completely, clearing all Light Wounds and all **Aggravated Wounds** (and removing any **Impaired** or **Crippled** Ship Attribute penalty tied to that track).
 * **Financial Cost:** Costs **25,000 Credits per track repaired**, paid directly out of the crew's **Ship Fund**.
 
 > **Equipment Upgrades Note:** As established in standard equipment guidelines, installing, calibrating, or swapping mastercrafted weapon and armor upgrade kits takes place naturally during Day-to-Day downtime and costs **0 AP**, provided the operative is aboard ship or has access to a workbench.
@@ -150,9 +150,9 @@ Travel across the Fume system is governed by Newtonian physics and constant fusi
 
 | Transit Scope | Time Required | Fuel Cost | Narrative Scope |
 | :--- | :--- | :--- | :--- |
-| **Between Sibling Moons** | 1 Place-to-Place round (~1 hour) | **1 Supply** | Quick tactical transfers within binary orbit |
-| **Between Binary Moons (Same Giant)** | 1 Day-to-Day round (~8 hours) | **2 Supplies** | Intra-system transfer under constant 1-g burn |
-| **Between Adjacent Gas Giants** | 3 Day-to-Day rounds (72 hours) | **4 Supplies** | Long-haul transit through interplanetary void |
+| **Between Sibling Moons (Binary Pair)** | 1 Place-to-Place round (~1–3 hours) | **1 Supply** | Quick tactical transfers across a shared binary gap |
+| **Between Trojan Moons (Same Giant)** | 1 Day-to-Day round (~8 hours) | **2 Supplies** | Intra-cluster transfer to L4/L5 pairs under 1-g burn |
+| **Between Adjacent Gas Giants** | 3 Day-to-Day rounds (~72 hours) | **4 Supplies** | Long-haul transit across deep interplanetary space |
 
 ---
 

@@ -1,14 +1,14 @@
 # Starship Internal Modules
 
-Internal modules are specialized systems installed within a ship's hull to enhance its operational capabilities, crew safety, or tactical flexibility. Unlike hardpoints, which are reserved for external weaponry, internal modules represent the ship's infrastructure, avionics cores, automated drone hives, and specialized equipment bays.
+Internal modules are specialized compartments, computer racks, and structural upgrades installed inside a ship's hull. While external **Hardpoints** carry weapons, internal modules cover everything behind the armor plate: crash couches, magazine elevators, medical bays, jamming transmitters, and automated repair rigs.
 
-A vessel has a limited capacity for **Module Slots** based on its structural size tier:
+A ship's hull size sets its maximum **Module Slots**:
 
-* **Small Vessels:** 4 Module Slots
-* **Medium Vessels:** 8 Module Slots
-* **Large Capital Ships:** 12 Module Slots
+* **Small Craft:** 4 Module Slots
+* **Medium Craft:** 8 Module Slots
+* **Large Craft (Gunboats & Corvettes):** 12 Module Slots
 
-Each internal module has a **Slot Cost** (typically 1 to 3 slots) that counts against this total capacity.
+Each internal module takes up **1 to 3 Slots**. Unless noted otherwise, **a ship cannot install duplicate copies of the same module** (and a ship can only mount one tier of MedBay at a time).
 
 ---
 
@@ -16,92 +16,85 @@ Each internal module has a **Slot Cost** (typically 1 to 3 slots) that counts ag
 
 | Module Name | Operational Description | Mechanical Effect | Slots | Cost (Credits) |
 |:---|:---|:---|:---:|:---:|
-| **Injector Seats** | High-G inertial dampening crew cradles. | Take half damage from G-Strain (round down). | 1 | 0 |
-| **Extra Ammo Storage** | Expanded magazine drums and battery banks. | Double the ammo capacity of all weapons. | 1 | 350,000 |
-| **Reinforced Bulkheads** | Titanium-composite cross-braces and plating. | Increase Hull Rating by +2 across all tracks. | 1 | 650,000 |
-| **Auto-Loaders** | Rapid-feed hydraulic ammunition handling rams. | Increase Rate of Fire (RoF) by +1 (where applicable). | 1 | 850,000 |
-| **Basic MedBay** | Compact single-bunk automated triage berth. | Recovery tests on the ship receive 1 Upgrade. | 1 | 450,000 |
-| **Advanced MedBay** | Automated trauma suite with surgical drones. | Recovery tests on the ship receive 2 Upgrades. | 2 | 1,200,000 |
-| **Intensive Trauma Suite** | Full clinical biosculpting and surgical gantry. | Recovery tests on the ship receive 3 Upgrades. | 3 | 2,500,000 |
-| **Signal Scrambler** | Broad-spectrum electronic countermeasure array. | +2 Upgrades to Sensor Jam / Radar Jammer actions. | 1 | 1,500,000 |
-| **Fire-Control Computer** | Predictive ballistic and orbital tracking core. | +2 Upgrades to Target Lock actions. | 1 | 1,800,000 |
-| **Advanced Repair Drones** | Smart-autonomous zero-g nanite swarm. | +2 Upgrades to in-combat Repair actions. | 1 | 2,000,000 |
-| **Enhanced Sensor Suite** | High-fidelity cryogenic sensor arrays. | Increase base Target Lock and Sensor Range by +2 km. | 1 | 2,500,000 |
-| **Hangar Bay** | Pressurized launch deck and recovery bay. | Houses 2 Drone-fighters or 1 Shuttle craft. | 3 | 4,000,000 |
-| **Extra Hardpoint** | Structural reinforcement for an additional mount. | Add one Hardpoint of a size already present on ship. | 2 | 5,000,000 |
+| **Injector Seats** | Liquid-cushioned high-G crash cradles. | Raises the safe G-Strain limit from 6 SP to 8 SP. | 1 | 250,000 |
+| **Extra Ammo Storage** | Expanded magazine drums and conveyor racks. | Doubles the Ammo capacity of all ammo-fed weapons. | 1 | 350,000 |
+| **Basic MedBay** | Single-bunk automated triage station. | Recovery tests aboard ship gain +1 Upgrade. | 1 | 450,000 |
+| **Reinforced Bulkheads** | Heavy titanium cross-braces and inner plating. | Increases Hull Rating by +2 across all Hull Tracks. | 1 | 650,000 |
+| **Auto-Loaders** | Hydraulic ammunition rams and fast-feed racks. | Increases weapon Rate of Fire (RoF) limits by +1. | 1 | 850,000 |
+| **Advanced MedBay** | Multi-bed trauma ward with surgical robotics. | Recovery tests aboard ship gain +2 Upgrades. | 2 | 1,200,000 |
+| **Signal Scrambler** | High-output radar and ladar jamming suite. | +2 Upgrades to Radar Jammer tests. | 1 | 1,500,000 |
+| **Fire-Control Computer** | Dedicated lead-computing targeting mainframe. | +2 Upgrades to Target Lock tests. | 1 | 1,800,000 |
+| **Advanced Repair Drones** | Heavy hull-crawler welders and sealant rigs. | +2 Upgrades to in-combat Repair Drones tests. | 1 | 2,000,000 |
+| **Intensive Trauma Suite** | Full surgical bay and tissue-reconstruction ward. | Recovery tests aboard ship gain +3 Upgrades. | 3 | 2,500,000 |
+| **Enhanced Sensor Suite** | Cooled wide-aperture radar and infrared arrays. | Increases Sensor Range by +2 km. | 1 | 2,500,000 |
+| **Extra Hardpoint** | Keel bracing and power conduits for an extra mount. | Adds 1 Hardpoint of a size already present on ship. | 2 | 5,000,000 |
 
 ---
 
 ## Detailed Module Profiles
 
 ### 1. Injector Seats
-*Standard equipment for high-performance interceptors. Uses hydrostatic liquid-immersion cradles and automated cardio-vasoconstrictor drug injectors to prevent cerebral blood pooling during crushing maneuvers.*
-* **Mechanical Effect:** Whenever crew members suffer **G-Strain** (usually during high-Acceleration burns or violent Combat Maneuvers), total damage taken (both Light Wounds and Light Stress) is halved, rounded down.
+*Standard equipment on dedicated interceptors and patrol corvettes. Heavy gimbaled crash cradles lined with pressurized gel cushions and automatic G-suit valves keep blood flowing to the crew's brains during brutal burns.*
+* **Mechanical Effect:** Raises the ship's safe movement limit before triggering **G-Strain** from **6 Success Points to 8 Success Points** on both Macro-Grid *Full Throttle* burns and Dogfight *Combat Maneuvers* (crew members only suffer G-Strain for each Success Point spent beyond 8).
 * **Slot Cost:** 1 Slot
-* **Cost:** 0 Credits (Standard equipment on high-G combat craft)
+* **Cost:** 250,000 Credits *(Comes pre-installed at no extra cost on ships that list it in their standard loadout.)*
 
 ### 2. Extra Ammo Storage
-*High-density armored ammunition drums and conveyor elevators tucked into cargo voids and structural keels.*
-* **Mechanical Effect:** Doubles the **Ammunition** capacity of all kinetic slugthrowers, railguns, and missile/torpedo pods installed on the ship. Has no effect on reactor-powered lasers or particle beams.
+*Armored magazine drums and belt-fed ammunition hoists tucked into spare hull spaces alongside the keel.*
+* **Mechanical Effect:** Doubles the **Ammo** capacity of all finite-ammunition kinetic cannons, railguns, mine dispensers, missiles, and torpedoes mounted on the ship. Has no effect on weapons with `Unlimited` ammunition.
 * **Slot Cost:** 1 Slot
 * **Cost:** 350,000 Credits
 
-### 3. Reinforced Bulkheads
-*Titanium-foam composite cross-braces and ceramic arrestor plates welded along internal keels and structural frames.*
-* **Mechanical Effect:** Permanently increases the ship's **Hull Rating by +2**. This expands every individual track segment across the vessel's Hull Condition Track (e.g., a Hull Rating 10 with 4 tracks of 10 becomes 4 tracks of 12).
+### 3. MedBay Installations (Basic, Advanced, Intensive)
+*Dedicated shipboard medical rooms ranging from a cramped single-bunk auto-doc alcove to a full surgical ward stocked with diagnostic scanners, blood synthesizers, and sterile recovery beds. Only one MedBay tier can be installed on a ship at a time.*
+* **Basic MedBay (1 Slot • 450,000 CR):** A compact triage berth. All **Short Rest** and **Long Rest** recovery tests made aboard the ship gain **+1 Upgrade**.
+* **Advanced MedBay (2 Slots • 1,200,000 CR):** A multi-bed trauma room with automated surgical arms. All **Short Rest** and **Long Rest** recovery tests made aboard gain **+2 Upgrades**.
+* **Intensive Trauma Suite (3 Slots • 2,500,000 CR):** A full hospital ward capable of deep trauma reconstruction in deep space. All **Short Rest** and **Long Rest** recovery tests made aboard gain **+3 Upgrades**.
+
+### 4. Reinforced Bulkheads
+*Welded titanium cross-beams, shock-absorbing honeycombs, and internal spall liners bolted directly along the ship's structural ribs.*
+* **Mechanical Effect:** Permanently increases the ship's **Hull Rating by +2**, adding 2 segments to every individual Track on the ship's Hull Condition Track (for example, 4 tracks of 10 segments become 4 tracks of 12).
 * **Slot Cost:** 1 Slot
 * **Cost:** 650,000 Credits
 
-### 4. Auto-Loaders
-*High-speed hydraulic rams and smart-sorting magazines that rapidly cycle heavy rounds and missile racks.*
-* **Mechanical Effect:** Increases the **Rate of Fire (RoF)** of all Unguided kinetic weapons and all Guided missile/torpedo weapons by **+1 per turn/round**. Does not apply to continuous-wave lasers or weapons that already possess an "Unlimited" RoF.
+### 5. Auto-Loaders
+*High-speed hydraulic loading rams and rotary feed carousels that slam fresh shells and missiles into the breech in seconds.*
+* **Mechanical Effect:** Increases the **Rate of Fire (RoF)** limit of all ammo-fed Unguided and Guided ship weapons by **+1** (for example, `1 / turn` becomes `2 / turn`, and `1 / round` becomes `2 / round`). Has no effect on weapons that already have an `Unlimited` RoF.
 * **Slot Cost:** 1 Slot
 * **Cost:** 850,000 Credits
 
-### 5. MedBay Installations (Basic, Advanced, Intensive)
-*Dedicated medical compartments ranging from compact auto-doc berths to full clinical surgical gantries, equipped with diagnostic scanners, synthetic tissue knitters, and emergency life support.*
-* **Basic MedBay (1 Slot • 450,000 CR):** A compact single-bunk automated triage station. Any **Recovery** tests (including Long Rest) performed while on board the ship receive **1 Upgrade**.
-* **Advanced MedBay (2 Slots • 1,200,000 CR):** A multi-bed automated trauma suite with surgical drones. Any **Recovery** tests performed on board receive **2 Upgrades**.
-* **Intensive Trauma Suite (3 Slots • 2,500,000 CR):** A full clinical hospital bay with cryogenic pods and organ synthesizers. Any **Recovery** tests performed on board receive **3 Upgrades**.
-
 ### 6. Signal Scrambler
-*A suite of active jamming emitters, noise transmitters, and false ladar repeaters designed to shatter hostile sensor locks.*
-* **Mechanical Effect:** Grants **+2 Upgrades** to all **Sensor Jam** actions and Engineer *Radar Jammer* tests performed by the crew.
+*Banks of high-powered noise emitters and decoy transponders wired along the outer hull to blind enemy targeting radars.*
+* **Mechanical Effect:** Grants **+2 Upgrades** to all **Radar Jammer** tests (`Knowledge + Systems`) made by the crew to break enemy Target Locks.
 * **Slot Cost:** 1 Slot
 * **Cost:** 1,500,000 Credits
 
 ### 7. Fire-Control Computer
-*A dedicated processing mainframe integrating optical lead solvers and predictive orbital algorithms to assist gunners.*
-* **Mechanical Effect:** Grants **+2 Upgrades** to all **Target Lock** actions performed by the Gunner.
+*An auxiliary targeting computer running fast optical tracking and lead-prediction software for the gunnery stations.*
+* **Mechanical Effect:** Grants **+2 Upgrades** to all **Target Lock** tests (`Systems`) made by the Gunner.
 * **Slot Cost:** 1 Slot
 * **Cost:** 1,800,000 Credits
 
 ### 8. Advanced Repair Drones
-*Smart-autonomous maintenance nanobot swarms and zero-G repair crawlers that deploy through internal conduits into vacuum.*
-* **Mechanical Effect:** Grants **+2 Upgrades** to all in-combat **Repair** actions performed by the Engineer.
+*Expanded external bays housing magnetic hull-crawler drones fitted with heavy arc welders, patch plates, and rapid-curing sealant foam.*
+* **Mechanical Effect:** Grants **+2 Upgrades** to all in-combat **Repair Drones** tests (`Knowledge + Systems`) made by the Engineer.
 * **Slot Cost:** 1 Slot
 * **Cost:** 2,000,000 Credits
 
 ### 9. Enhanced Sensor Suite
-*High-fidelity cryogenic sensors, cooled infrared arrays, and wide-aperture ladar receivers.*
-* **Mechanical Effect:** Increases the vessel's base **Sensor Range by +2 km** beyond its standard rating (2x Systems + 2 km).
+*Liquid-cooled infrared telescopes and wide-baseline radar dishes recessed behind protective hull shutters.*
+* **Mechanical Effect:** Increases the ship's **Sensor Range by +2 km** above its normal base (`(Systems × 2) + 2 km`).
 * **Slot Cost:** 1 Slot
 * **Cost:** 2,500,000 Credits
 
-### 10. Hangar Bay
-*Pressurized launch decks, magnetic recovery winches, and rapid-refueling umbilicals installed inside large internal cavities.*
-* **Mechanical Effect:** Can house and service either **2 Drone-fighters** or **1 Personnel Shuttle**. Craft inside can be launched or recovered during combat.
-* **Slot Cost:** 3 Slots
-* **Cost:** 4,000,000 Credits
-
-### 11. Extra Hardpoint
-*Structural keelson reinforcement, dedicated power bus tapping, and external mounting collars allowing an additional weapon installation.*
-* **Mechanical Effect:** Adds **one Hardpoint** of a size (Small, Medium, or Large) already present on the ship. A ship can only install this module once.
+### 10. Extra Hardpoint
+*Heavy structural framing, recoil bracing, and high-voltage power trunks cut into the outer hull to support an additional weapon mount.*
+* **Mechanical Effect:** Adds **1 Hardpoint** of a size (`Small`, `Medium`, or `Large`) that the ship already possesses on its base frame.
 * **Slot Cost:** 2 Slots
 * **Cost:** 5,000,000 Credits
 
 ---
 
-## Modular Retrofitting & Shipyard Logistics
+## Shipyard Retrofitting
 
-Installing or replacing internal modules requires docking at an authorized orbital drydock, naval station, or asteroid shipyard. Shipwrights charge standard installation labor fees equal to **10% of the module's purchase price**. Fitting a 1-slot module takes roughly **24 to 48 hours**, while major structural overhauls (such as installing a Hangar Bay or Extra Hardpoint) require **1 to 2 weeks of orbital berth time**.
+Installing, swapping, or removing internal modules requires berthing at a civilized spaceport, orbital drydock, or industrial shipyard. Yard crews charge a standard installation fee equal to **10% of the module's purchase price** (removing an old module to free up slots is included in the work). Bolting in a 1-slot module takes **1 to 2 days (1–2 Day-to-Day rounds)**, while major structural work—such as cutting in an **Intensive Trauma Suite** or **Extra Hardpoint**—takes **1 to 2 weeks** in drydock.

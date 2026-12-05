@@ -1,10 +1,14 @@
 {
   "mcpServers": {
-    "markdown-collab": {
-      "type": "http",
-      "url": "${MARKDOWN_COLLAB_MCP_URL:-http://127.0.0.1:53880/mcp}",
-      "headers": {
-        "Authorization": "Bearer ${MARKDOWN_COLLAB_MCP_TOKEN}"
+    "affinity": {
+      "command": "C:\\Users\\csisz\\AppData\\Roaming\\Python\\Python313\\Scripts\\mcp-proxy.exe",
+      "args": [
+        "--transport",
+        "sse",
+        "http://localhost:6767/sse"
+      ],
+      "env": {
+        "NO_PROXY": "localhost,127.0.0.1"
       }
     }
   }
