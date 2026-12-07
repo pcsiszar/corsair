@@ -83,58 +83,101 @@ Author notes, prefaces, and preambles (e.g., `Acknowledgments.md`) should use an
 
 ---
 
-## 3. The Hard Sci-Fi Visual Design System
+## 3. The Locked-In House Style — "Corsair Hull & Datapad" (Specimen L)
 
-Affinity Publisher scripts must instantiate the standardized Corsair visual design tokens:
+All Affinity Publisher chapters must implement the approved **Corsair Hull & Datapad** house style established in [`affinity/designs/Specimen_L_Corsair_Grit.afpub`](file:///c:/Users/csisz/IdeaProjects/corsair/affinity/designs/Specimen_L_Corsair_Grit.afpub) and [`affinity/designs/scripts/specimen_l_corsair_grit.js`](file:///c:/Users/csisz/IdeaProjects/corsair/affinity/designs/scripts/specimen_l_corsair_grit.js).
 
 ### 3.1. Palette Tokens
 ```javascript
 const { RGBA8 } = require('/colours.js');
 
-const colDarkVoid       = RGBA8(10, 14, 23);     // #0A0E17 Deep space void
-const colNavyCard       = RGBA8(15, 23, 42);     // #0F172A Tactical card background
-const colPaperBg        = RGBA8(248, 250, 252);  // #F8FAFC Crisp reading paper
-const colBodyText       = RGBA8(15, 23, 42);     // #0F172A Deep charcoal body text
-const colAmber          = RGBA8(245, 158, 11);   // #F59E0B Caution / thruster amber
-const colAmberDark      = RGBA8(217, 119, 6);    // #D97706 Deep amber / headers
-const colAmberBox       = RGBA8(254, 249, 235);  // #FEF9EB Warm amber callout background
-const colAmberBoxBorder = RGBA8(245, 158, 11);   // #F59E0B Amber callout border
-const colCyan           = RGBA8(6, 182, 212);    // #06B6D4 Sensor cyan
-const colCyanDark       = RGBA8(2, 132, 199);    // #0284C7 Deep beacon blue
-const colCyanBox        = RGBA8(240, 249, 255);  // #F0F9FF Cool cyan callout background
-const colCyanBoxBorder  = RGBA8(56, 189, 248);   // #38BDF8 Cyan callout border
-const colSlate          = RGBA8(100, 116, 139);  // #64748B Secondary metadata
-const colSlateDark      = RGBA8(51, 65, 85);     // #334155 Borders / structural dividers
-const colSlateLight     = RGBA8(226, 232, 240);  // #E2E8F0 Hairlines & grids
-const colWhite          = RGBA8(255, 255, 255);  // #FFFFFF Pure white
+const colGlacier    = RGBA8(238, 243, 249);       // #EEF3F9 Base page ground
+const colSphereVeil = RGBA8(242, 247, 253, 145);  // Soft glacier veil over bg_sphere.jpg
+const colWhite      = RGBA8(255, 255, 255);       // #FFFFFF Banner & callout light text
+const colCardGlass  = RGBA8(255, 255, 255, 232);  // Table odd rows
+const colIceTint    = RGBA8(228, 238, 249, 234);  // Table even rows
+const colHull       = RGBA8(11, 25, 46);          // #0B192E Deep Hull Navy (banners, drop shadows, bold ink)
+const colBodyInk    = RGBA8(23, 37, 59);          // #17253B Body prose ink
+const colCobalt     = RGBA8(0, 91, 181);          // #005BB5 Cobalt Blue (H1/H2 gradient end, table headers, accents)
+const colCerulean   = RGBA8(2, 132, 199);         // #0284C7 Cerulean (banner divider, secondary blue)
+const colSkyBright  = RGBA8(56, 189, 248);        // #38BDF8 Chapter subtitle on dark hull banner
+const colOrange     = RGBA8(242, 92, 5);          // #F25C05 Re-Entry Blaze Orange (H3/H4 banners, key rules)
+const colOrangeDeep = RGBA8(198, 65, 0);          // #C64100 Deep Blaze (H3/H4 gradient end, inline code/keywords)
+const colSlate      = RGBA8(84, 102, 128);        // #546680 Secondary metadata
+const colBorder     = RGBA8(178, 198, 222);       // #B2C6DE Structural hairlines & table borders
 ```
 
 ### 3.2. Typography Fonts & Roles
+Install bundled project fonts from `assets/fonts/` (`Goldman-Bold.ttf`, `ChakraPetch-Bold.ttf`, `ChakraPetch-SemiBold.ttf`, `ChakraPetch-Regular.ttf`). **Affinity MCP Gotcha**: `Font` objects expose `.postscriptName` and `.weight` (NOT `.styleName`), so always resolve font weights via `resolveFontByName`:
+
 ```javascript
 const { FontFamily } = require('/fonts.js');
 
-const bahnFamily    = FontFamily.all.find(f => f.name === 'Bahnschrift');
-const segoeFamily   = FontFamily.all.find(f => f.name === 'Segoe UI');
-const consolasFam   = FontFamily.all.find(f => f.name === 'Consolas');
+function resolveFontByName(familyName, preferBold = true) {
+    const fam = FontFamily.all.find(f => f.name === familyName);
+    if (!fam) return null;
+    const cands = [];
+    for (let i = 0; i < 16; i++) {
+        try {
+            const f = fam.getFont(i);
+            if (!f) break;
+            const ps = (f.postscriptName || String(f) || '').toLowerCase();
+            cands.push({ f, ps, weight: Number(f.weight || 0) });
+        } catch (e) { break; }
+    }
+    if (!cands.length) return null;
+    if (preferBold) {
+        return (cands.find(c => c.ps.includes('bold') && !c.ps.includes('semi'))
+            || cands.find(c => c.weight >= 700)
+            || cands[cands.length - 1]).f;
+    }
+    return (cands.find(c => c.ps.includes('semibold') || c.ps.includes('semi'))
+        || cands.find(c => c.weight === 600)
+        || cands[0]).f;
+}
 
-const fontDisplay    = bahnFamily  ? bahnFamily.getFont(14)  : null; // Bahnschrift Bold
-const fontHeading    = bahnFamily  ? bahnFamily.getFont(12)  : null; // Bahnschrift Bold Condensed
-const fontSubHeading = bahnFamily  ? bahnFamily.getFont(9)   : null; // Bahnschrift SemiBold Condensed
-const fontLabel      = bahnFamily  ? bahnFamily.getFont(6)   : null; // Bahnschrift Condensed
-const fontMono       = consolasFam ? consolasFam.getFont(1)  : null; // Consolas Bold / Tech Mono
-const fontBody       = segoeFamily ? segoeFamily.getFont(4)  : null; // Segoe UI Regular
-const fontBodyBold   = segoeFamily ? segoeFamily.getFont(8)  : null; // Segoe UI Bold
-const fontBodyItalic = segoeFamily ? segoeFamily.getFont(5)  : null; // Segoe UI Italic
+const fontHeroBold    = resolveFontByName('Goldman', true);          // Unified H1–H4 headings, card titles, pull-quotes, page folio
+const fontDisplayBold = resolveFontByName('Chakra Petch', true);     // Table headers, spec headings
+const fontDisplaySemi = resolveFontByName('Chakra Petch', false);    // Running headers/footers, chapter subtitles
+
+const bahnFam     = FontFamily.all.find(f => f.name === 'Bahnschrift');
+const corbelFam   = FontFamily.all.find(f => f.name === 'Corbel');
+const consolasFam = FontFamily.all.find(f => f.name === 'Consolas');
+
+const fontBody     = bahnFam     ? bahnFam.getFont(8)     : null;    // Bahnschrift Regular (33.5 px print-scale body)
+const fontBodySemi = bahnFam     ? bahnFam.getFont(11)    : null;    // Bahnschrift SemiBold (GM notes)
+const fontBodyBold = bahnFam     ? bahnFam.getFont(14)    : null;    // Bahnschrift Bold (inline bold terms)
+const fontBodyItal = corbelFam   ? corbelFam.getFont(3)   : null;    // Corbel Italic (34.5 px inline italics)
+const fontMono     = consolasFam ? consolasFam.getFont(0) : null;    // Consolas Regular
+const fontMonoBold = consolasFam ? consolasFam.getFont(2) : null;    // Consolas Bold (29.5 px dice formulas & numbers)
 ```
 
-### 3.3. Heading Scale & Spacing Invariants (300 DPI / 3508 pt Canvas)
-On a 3508 pt canvas, body text is 28–30 pt. Subheadings that use default or small `spaceBefore` (e.g. 30–50 pt) visually merge into preceding paragraphs. Always adhere to these scale and spacing invariants:
+### 3.3. Print-Scale Typography & Banner Hierarchy (300 DPI / 3508 px A4 Canvas)
+All headings use **ALL-CAPS `Goldman Bold`** optically centered vertically inside colored banners via `goldmanCenterY`:
 
-- **H1 (Chapter Openers)**: 62 pt Bahnschrift Bold Condensed (`colNavyCard`), 2 pt horizontal accent rule (`colAmber`) below.
-- **H2 (Major Sections)**: 56–58 pt Bahnschrift Bold Condensed (`colNavyCard`), `spaceBefore: 80–90 pt`, `spaceAfter: 18 pt`, `isSumBeforeAndAfterSpace: true`.
-- **H3 (Subchapters & Topics)**: 44–46 pt Bahnschrift Bold Condensed (`colAmberDark` or `colNavyCard`), `spaceBefore: 70–80 pt`, `spaceAfter: 16 pt`, `isSumBeforeAndAfterSpace: true`.
-- **H3 at Column Top**: When an H3 starts at the very top of a column, set `spaceBefore: 0 pt` (`paH3Top`).
-- **Body Text**: 28–30 pt Segoe UI Regular (`colBodyText`), `relativeLeading: 1.44–1.46`, `spaceAfter: 16–18 pt`.
+```javascript
+// Goldman-Bold.ttf has capHeight = 588/1000, hhea.ascent = 900.
+// Optically centers ALL-CAPS Goldman Bold inside visible banner height (visH = h - ruleH).
+function goldmanCenterY(boxY, visH, fontSize) {
+    return boxY + Math.round(visH / 2 - fontSize * 0.24);
+}
+```
+
+- **H1 Chapter Opener Banner (`2160 × 228 px`)**: Battle-scarred hull plate (`banner_spaceship_hull.png`) + Winged Split Corsair Star (`icon_corsair_star.png`, `164 px` tall) + Blaze-Orange chapter numeral asset (`chapters/chapter_00.png`–`chapter_15.png`, `128 px` tall) + cerulean vertical divider + white `Goldman Bold` (`66 px`) title & `Chakra Petch SemiBold` (`25 px`, `colSkyBright`) subtitle.
+- **H2 Major Section Banner (`COL_W × 76 px`)**: White `Goldman Bold` (`35 px`) on `colHull → colCobalt` linear gradient banner + `4 px` `colOrange` bottom rule + soft drop shadow.
+- **H3 Subchapter Banner (`COL_W × 60 px`)**: White `Goldman Bold` (`28 px`) on `colOrange → colOrangeDeep` linear gradient banner + `3.5 px` `colHull` bottom rule.
+- **H4 Minor Subhead Tag (`~480 × 46 px`)**: White `Goldman Bold` (`23 px`) on compact top-right-chamfered (`cutTR = 11`) `colOrangeDeep → colOrange` tag + `2.5 px` `colHull` bottom rule.
+- **Body Prose**: `33.5 px` `Bahnschrift Regular` (`colBodyInk`, `relativeLeading: 1.38`, `spaceAfter: 16`, ~62 chars/line — standard 9.5–10 pt TTRPG print measure). Inline italics in `34.5 px` `Corbel Italic`; inline dice/mechanics in `29.5 px` `Consolas Bold`.
+
+### 3.4. Approved Hardware Plates & Chapter Badges (`assets/images/hardware/`)
+Stage all hardware plates and chapter badges into `~/Desktop/corsair_generated_assets/` (and `~/Desktop/corsair_generated_assets/chapters/`) before running Affinity scripts:
+- `bg_sphere.jpg` — Cover-scaled orbital chart background beneath `colSphereVeil` (`RGBA8(242, 247, 253, 145)`).
+- `icon_corsair_star.png` — Winged Split Corsair Star emblem (used in H1 chapter opener & `44 px` tall in running footer).
+- `banner_spaceship_hull.png` (`2160 × 228`) — Lean 9-sliced battle-scarred hull banner for H1 chapter openers.
+- `panel_hull_breach_callout.png` (`1045 × 355`) — Dark hull bulkhead callout for rules sidebars (`29.5 px` white body, `26 px` `colOrange` `Goldman Bold` title).
+- `panel_rugged_datapad.png` (`1045 × 435`) — Light-screen ruggedized datapad for play examples (`31 px` `colBodyInk` body, `26 px` `colCobalt` `Goldman Bold` title).
+- `panel_bulkhead_gm.png` (`1045 × 315`) — Weathered amber-trimmed bulkhead placard for GM Notes (`30.5 px` `Bahnschrift SemiBold`, `25.5 px` `colOrangeDeep` `Goldman Bold` title).
+- `chapters/chapter_00.png` through `chapters/chapter_15.png` — Pre-rendered transparent Blaze-Orange industrial chapter numeral badges (regenerated via `assets/scripts/slice_chapter_numbers.py`; plates processed via `assets/scripts/process_hardware_plates.py`).
 
 ---
 
@@ -143,9 +186,10 @@ On a 3508 pt canvas, body text is 28–30 pt. Subheadings that use default or sm
 Affinity Publisher documents must establish standard master spreads using `NodeChildType.MasterSpread`:
 
 1. **A-Master (Standard Rules Spread)**:
-   - **Running Header (Verso / Left Page)**: Clean Book Title (e.g., `CORSAIR ROLEPLAYING GAME` or `CORSAIR`) in 20 pt Bahnschrift Condensed (`colSlate`), underscored by a `colSlateLight` hairline. Never insert fake telemetry or slash tags (e.g., `// SYSTEM SPECIFICATIONS // 518 AA`).
-   - **Running Header (Recto / Right Page)**: Clean Chapter Title (e.g., `WELCOME TO CORSAIR` or `CORE RULES ENGINE`) in 20 pt Bahnschrift Condensed (`colSlate`), underscored by a `colSlateLight` hairline.
-   - **Running Footers**: Thin hairline above footers, clean folio / page number (`colAmberDark` or `colSlate`) on outer margins. Omit arbitrary volume/chapter slash tags.
+   - **Running Header (Verso / Left Page)**: Clean Book Title (`CORSAIR ROLEPLAYING GAME`) in `23 px` `Chakra Petch SemiBold` (`colCobalt`), underscored by a `2 px` `colBorder` hairline with a `180 × 4 px` `colOrange` accent tab. Never insert fake telemetry or slash tags.
+   - **Running Header (Recto / Right Page)**: Clean Chapter Title in `23 px` `Chakra Petch SemiBold` (`colOrangeDeep`), right-aligned.
+   - **Running Footers**: `2 px` `colBorder` hairline above footers, miniature `44 px` `icon_corsair_star.png` + book/chapter title (`23 px` `Chakra Petch SemiBold`, `colCobalt`), and `31 px` `Goldman Bold` (`colOrange`) folio on outer margins. Omit arbitrary volume/chapter slash tags.
+   - **Page Top/Bottom Trim**: `10 px` `colCobalt` + `5 px` `colOrange` full-bleed trim bars at top and bottom edges.
 2. **B-Master (Chapter Opener)**:
    - Header suppressed; full-width chapter title banner, introductory narrative deck, and bottom pagination.
 3. **C-Master (Full Bleed Artwork)**:
@@ -354,9 +398,9 @@ if __name__ == '__main__':
 
 When evaluating rendered spread previews (`spread_*_preview.jpg`):
 
-- [ ] **No Overset Text**: Confirm that no text frame terminates with a red overset marker or missing copy.
-- [ ] **Baseline Grid Alignment**: Verify horizontal alignment of body text lines across columns.
+- [ ] **No Overset Text**: Programmatically verify `tf.node.textFrameInterface.textFlow.getOverflowInfo().state` is `None` or `Safe` (`TOTAL_OVERFLOWS=0`) across all tracked frames, and visually confirm no red overset markers.
+- [ ] **MCP Parameter Names**: Always pass `document_session_uuid` and `spread_index` (snake_case) to `render_spread`.
+- [ ] **Baseline Grid & Optical Centering**: Verify horizontal alignment of body text lines across columns and optical vertical centering (`goldmanCenterY`) of all H2/H3/H4 banner headings.
 - [ ] **Gutter Creep Safety**: Confirm that all inner column text remains at least 190 pt (16 mm) away from the spine center fold.
 - [ ] **Heading Keep Rules**: Ensure no headers sit alone at the bottom of a column without at least 2 lines of body text below them.
-- [ ] **Rectangular & Accent Alignment**: Confirm clean rectangular geometry (`ShapeCornerType.None`) and vertical color accent tabs align flush with text frame boundaries without chamfers or octagons.
-- [ ] **Contrast Verification**: Ensure dark text (`colNavyCard`) on light pages (`colPaperBg`) and light text (`colAmber`/`colCyan`) on dark cards have high contrast for readability.
+- [ ] **Hardware Plate Safe Insets & Contrast**: Confirm text inside `panel_hull_breach_callout.png`, `panel_rugged_datapad.png`, and `panel_bulkhead_gm.png` clears all riveted bezels cleanly with high contrast.
