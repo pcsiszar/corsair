@@ -159,7 +159,7 @@ def build_manifest_toc() -> list:
     # Assign logical starting folio numbers based on estimated word-count page spans (starts at p. 1 after Front Matter, or Front Matter p. ii..9, Chapter 1 at p. 10)
     # Wait: let's compute clean, deterministic sequential page numbers based on estimated_2col_pages!
     ast_dir = DESKTOP_ASSETS / "ast"
-    page_cursor = 10  # Pages 1-9 are Front Matter!
+    page_cursor = 9  # Pages 1-8 are Front Matter (Chapter 1 opens on Page 9 Recto)
     for e in entries:
         etype = e.get("type", "chapter")
         if etype == "front_matter":
@@ -169,7 +169,7 @@ def build_manifest_toc() -> list:
                     {"label": "Preamble: A Note From the Author", "page": "2"},
                     {"label": "Welcome to Corsair & Reader's Guide", "page": "4"},
                     {"label": "Welcome to the Sphere", "page": "6"},
-                    {"label": "The Corsairs of the Sphere", "page": "8"},
+                    {"label": "The Corsairs of the Sphere", "page": "7"},
                 ],
             })
             continue

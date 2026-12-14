@@ -402,5 +402,6 @@ When evaluating rendered spread previews (`spread_*_preview.jpg`):
 - [ ] **MCP Parameter Names**: Always pass `document_session_uuid` and `spread_index` (snake_case) to `render_spread`.
 - [ ] **Baseline Grid & Optical Centering**: Verify horizontal alignment of body text lines across columns and optical vertical centering (`goldmanCenterY`) of all H2/H3/H4 banner headings.
 - [ ] **Gutter Creep Safety**: Confirm that all inner column text remains at least 190 pt (16 mm) away from the spine center fold.
-- [ ] **Heading Keep Rules**: Ensure no headers sit alone at the bottom of a column without at least 2 lines of body text below them.
+- [ ] **Heading & Lead-In Keep Rules**: Never leave a header alone at the bottom of a column, and never start a section at the bottom of a page/column with only 1–2 lines (or a colon-terminated list lead-in) before the rest flows onto the next column/page — push the entire heading/lead-in over cleanly.
+- [ ] **Full-Width Italic Lead-In Decks**: Reserve dark hull callout plates (`panel_hull_breach_callout.png`) for concise rules sidebars (1 short paragraph); render multi-paragraph narrative introductions (e.g., *The Elevator Pitch*, *The Setting at a Glance*) as full-width italic decks spanning both columns beneath the section banner.
 - [ ] **Hardware Plate Safe Insets & Contrast**: Confirm text inside `panel_hull_breach_callout.png`, `panel_rugged_datapad.png`, and `panel_bulkhead_gm.png` clears all riveted bezels cleanly with high contrast.
