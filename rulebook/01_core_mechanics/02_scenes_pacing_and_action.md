@@ -24,6 +24,12 @@ quickly cover a long journey.
 * **Moment to Moment:** This is the most "zoomed-in" level of play, where every second counts. This is for high-stakes
   situations like combat, a frantic chase, or a tense negotiation.
 
+| Pacing | Round | Budget | Typical Scope |
+| --- | --- | --- | --- |
+| **Day to Day** | Full day | `3 AP` | Travel, repairs, downtime |
+| **Place to Place** | Min–hrs | `3 AP` | Exploring sites, investigation |
+| **Moment to Moment** | ~12 sec | `3 AP` | Combat, chases, standoffs |
+
 ## Action Points
 
 Action Points are the currency you spend to perform any sort of action requiring a test. Every Test you take, regardless of it's kind, requires 1 Action Point.

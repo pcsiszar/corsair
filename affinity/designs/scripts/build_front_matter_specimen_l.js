@@ -31,7 +31,7 @@ for (const d of Array.from(Document.all)) {
 // 1. LOAD ASSETS FROM DESKTOP SANDBOX
 // ----------------------------------------------------------------------------
 const assetsDir     = Application.userDesktopPath + '/corsair_generated_assets';
-const bmCover       = Bitmap.loadFromFile(assetsDir + '/cover_starship.jpg');
+const bmCover       = Bitmap.loadFromFile(assetsDir + '/cover_active.jpg');
 const bmBgSphere    = Bitmap.loadFromFile(assetsDir + '/bg_sphere.jpg');
 const bmStar        = Bitmap.loadFromFile(assetsDir + '/icon_corsair_star.png');
 const bmChapter00   = Bitmap.loadFromFile(assetsDir + '/chapters/chapter_00.png');
@@ -533,53 +533,51 @@ function decorateSingleVersoSpread(sp, versoPageNum, pageTitle) {
     addRect(sp, 0, PH - 20, PW, 6, colOrange);
     addRect(sp, 0, PH - 14, PW, 14, colCobalt);
 
-    // Top Title Hull Plate
-    const topX = 140, topY = 175, topW = 2200, topH = 320;
+    // Top Title Hull Plate (raised cleanly into upper sky so both moons have full clearance)
+    const topX = 140, topY = 105, topW = 2200, topH = 278;
     const topPlate = addRect(sp, topX, topY, topW, topH, colHullGlass);
     applyDropShadow(topPlate, RGBA8(0, 0, 0), 0.55, 36.0, 16.0, -0.85);
     addRect(sp, topX, topY, 18, topH, colOrange);
     addRect(sp, topX, topY, topW, 4, colCobalt);
     addRect(sp, topX, topY + topH - 6, topW, 6, colOrange);
 
-    const cStarH = 216;
+    const cStarH = 192;
     const cStarW = Math.round(cStarH * (bmStar.width / bmStar.height));
-    const cStarNode = addImage(sp, topX + 58, topY + Math.round((topH - cStarH) / 2), cStarW, cStarH, bmStar);
+    const cStarNode = addImage(sp, topX + 54, topY + Math.round((topH - cStarH) / 2), cStarW, cStarH, bmStar);
     applyDropShadow(cStarNode, RGBA8(0, 0, 0), 0.50, 16.0, 6.0, -0.85);
 
-    addRect(sp, topX + 86 + cStarW, topY + 54, 3.0, topH - 108, colCerulean);
+    addRect(sp, topX + 82 + cStarW, topY + 46, 3.0, topH - 92, colCerulean);
 
     const sbTitle = StoryBuilder.create(); sbTitle.setToFrameTextDefaultStyle(doc.dpi, doc.format);
-    sbTitle.setGlyphAtts(mkG(fontHeroBold, 146, colWhite, 0.05));
-    sbTitle.setParagraphAtts(mkP(0, 14, 1.0));
+    sbTitle.setGlyphAtts(mkG(fontHeroBold, 136, colWhite, 0.05));
+    sbTitle.setParagraphAtts(mkP(0, 10, 1.0));
     sbTitle.addText('CORSAIR');
     sbTitle.addParagraphBreak();
-    sbTitle.setGlyphAtts(mkG(fontDisplaySemi, 29, colSkyBright, 0.07));
+    sbTitle.setGlyphAtts(mkG(fontDisplaySemi, 27, colSkyBright, 0.07));
     sbTitle.setParagraphAtts(mkP(0, 0, 1.15));
     sbTitle.addText('A TABLETOP ROLEPLAYING GAME OF FRONTIER ADVENTURE & VOID SURVIVAL');
-    addFrame(sp, topX + 124 + cStarW, topY + 52, topW - (154 + cStarW), 235, sbTitle, 'Cover_Title');
+    addFrame(sp, topX + 118 + cStarW, topY + 40, topW - (148 + cStarW), 215, sbTitle, 'Cover_Title');
 
-    // Bottom Core Rulebook Plate
-    const botX = 140, botY = 3110, botW = 2200, botH = 190;
+    // Bottom Core Rulebook Plate (compact on lower-left, completely clear of the Naga's knee and clawed foot)
+    const botX = 120, botY = 3195, botW = 810, botH = 175;
     const botPlate = addRect(sp, botX, botY, botW, botH, colHullGlass);
     applyDropShadow(botPlate, RGBA8(0, 0, 0), 0.55, 32.0, 14.0, -0.85);
     addRect(sp, botX, botY, 14, botH, colOrange);
     addRect(sp, botX, botY + botH - 5, botW, 5, colCobalt);
 
     const sbBotL = StoryBuilder.create(); sbBotL.setToFrameTextDefaultStyle(doc.dpi, doc.format);
-    sbBotL.setGlyphAtts(mkG(fontHeroBold, 42, colOrange, 0.04));
-    sbBotL.setParagraphAtts(mkP(0, 10, 1.05));
+    sbBotL.setGlyphAtts(mkG(fontHeroBold, 36, colOrange, 0.04));
+    sbBotL.setParagraphAtts(mkP(0, 6, 1.05));
     sbBotL.addText('CORE RULEBOOK');
     sbBotL.addParagraphBreak();
-    sbBotL.setGlyphAtts(mkG(fontDisplaySemi, 26, colWhite, 0.05));
-    sbBotL.setParagraphAtts(mkP(0, 0, 1.15));
+    sbBotL.setGlyphAtts(mkG(fontDisplaySemi, 22, colWhite, 0.04));
+    sbBotL.setParagraphAtts(mkP(0, 4, 1.15));
     sbBotL.addText('AUTHOR & LEAD DESIGNER: PÉTER CSISZÁR');
-    addFrame(sp, botX + 54, botY + 42, 1300, 120, sbBotL, 'Cover_BotLeft');
-
-    const sbBotR = StoryBuilder.create(); sbBotR.setToFrameTextDefaultStyle(doc.dpi, doc.format);
-    sbBotR.setGlyphAtts(mkG(fontDisplaySemi, 26, colSkyBright, 0.06));
-    sbBotR.setParagraphAtts(mkP(0, 0, 1.15, ParagraphAlignXType.Right));
-    sbBotR.addText('VERSION ' + BUNDLE.version);
-    addFrame(sp, botX + botW - 540, botY + 78, 490, 48, sbBotR, 'Cover_BotRight');
+    sbBotL.addParagraphBreak();
+    sbBotL.setGlyphAtts(mkG(fontDisplaySemi, 20, colSkyBright, 0.06));
+    sbBotL.setParagraphAtts(mkP(0, 0, 1.15));
+    sbBotL.addText('VERSION ' + BUNDLE.version);
+    addFrame(sp, botX + 40, botY + 26, botW - 60, 138, sbBotL, 'Cover_BotLeft');
 }
 
 // ============================================================================

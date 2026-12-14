@@ -42,3 +42,38 @@ A Sustained Blocker is removed as soon as an action it was meant to block is suc
 > The Corsair draws knife and attacks first with **Agility(3) + Finesse(5)** `[3, 5, 8, 8, 9]`. He uses the two extra hits from the Action Roll for a Chain Effect, letting him attack two additional targets, meaning all 3 beasties get a taste of his blade.  
 > 
 > He then moves to the Success roll scoring `[6, 9, 10]`. His highest result is a 10, which he could bank for a Gambit, but decides to use instead. He also uses the 9 to activate a Crit Effect, increasing his total Success Points by 2. His knife deals +3 extra damage bringing the total to 10+2+3=15 damage on each attacker, for a total of 45 damage.
+
+## Summary: Tests & Dice Modifiers
+
+| Mechanic | Dice Pool / Limit | Resolution & Key Rule |
+| --- | --- | --- |
+| **Simple Test** | Higher Attribute in `d10`s | Binary outcome: at least one `8+` (a **Hit**) succeeds; otherwise fails. |
+| **Success Test** | Higher Attribute in `d10`s | Automatic success; highest single die rolled equals your **Success Points**. |
+| **Complex Test** | Action: Higher Att; Success: Lower Att | Two-step roll: `8+` on Action Roll succeeds, then highest die of Success Roll sets quality. |
+| **Upgrade** | Step `d10` → `d12` (cap 6 net) | Improves Hit odds; once all dice are `d12`, each further Upgrade adds `+1d10`. |
+| **Downgrade** | Step `d10` → `d8` (cap 6 net) | Cancels Upgrades 1-to-1; once all are `d8`, removes `1d8` (floor: roll `2d8`, keep lower). |
+| **Gambit** | Bank max die (cap 4; start at 0) | Spend anytime to add die to pool; **either spend or gain Gambit on a test, never both**. |
+| **Contest** | Defender rolls Simple Test (`1 AP`) | Each `8+` Hit eliminates the highest die from the contested roll; eliminating all `8+` resists. |
+| **Teamwork** | Shared goal & proximity (`1 AP` each) | Roll simultaneously and freely swap dice between pools; defenders get **Defender's Advantage**. |
+
+## Summary: Scene Pacing & Action Economy
+
+| Scope / Rule | Timeframe & Cost | Operational Flow |
+| --- | --- | --- |
+| **Day to Day** | Days to weeks (`3 AP` / round) | Broadest zoom for interstellar transit, ship repairs, and extended downtime. |
+| **Place to Place** | Minutes to hours (`3 AP` / round) | Mid-level zoom for exploring stations, asteroid fields, or crime scenes. |
+| **Moment to Moment** | ~10–20 seconds (`3 AP` / round) | Tactical zoom for firefights, frantic chases, and tense negotiations. |
+| **Action Points (AP)** | `3 AP` / round; swap after `2+ AP` | Every Test, Contest, or Teamwork contribution costs `1 AP`; players always act first. |
+| **Delayed Action** | `1 AP` on setup (`0 AP` on trigger) | Declare Trigger, Planned Action (`1 AP`), and Timing (Before or After); expires at round end. |
+| **Zooming In / Out** | Narrative transition by GM | Zooming in refills narrow AP to `3` (keeps broad Effects); zooming out drops narrow Effects. |
+
+## Summary: Tactical Effects
+
+| Effect | Roll Stage | Hit Cost | Mechanical Result |
+| --- | --- | --- | --- |
+| **Chain** | Action Roll | `1 Hit` per extra target | Adds 1 eligible target in range band (combined Chain + Crit cannot exceed weapon RoF). |
+| **Upgrade / Downgrade** | Action Roll | `1 Hit` per step | Steps a die up/down on a related test (or immediately steps up your own Success Roll). |
+| **Blocker** | Action Roll | `2 Hits` per Blocker die | Sets aside `1 Hit` to cancel an opponent's Hit; forces Simple Test on normally free actions. |
+| **Crit** | Success Roll | `1 Hit` (`8+`) per trigger | Adds `+2 Success Points` directly to your highest remaining die value. |
+| **Push** | Success Roll | `1 Hit` per 4 meters | Knocks target back up to `4 m` (requires Strength or physical power Attribute in pair). |
+| **Sustained** | Any Effect | Standard Effect cost | Set-aside Hits or modifiers reset after each trigger until source is broken or cleansed. |

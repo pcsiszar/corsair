@@ -119,6 +119,13 @@ The net number of Upgrades or Downgrades has a maximum limit of 6. For instance,
 
 In the rare case that you run out of all dice to downgrade, the test is considered extremely difficult. You roll two d8s and must take the lower of the two results as your final outcome.
 
+| Tier | Die | Hit | Role |
+| --- | --- | --- | --- |
+| **Downgraded** | `d8` | `8+` | Adverse strain or hazard |
+| **Standard** | `d10` | `8+` | Baseline test pool |
+| **Upgraded** | `d12` | `8+` | Advantage or quality gear |
+| **Gambit** | Saved | `8+` | Banked max-value die (cap 4) |
+
 ## Gambit
 
 **Gambit** is a special resource that bends the odds in the player's favour. It's a pool of dice you've previously saved up to use later when you need it the most. You start each session with **0 Gambit Dice**.
