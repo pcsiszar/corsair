@@ -41,8 +41,7 @@ advance one level at a time. For example, increasing your **Strength** from 4 to
 ### Learning Skills
 
 To learn or improve a Skill, you must pay an amount of XP equal to two times the new level of the Skill. You can only
-advance one level at a time. You can learn a new Skill at level 1 for 2 XP. For example, learning Marksmanship 1 (*
-*Accuracy + Finesse**) costs 2 XP, and then improving it to level 2 costs 4 XP.
+advance one level at a time. You can learn a new Skill at level 1 for 2 XP. For example, learning Marksmanship 1 (**Accuracy + Finesse**) costs 2 XP, and then improving it to level 2 costs 4 XP.
 
 | Current Level | Target Level | XP Required | Narrative Scale                                                   |
 | ---------------| --------------| -------------| -------------------------------------------------------------------|
@@ -180,3 +179,28 @@ they are stripped of their Rank. A cell falling below Grade D is immediately rec
 Program.
 
 When a Cell regains their Rank, they receive no Ship Funds or Bonuses.
+
+## Summary: Attributes, Condition & Recovery
+
+| Stat / Condition | Formula / Threshold | Mechanical Rules & Recovery |
+| --- | --- | --- |
+| **Core Attributes** | Rated `1`–`10` (6 stats) | **Physical:** Strength, Agility, Finesse. **Mental:** Knowledge, Presence, Instinct. |
+| **Derived Attributes** | 2nd-highest Physical / Mental | **Endurance** sets Physical Track size; **Willpower** sets Mental Track size. |
+| **Skills** | Rated `1`–`3` (`+1` to `+3` Upgrades) | Named freely; applies automatic **Upgrades** to any test rolled with its linked Attribute Pair. |
+| **Condition Tracks** | 3 Tracks × (`4 + Derived Att`) | Sequential Tracks I–III for Physical (`4 + Endurance`) and Mental (`4 + Willpower`). |
+| **Light Wounds** | Standard damage / stress | Filling a Track marks 1 matching Attribute **Impaired** (`1 Downgrade` on tests using it). |
+| **Aggravated Wounds** | Overflow on a filled Track | Filling a Track marks the Attribute **Crippled** (`2 Downgrades`); immune to Lesser Healing. |
+| **Short & Long Rest** | `Endurance + Willpower` Success Test | **Short Rest:** `1` Light segment per `2 SP`. **Long Rest:** `1 SP` per Light, `2 SP` per Aggravated. |
+| **Full Condition** | All 3 Physical or Mental Tracks full | **Physical:** Unconscious (all Aggravated: **Dies**). **Mental:** No Gambit earn/spend (all Aggravated: **Susceptible**). |
+
+## Summary: Character Creation & Advancement
+
+| Step / System | Budget / Cost | Key Limits & Milestones |
+| --- | --- | --- |
+| **Class Attributes** | Base `1/1/1` + `7 Creation Pts` | `1→4` costs `1 pt`/lvl; `4→5` costs `2 pts` (cap `5`); plus `1` Starting Ability Package. |
+| **Core Attributes** | Base `1`s + `10 Creation Pts` | Racial bonuses apply first; `1→4` costs `1 pt`/lvl; `4→5` costs `2 pts` (creation cap `5`). |
+| **Starter Load & Cash** | Max Load `12 + (Strength × 2)` | Hard carrying cap; Commlink, 1 Armor, 1 Melee, 1 Firearm, 1 Utility Kit + `5,000 Credits`. |
+| **Starting & Earned XP** | `6 XP` base (`8` Hybrid / `10` Human) | Creation Skill cap Level `2`. Contracts award `+4 / +8 / +12 XP`; Training grants `1 XP` / `1 AP` (max `1`/day). |
+| **Advancement XP Costs** | Att: `3 × new lvl` \| Skill: `2 × new lvl` | Attributes advance 1 level at a time (`6–24 XP`); Skills `2 / 4 / 6 XP`; Traits `2–8 XP` flat. |
+| **MANTLE Chassis** | Levels `2–5`: `20k / 40k / 75k / 150k` Cr | Funded with Credits (not XP); Class Mods cost `25,000 Cr` (Slots at Lvl 3 & 5); extra suit `100,000 Cr`. |
+| **Cell Rank & Reputation** | Grades `D` (`0`) to `S` (`120+ Rep`) | Evaluations at `15 / 40 / 75 / 120 Rep` award `20k–100k Cr` per PC and `5M–50M Cr` Ship Funds. |

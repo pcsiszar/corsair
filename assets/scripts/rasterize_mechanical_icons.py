@@ -54,9 +54,60 @@ def draw_thick_polyline(draw: ImageDraw.ImageDraw, pts, color, width: int, close
         draw.ellipse([x - r, y - r, x + r, y + r], fill=color)
 
 
+def arc_to_points(x1: float, y1: float, rx: float, ry: float, phi_deg: float, fa: int, fs: int, x2: float, y2: float, steps: int = 24):
+    """SVG 1.1 F.6.5 endpoint-to-center arc parameterization."""
+    if (x1 == x2 and y1 == y2) or rx == 0 or ry == 0:
+        return [(x2, y2)]
+    rx, ry = abs(rx), abs(ry)
+    phi = math.radians(phi_deg % 360.0)
+    cos_p, sin_p = math.cos(phi), math.sin(phi)
+    dx2, dy2 = (x1 - x2) / 2.0, (y1 - y2) / 2.0
+    x1p = cos_p * dx2 + sin_p * dy2
+    y1p = -sin_p * dx2 + cos_p * dy2
+    lam = (x1p ** 2) / (rx ** 2) + (y1p ** 2) / (ry ** 2)
+    if lam > 1.0:
+        s_lam = math.sqrt(lam)
+        rx *= s_lam
+        ry *= s_lam
+    num = max(0.0, rx ** 2 * ry ** 2 - rx ** 2 * y1p ** 2 - ry ** 2 * x1p ** 2)
+    den = rx ** 2 * y1p ** 2 + ry ** 2 * x1p ** 2
+    coef = math.sqrt(num / den) if den > 0 else 0.0
+    if bool(fa) == bool(fs):
+        coef = -coef
+    cxp = coef * (rx * y1p / ry)
+    cyp = coef * (-ry * x1p / rx)
+    mx, my = (x1 + x2) / 2.0, (y1 + y2) / 2.0
+    cx_c = cos_p * cxp - sin_p * cyp + mx
+    cy_c = sin_p * cxp + cos_p * cyp + my
+
+    def vec_angle(ux, uy, vx, vy):
+        dot = ux * vx + uy * vy
+        mag = math.hypot(ux, uy) * math.hypot(vx, vy)
+        ang = math.acos(max(-1.0, min(1.0, dot / mag))) if mag > 0 else 0.0
+        return -ang if (ux * vy - uy * vx) < 0 else ang
+
+    ux, uy = (x1p - cxp) / rx, (y1p - cyp) / ry
+    vx, vy = (-x1p - cxp) / rx, (-y1p - cyp) / ry
+    theta1 = vec_angle(1.0, 0.0, ux, uy)
+    dtheta = vec_angle(ux, uy, vx, vy)
+    if not fs and dtheta > 0:
+        dtheta -= 2.0 * math.pi
+    elif fs and dtheta < 0:
+        dtheta += 2.0 * math.pi
+
+    pts = []
+    for k in range(1, steps + 1):
+        th = theta1 + dtheta * (k / steps)
+        ct, st = math.cos(th), math.sin(th)
+        px = cos_p * rx * ct - sin_p * ry * st + cx_c
+        py = sin_p * rx * ct + cos_p * ry * st + cy_c
+        pts.append((px, py))
+    return pts
+
+
 def parse_path_subpaths(d: str, scale: float):
-    """Parse SVG path commands (M/m, L/l, H/h, V/v, Q/q, C/c, Z/z) into polylines."""
-    tokens = re.findall(r"[MmLlHhVvQqCcZz]|[-+]?\d*\.?\d+", d)
+    """Parse SVG path commands (M/m, L/l, H/h, V/v, Q/q, C/c, A/a, Z/z) into polylines."""
+    tokens = re.findall(r"[MmLlHhVvQqCcAaZz]|[-+]?\d*\.?\d+", d)
     subpaths = []
     cur_pts = []
     cx, cy = 0.0, 0.0
@@ -131,6 +182,16 @@ def parse_path_subpaths(d: str, scale: float):
                 py = (1 - t) ** 3 * p0y + 3 * (1 - t) ** 2 * t * y1 + 3 * (1 - t) * t ** 2 * y2 + t ** 3 * y3
                 cur_pts.append((px * scale, py * scale))
             cx, cy = x3, y3
+        elif cmd in ("A", "a"):
+            rx_a, ry_a, rot_a = next_f(), next_f(), next_f()
+            fa_a, fs_a = int(round(next_f())), int(round(next_f()))
+            x2_a, y2_a = next_f(), next_f()
+            if cmd == "a":
+                x2_a += cx
+                y2_a += cy
+            for px, py in arc_to_points(cx, cy, rx_a, ry_a, rot_a, fa_a, fs_a, x2_a, y2_a):
+                cur_pts.append((px * scale, py * scale))
+            cx, cy = x2_a, y2_a
         else:
             i += 1
     if cur_pts:

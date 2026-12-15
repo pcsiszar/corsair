@@ -79,6 +79,43 @@ def parse_manifest(manifest_path: Path) -> List[Dict[str, Any]]:
     return entries
 
 
+ESC_AST_TOKEN = "\uE000"
+ESC_DOLLAR_TOKEN = "\uE001"
+
+
+def clean_latex_expr(expr: str) -> str:
+    """Convert KaTeX/LaTeX math body into clean print typography."""
+    s = expr.strip()
+    s = s.replace(ESC_DOLLAR_TOKEN, "$")
+    s = re.sub(r"\\text\{([^}]*)\}", r"\1", s)
+    s = s.replace(r"\times", "×")
+    s = s.replace(r"\div", "÷")
+    s = s.replace(r"\pm", "±")
+    s = s.replace(r"\leq", "≤").replace(r"\le", "≤")
+    s = s.replace(r"\geq", "≥").replace(r"\ge", "≥")
+    s = s.replace(r"\neq", "≠").replace(r"\ne", "≠")
+    s = s.replace(r"\rightarrow", "→").replace(r"\to", "→")
+    s = s.replace(r"\$", "$")
+    s = s.replace(r"\&", "&")
+    s = s.replace(r"\%", "%")
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def normalize_print_text(text: str) -> str:
+    """Normalize inline/display LaTeX math ($...$, $$...$$) and escaped symbols for print."""
+    if not text:
+        return text
+    # Protect escaped literal \$ before matching $...$ math delimiters
+    text = text.replace(r"\$", ESC_DOLLAR_TOKEN)
+    # Display math inline (e.g. inside a multi-line list item)
+    text = re.sub(r"\$\$(.+?)\$\$", lambda m: f"`{clean_latex_expr(m.group(1))}`", text)
+    # Inline math $...$
+    text = re.sub(r"\$([^\$\n]+?)\$", lambda m: clean_latex_expr(m.group(1)), text)
+    text = text.replace(ESC_DOLLAR_TOKEN, "$")
+    return text
+
+
 INLINE_TOKEN_RE = re.compile(
     r"(\*\*\*[^*]+\*\*\*|\*\*[^*]+\*\*|\*[^*\n]+\*|`[^`\n]+`)"
 )
@@ -86,23 +123,44 @@ INLINE_TOKEN_RE = re.compile(
 
 def parse_inline_runs(text: str) -> List[Dict[str, str]]:
     """Split paragraph/list/cell text into styled runs for Affinity StoryBuilder."""
+    text = normalize_print_text(text)
+    # Protect escaped asterisks \* before tokenizing emphasis
+    text = text.replace(r"\*", ESC_AST_TOKEN)
+    # Normalize nested bold inside outer italics: *foo **bar** baz* -> *foo * + ***bar*** + * baz*
+    def expand_nested_ital(m: re.Match) -> str:
+        inner = m.group(1)
+        if "**" not in inner:
+            return m.group(0)
+        parts = re.split(r"(\*\*[^*]+\*\*)", inner)
+        out = []
+        for p in parts:
+            if not p:
+                continue
+            if p.startswith("**") and p.endswith("**"):
+                out.append(f"***{p[2:-2]}***")
+            else:
+                out.append(f"*{p}*")
+        return "".join(out)
+
+    text = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", expand_nested_ital, text)
+
     runs: List[Dict[str, str]] = []
     pos = 0
     for m in INLINE_TOKEN_RE.finditer(text):
         if m.start() > pos:
-            runs.append({"style": "regular", "text": text[pos:m.start()]})
+            runs.append({"style": "regular", "text": text[pos:m.start()].replace(ESC_AST_TOKEN, "*")})
         tok = m.group(0)
         if tok.startswith("***") and tok.endswith("***"):
-            runs.append({"style": "bold_italic", "text": tok[3:-3]})
+            runs.append({"style": "bold_italic", "text": tok[3:-3].replace(ESC_AST_TOKEN, "*")})
         elif tok.startswith("**") and tok.endswith("**"):
-            runs.append({"style": "bold", "text": tok[2:-2]})
+            runs.append({"style": "bold", "text": tok[2:-2].replace(ESC_AST_TOKEN, "*")})
         elif tok.startswith("*") and tok.endswith("*"):
-            runs.append({"style": "italic", "text": tok[1:-1]})
+            runs.append({"style": "italic", "text": tok[1:-1].replace(ESC_AST_TOKEN, "*")})
         elif tok.startswith("`") and tok.endswith("`"):
-            runs.append({"style": "mono", "text": tok[1:-1]})
+            runs.append({"style": "mono", "text": tok[1:-1].replace(ESC_AST_TOKEN, "*")})
         pos = m.end()
     if pos < len(text):
-        runs.append({"style": "regular", "text": text[pos:]})
+        runs.append({"style": "regular", "text": text[pos:].replace(ESC_AST_TOKEN, "*")})
     return runs
 
 
@@ -148,7 +206,8 @@ def parse_markdown_file(md_path: Path, shift_headings_by: int = 0) -> Dict[str, 
         # Display math block $$ ... $$
         if stripped.startswith("$$"):
             if stripped.endswith("$$") and len(stripped) > 4:
-                blocks.append({"type": "formula", "text": stripped[2:-2].strip()})
+                raw_math = stripped[2:-2].strip()
+                blocks.append({"type": "formula", "raw": raw_math, "text": clean_latex_expr(raw_math)})
                 i += 1
                 continue
             i += 1
@@ -157,7 +216,8 @@ def parse_markdown_file(md_path: Path, shift_headings_by: int = 0) -> Dict[str, 
                 math_lines.append(lines[i])
                 i += 1
             i += 1
-            blocks.append({"type": "formula", "text": "\n".join(math_lines).strip()})
+            raw_math = "\n".join(math_lines).strip()
+            blocks.append({"type": "formula", "raw": raw_math, "text": clean_latex_expr(raw_math)})
             continue
 
         # Heading
@@ -208,19 +268,26 @@ def parse_markdown_file(md_path: Path, shift_headings_by: int = 0) -> Dict[str, 
 
         # Pipe Table
         if "|" in stripped and i + 1 < n and re.match(r"^\|?[\s:\-|]+\|[\s:\-|]*$", lines[i + 1].strip()):
-            def split_row(r: str) -> List[str]:
-                r = r.strip()
-                if r.startswith("|"):
-                    r = r[1:]
-                if r.endswith("|"):
-                    r = r[:-1]
-                return [c.strip() for c in r.split("|")]
+            ESC_PIPE = "\uE002"
 
-            headers = split_row(lines[i])
+            def split_pipe_cells(raw_line: str) -> List[str]:
+                s = raw_line.strip().replace(r"\|", ESC_PIPE)
+                if s.startswith("|"):
+                    s = s[1:]
+                if s.endswith("|"):
+                    s = s[:-1]
+                return [c.replace(ESC_PIPE, "|").strip() for c in s.split("|")]
+
+            raw_headers = [normalize_print_text(c).replace(r"\*", "✶") for c in split_pipe_cells(lines[i])]
+            headers = [re.sub(r"[*`]", "", c).replace("✶", "*").strip() for c in raw_headers]
             i += 2  # skip header + separator
             rows = []
+            cell_runs = []
             while i < n and "|" in lines[i] and lines[i].strip():
-                rows.append(split_row(lines[i]))
+                raw_cells = split_pipe_cells(lines[i])
+                norm_cells = [normalize_print_text(c).replace(r"\*", "*") for c in raw_cells]
+                rows.append(norm_cells)
+                cell_runs.append([parse_inline_runs(c) for c in raw_cells])
                 i += 1
             blocks.append({
                 "type": "table",
@@ -228,6 +295,7 @@ def parse_markdown_file(md_path: Path, shift_headings_by: int = 0) -> Dict[str, 
                 "num_rows": len(rows) + 1,
                 "headers": headers,
                 "rows": rows,
+                "cell_runs": cell_runs,
             })
             continue
 
@@ -246,7 +314,9 @@ def parse_markdown_file(md_path: Path, shift_headings_by: int = 0) -> Dict[str, 
                         item_lines.append(lines[i].strip())
                         i += 1
                     joined = " ".join(item_lines)
-                    items.append({"indent": indent, "text": joined, "runs": parse_inline_runs(joined)})
+                    runs = parse_inline_runs(joined)
+                    plain = "".join(r["text"] for r in runs)
+                    items.append({"indent": indent, "text": plain, "runs": runs})
                 else:
                     break
             blocks.append({"type": "list", "ordered": ordered, "items": items})
@@ -263,11 +333,13 @@ def parse_markdown_file(md_path: Path, shift_headings_by: int = 0) -> Dict[str, 
                 break
             para_lines.append(nxt)
             i += 1
-        para_text = " ".join(para_lines)
+        para_raw = " ".join(para_lines)
+        para_runs = parse_inline_runs(para_raw)
+        para_plain = "".join(r["text"] for r in para_runs)
         blocks.append({
             "type": "paragraph",
-            "text": para_text,
-            "runs": parse_inline_runs(para_text),
+            "text": para_plain,
+            "runs": para_runs,
         })
 
     word_count = len(re.findall(r"\b\w+\b", raw))
