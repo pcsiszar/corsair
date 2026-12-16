@@ -170,37 +170,32 @@ Use these proven templates for generating assets across Corsair books:
   
 ---
 
-## 7. Official Character & Scene Art Style: High-Contrast Vibrant Noir
+## 7. Official Character & Scene Art Style: Digital Painterly Semi-Realism
 
-The official visual standard for characters, factions, equipment dossiers, and narrative splashes in *Corsair* is **High-Contrast Vibrant Noir** (inspired by the inking mastery of Sean Gordon Murphy and Matteo Scalera with rich, saturated graphic novel coloring by Matt Hollingsworth / Jordie Bellaire).
+The official visual standard for characters, classes, covers, and environmental scenes in *Corsair* is **Digital Painterly Semi-Realism** — characterized by confident, sculptural broad flat-brush strokes, grounded semi-realistic anatomy and hardware proportions, and extensive, dramatic split-tone chiaroscuro light and shadow (canonical stylistic references: `assets/images/wevopnrepwqb1.jpg` for character brushwork & lighting, `assets/images/covers/c4d7bd72-9ea8-446a-a81e-5a073a15773f.webp` for environments, and `assets/images/classes/class_conduit_cutout.png`).
 
 ### Core Aesthetic Pillars:
-1. **Bold Black India Ink Foundation**:
-   - Heavy, chiseled black ink contours and deep geometric chiaroscuro shadow masses.
-   - Dense cross-hatching, stippling, and fine textural linework (no blurry digital gradients or flat 3D shading).
-2. **Hyper-Detailed Micro-Mechanical & Biological Density**:
-   - **Hardware**: Articulated composite plates, countersunk hex-bolts/rivets, nylon tactical load-bearing webbing with stitched seams and metal friction buckles, high-pressure braided fluid conduits with knurled couplings, illuminated digital fluid gauges, heatsinks, and tactile HUD gauntlets.
-   - **Biology**: Intricate micro-scale textures on reptilian/draconic species, grooved cranial horns/crests, and piercing slit irises.
-   - **Environment**: Cross-braced structural steel trusses, dangling heavy cable looms, diamond-plate mesh decking, and atmospheric mist/fog.
-3. **Rich, Vibrant, Saturated Color Palette**:
-   - High-contrast, punchy comic coloring layered over the heavy ink bones.
-   - Saturated twilight atmospheres (amber-gold sunset to deep dusk violet), glowing chemical reagents (emerald green, hazard orange), electric cyan telemetry status lights, and deep midnight navy flight suits.
-4. **Mandatory Insignia Reference**:
-   - Operatives must visibly wear the official Corsair insignia (`assets/images/icons/factions/insignia_corsairs.png`): a circular metallic badge featuring a split yellow-gold and cobalt-blue five-pointed star flanked by silver stylized wings on a shoulder pauldron or chest plate.
+1. **Impressionistic Broad Brushstrokes & Evocative Blurs (NO Crisp Fine Detail)**:
+   - Paint with **bold, loose, expressive flat-brush strokes and evocative painterly blurs** rather than crisp, perfectly recognizable micro-details.
+   - **Never over-render** stitching, tiny buckles, individual hair strands, zippers, or sharp black comic-book ink outlines. Suggest gear, fabric folds, and anatomy through **broad slashes of light, shadow, and motion blur** (like a loose prestige concept-art speedpaint).
+2. **Angular, Grounded Semi-Realistic Faces (STRICTLY NO "Dollface")**:
+   - Avoid smooth, symmetrical, airbrushed, idealized "dollface" features. Sculpt faces with **sharp, weathered, asymmetrical planar brushstrokes**, heavy shadow sockets around the eyes, and raw lived-in character (matching the angular planar chiaroscuro of `assets/images/wevopnrepwqb1.jpg`).
+3. **Extensive Attention to Light & Shadow (Chiaroscuro & Rim Lighting)**:
+   - Deep, sculpted indigo-navy shadow masses contrasted with intense, physically motivated light sources (cool cyan-teal key light, fiery vermilion/ember-orange rim lighting, loose floating ember flecks).
+   - Let edges dissolve softly into shadow and painterly motion rather than locking everything inside crisp boundaries.
+4. **Lean, Inventive Hard Sci-Fi Hardware & Color Palettes**:
+   - Practical, sleek sci-fi attire and integrated MANTLE hardware suggested impressionistically without cartoon bulk or fantasy magic tropes.
+   - **Avoid boring brown leather and flat dull grey metal:** Use bold, inventive aerospace-composite colorways (e.g., rich **cobalt blue**, **deep crimson red**, crisp off-white/slate trim, matte carbon, hazard amber/orange, vibrant teal) that pop against deep indigo chiaroscuro shadows.
+5. **Cutout & Text-Wrap Readiness (For Character Illustrations)**:
+   - Character class illustrations are isolated with clean transparency (no scenery/background box) so rulebook prose wraps organically around the character's silhouette via `PolyCurveTextNodeDefinition`.
 
 ### Standardized Character & Scene Prompt Formula:
 ```text
-High-contrast hard sci-fi graphic novel illustration in the hyper-detailed, gritty ink style of Sean Gordon Murphy and Matteo Scalera, featuring a very rich, vibrant, and saturated comic book color palette. Heavy, bold black India ink outlines, deep geometric chiaroscuro shadow blocks, and extremely dense, intricate cross-hatching and textural linework across every surface. Standalone character splash art, no text.
+Loose, evocative digital painterly concept-art speedpaint in semi-realistic chiaroscuro style, inspired purely stylistically by `assets/images/wevopnrepwqb1.jpg`. Built from bold, broad, textured flat-brush strokes and evocative painterly blurs where details are suggested rather than sharply rendered. Strictly NO crisp black ink outlines, NO over-detailed buckles or stitching, NO smooth airbrushed "dollface" beauty, NO glossy 3D render, NO text.
 
-[CHARACTER & LINEAGE]: [Lineage description, non-human traits, physical posture, e.g. bipedal Naga operative with dense micro-scales, swept cranial horns, golden slit eyes].
+[SUBJECT & PERSPECTIVE]: [Dynamic unique camera angle — low-angle upward or high-angle foreshortened action — describing a lean, weathered, angular-faced operative with raw expression sculpted in sharp planar shadow and light].
 
-[DETAIL-RICH MANTLE GEAR]: Extraordinarily detail-rich and layered [CLASS] MANTLE chassis: multi-piece articulated armor plating with visible hex-bolts and recessed rivets; heavy nylon tactical load-bearing harness with stitched webbing, metal friction buckles, carabiners, and utility pouches; complex braided high-pressure conduits with knurled metal couplers; back-mounted chassis unit featuring illuminated gauges/canisters and micro-heatsink fins; and an intricately detailed forearm data gauntlet.
+[MANTLE HARDWARE & ATTIRE]: [Impressionistically brushed casual-tactical spacer clothing and sleek, low-profile MANTLE hardware suggested through broad strokes and glowing light rather than crisp linework].
 
-[WEAPON / GEAR IN HAND]: [e.g. Armed with a sleek heavy kinetic sidearm pistol with tactical frame / tool / telemetry pad].
-
-[INSIGNIA]: Emblazoned boldly on the shoulder pauldron is the official Corsair insignia from the reference image: a circular metallic badge with a split yellow-gold and blue five-pointed star with silver wings.
-
-[ENVIRONMENT & ARCHITECTURE]: Industrial background packed with gritty structural details: heavy cross-braced gantry trusses, dangling electrical cables, diamond-plate steel mesh deck, and distant arcology spires rising through atmospheric mist canyons, under a vibrant, saturated amber-and-violet twilight sky with the massive sister planet [e.g. Landfall / Nimbus] glowing overhead.
-
-[COLOR & LIGHTING]: Striking, vibrant color contrast: deep navy blues, bright amber-gold, electric cyan, burnt orange, and glowing emerald fluids over deep black ink shadows. No smooth 3D render, no text.
+[LIGHTING & ATMOSPHERE]: [Extensive chiaroscuro light and shadow: deep velvety indigo-navy shadows carved by cool cyan-teal key light and fiery vermilion/ember-orange rim lighting, with loose painterly motion blur and floating ember strokes].
 ```

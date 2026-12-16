@@ -144,6 +144,24 @@ def parse_inline_runs(text: str) -> List[Dict[str, str]]:
 
     text = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", expand_nested_ital, text)
 
+    # Normalize nested inline code (`...`) inside outer bold (**...**) so zero raw backticks leak into bold runs
+    def expand_nested_code_in_bold(m: re.Match) -> str:
+        inner = m.group(1)
+        if "`" not in inner:
+            return m.group(0)
+        parts = re.split(r"(`[^`\n]+`)", inner)
+        out = []
+        for p in parts:
+            if not p:
+                continue
+            if p.startswith("`") and p.endswith("`"):
+                out.append(p)
+            else:
+                out.append(f"**{p}**")
+        return "".join(out)
+
+    text = re.sub(r"\*\*([^*]+?)\*\*", expand_nested_code_in_bold, text)
+
     runs: List[Dict[str, str]] = []
     pos = 0
     for m in INLINE_TOKEN_RE.finditer(text):
