@@ -53,7 +53,7 @@ Layer 1 is the everyday reality experienced by citizens, spacers, and operatives
 
 ### 3. Hard Sci-Fi Operating Invariants
 * **No FTL Travel**: All vessels operate via sub-light fusion propulsion, momentum, and orbital mechanics.
-* **Brachistochrone Transit Realities**: At 1g continuous thrust, transit between co-orbital Trojans (800,000 km) takes **3.5 hours** (2.6-second comm lag). Transit between neighboring gas giants (90 million km, e.g. Fume to X'ara) takes only **2.2 days** (5.1-minute comm lag). The clusters form a tightly connected interstellar corridor.
+* **Brachistochrone Transit Realities**: At 1g continuous thrust, hopping a binary gap (61,000 km) takes **~1.4 hours / 83 minutes** (0.2-second comm lag), transit between co-orbital Trojans (800,000 km) takes **5 hours** (2.7-second comm lag), and transit between neighboring gas giants (90 million km, e.g. Fume to X'ara) takes only **2.2 days** (5.0–5.1-minute comm lag). The clusters form a tightly connected interplanetary corridor.
 * **No Artificial Gravity**: Shipboard life relies on thrust gravity, spin-habitat gravity, magnetic boots, or zero-g tethers.
 * **No Energy Shields or Plasma Weapons**: Armaments are kinetic railguns, coilguns, autocannons, chemical explosives, lasers, and physical armor plating.
 

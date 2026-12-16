@@ -21,7 +21,7 @@ In **518 AA**, Homestead is a peaceful world with its sleeves rolled up and a st
 
 Hanging sixty-one thousand kilometers above Homestead’s peaceful fields is **Fova Ferra**—a bleak, volcanically active moon of black basalt plains, ash-choked valleys, and the richest surface veins of raw iron, nickel, titanium, and heavy isotopes in the Middle Ring.
 
-Seized by Emperor Vrakketh’s vanguard fleets at the outbreak of the war in 485 AA, Fova Ferra was ruthlessly strip-mined and converted into the primary forward foundry for the Imperial war machine. When peace negotiations opened in 509 AA after the fall of the *Evergaol*, Fova Ferra nearly collapsed the summit. The Orkish Empire refused to walk away from Fova Ferra’s trillion-credit mineral deposits and massive smelting works; the Flotilla Admiralty refused to allow a sovereign Imperial military garrison to sit permanently parked three hours above the civilian bedrooms of Homestead.
+Seized by Emperor Vrakketh’s vanguard fleets at the outbreak of the war in 485 AA, Fova Ferra was ruthlessly strip-mined and converted into the primary forward foundry for the Imperial war machine. When peace negotiations opened in 509 AA after the fall of the *Evergaol*, Fova Ferra nearly collapsed the summit. The Orkish Empire refused to walk away from Fova Ferra’s trillion-credit mineral deposits and massive smelting works; the Flotilla Admiralty refused to allow a sovereign Imperial military garrison to sit permanently parked ninety minutes above the civilian bedrooms of Homestead.
 
 The resulting compromise was the strangest geopolitical experiment in the Sphere: the **Fova Ferra Joint Extraction Directorate**, universally known as the **Iron-Share Consortium**.
 
