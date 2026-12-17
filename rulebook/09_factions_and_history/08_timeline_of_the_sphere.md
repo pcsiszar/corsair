@@ -1,4 +1,4 @@
-# Timeline of Newcomer Civilization
+# Appendix: Timeline of the Sphere
 
 This chronicle documents the recorded history of Newcomer civilization across the Sphere, from the arrival of the four ancestral seed arks on Landfall to the present day in 518 AA.
 
@@ -6,35 +6,21 @@ This chronicle documents the recorded history of Newcomer civilization across th
 
 ## Era I: The Era of Genesis & The Primary Pair (0 AA – 60 AA)
 
-### ? BA — The Great Exodus
+### ? BA — The Great Exodus and the Wake
 
-According to curated ship archives and sacred oral tradition, the four ancestral lineages—Humanity, Naga, Craggen, and Sylvan—fled catastrophic stellar collapse in their home systems aboard four colossal automated seed arks. Guided across the lightless interstellar void by automated navigational systems, these massive colony vessels safeguarded the genetic repositories, cultural libraries, philosophies, and scientific knowledge of their dying homeworlds, seeking a habitable system where civilization could begin anew.
+According to surviving ship archives, the four ancestral lineages—Humanity, Naga, Craggen, and Sylvan—detected the passage of the Sphere as a massive, migrating gravitational anomaly approaching their home sectors. As its passage destabilized their home systems, each civilization launched long-range cryo-arks fleeing away from both their home systems and the approaching Sphere—only to be caught and swept up in its trailing gravitational wake, dragged along behind the moving system until its migration finally slowed and came to a halt. During the final approach into the Fume cluster, the four arks detected one another across the wake, established radio and laser contact, compiled a shared **Common Tongue**, and coordinated a joint landing on the temperate moon **Landfall**.
 
-### -4 BA — Silent Touchdown in Crossroads Valley
+### 0 AA — Landing Day
 
-Under sub-light automated navigation, the four arks entered the atmosphere of the temperate moon **Landfall** and touched down silently within a single verdant, sheltered valley. While the hulls rested on alien soil, the ships' automated nurseries remained sealed; the onboard autotutors were programmed to keep their adolescent charges sequestered within simulated biodomes until they reached full biological and social maturity at age twenty.
-
-### -3 to -1 BA — The Clandestine Breakouts
-
-Confinement proved impossible against restless, inquisitive youth. Bored by looping historical lectures, synthetic nutrition paste, and sterile nursery corridors, teenage troublemakers (aged 14–16) began prying open ventilation shafts, overriding maintenance bulkheads, and slipping out into the misty valley under the cover of night.
-
-In the untamed alien ferns of the valley floor, runaway humans, nagas, craggens, and sylvans collided. Although their databanks had never disclosed the existence of the other three hulls resting mere kilometers away, they discovered to their shock that their autotutors had taught them all the same engineered Common Tongue. 
-
-Waiting for them in the valley was **Goldheart**, a gentle, solitary young dragon who nested among the crags. Rather than alarming the ships' security sensors or herding the runaways back into confinement, Goldheart became their secret guardian, protector, and older brother. He shielded the teenagers from Landfall's native predators, taught them to avoid natural hazards, and concealed their illicit excursions from the arks' external scanners. Around clandestine campfires beneath the dragon's folded wings, the teenagers traded smuggled rations, shared homeworld myths, and forged a fierce cross-species camaraderie that transcended the sterile boundaries of their individual ships.
-
-### 0 AA — Graduation Day
-
-The automated gestation and education cycles reached scheduled completion. Ship sirens wailed, floodlights activated, and the primary nursery airlocks swung wide to formally release **Cohort Zero**—an initial generation of young adults (aged 18–20) meant to step onto an alien moon for the first time. 
-
-The ship autotutors anticipated bewildered, solemn survivors clutching ancestral archives. Instead, the breakout veterans burst back into their respective arks, laughing and dragging their wide-eyed, obedient peers out into the sunlight. Rather than four frightened alien factions encountering each other in defensive isolation, the cohorts stepped into a valley where shared jokes, deep friendships, rivalries, and first loves had already been quietly flourishing for three years. Goldheart greeted the assembled multitudes, playfully reinforcing the beloved cultural belief that he had pulled their drifting ships from the void and watched over them.
+The four exodus arks touched down within kilometers of one another in a sheltered river valley on **Landfall** and revived their cryo-sleep adult populations. As four exhausted, cautious survivor crews emerged onto alien soil, **Goldheart**—a solitary Void Dragon nesting in the valley crags—intervened as a calm mediator, easing tensions between the ships, shielding early camps from local hazards, and helping the newcomers establish their first joint encampment.
 
 ### 1 AA — Foundation of Crossroads
 
-Cohort Zero began building their first permanent settlement in the valley where the four arks landed. Naming it **Crossroads**, they constructed low-slung, rustic dwellings from local stone, timber, and salvaged ark hulls. Influenced by Goldheart's gentle warnings to avoid high-altitude electromagnetic emissions that might draw unknown dangers from the void, the settlement established an intentionally horizontal footprint that eschewed massive vertical spires. The four lineages formed a provisional council, electing one representative from each ark.
+The ark survivors began building their first permanent settlement in the valley where the four hulls rested. Naming it **Crossroads**, they constructed low-slung, rustic dwellings from local stone, timber, and salvaged ark hulls. Following Goldheart's warnings to avoid high-altitude electromagnetic emissions that might draw unknown dangers from the void, the settlement established an intentionally horizontal footprint that eschewed massive vertical spires. The four lineages formed a provisional council, electing one representative from each ark.
 
 ### 6 AA — Birth of Integrationism
 
-The birth of the first cross-lineage child sparked a profound cultural transformation. Natural romances, having taken root during the secret midnight gatherings of the breakout years, blossomed openly across Crossroads. This gave rise to **Integrationism**—a socio-political movement advocating total cultural synthesis, mutual adaptation, and shared destiny as the moral core of the Newcomer civilization.
+The birth of the first cross-lineage child sparked a profound cultural transformation. Partnerships forged through shared survival and joint governance blossomed across Crossroads, giving rise to **Integrationism**—a socio-political movement advocating cultural synthesis, mutual adaptation, and shared destiny as the foundation of Newcomer civilization.
 
 ### 14 AA — The First Vault & The Covenant
 
@@ -46,7 +32,7 @@ Inside the Vault, the expedition leaders encountered active automated defenses a
 
 ### 15 AA — The Preservationist Counter-Movement
 
-As Integrationism swept the urban heart of Crossroads, an ideological counter-current emerged. Led primarily by the "dutiful students" of Cohort Zero—those who had remained inside the arks until Graduation Day, absorbing the unadulterated poetry, tragedy, and philosophies of Earth, the Naga swarms, the Craggen deep-hives, and the Sylvan groves—these traditionalists viewed the freewheeling hybrid culture as an irreverent betrayal of their sacred ancestral heritage. Adopting the philosophy of **Preservationism**, they began migrating toward Landfall's outward-facing hemisphere to establish insular, single-lineage settlements dedicated to keeping their bloodlines and traditions pure.
+As Integrationism swept the urban heart of Crossroads, an ideological counter-current emerged. Led by adult ark survivors who still carried living memories of Earth, the Naga swarms, the Craggen deep-hives, and the Sylvan groves, these traditionalists viewed rapid cultural blending as the final erasure of their lost homeworlds. Adopting the philosophy of **Preservationism**, they began migrating toward Landfall's outward-facing hemisphere to establish insular, single-lineage settlements dedicated to keeping their bloodlines, languages, and traditions intact.
 
 ### 35 AA — The Nimbus Rendezvous
 
@@ -205,7 +191,7 @@ The burning *Evergaol* crashed violently into the surface of Landfall, gouging a
 
 ### 509 AA — The Great Truce
 
-Horrified by the dreadnought's destructive power and hollowed out by wartime casualties, the Flotilla Admiralty and the Orkish Empire signed **the Great Truce** (*The Truce of Iron and Ash*). The treaty declared the entire Wanabo six-moon cluster a demilitarized buffer zone: **Hallow** was sealed under a mutual exclusion quarantine forbidding either superpower from touching its breached Vaults; the industrial forge-moon of **Fova Ferra** was placed under the **Iron-Share Consortium** (an independent corporate governance with a majority Orkish executive board and Flotilla-nominated minority auditors); the trailing moons of **Greenhome** (home to the indigenous feline **Kasha** and their protective Precursor Shard, **The Recluse**) and Blight-corrupted **Tartarus Luna** were locked under strict non-interference and bio-hazard quarantines; and neighboring **Karmine** was left to flourish as a lawless free-port under the shadow rule of the spymaster **Cinder**.
+Horrified by the dreadnought's destructive power and hollowed out by wartime casualties, the Flotilla Admiralty and the Orkish Empire signed **the Great Truce** (*The Truce of Iron and Ash*). The treaty declared the entire Wanabo six-moon cluster a demilitarized buffer zone: **Hallow** was sealed under a mutual exclusion quarantine forbidding either superpower from touching its breached Vaults; the industrial forge-moon of **Fova Ferra** was placed under the **Steel-Share Consortium** (an independent corporate governance with a majority Orkish executive board and Flotilla-nominated minority auditors); the trailing moons of **Greenhome** (home to the indigenous feline **Kasha** and their protective Precursor Shard, **The Recluse**) and Blight-corrupted **Tartarus Luna** were locked under strict non-interference and bio-hazard quarantines; and neighboring **Karmine** was left to flourish as a lawless free-port under the shadow rule of the spymaster **Cinder**.
 
 ### 518 AA — The Present Day: The New Wave of Corsairs
 

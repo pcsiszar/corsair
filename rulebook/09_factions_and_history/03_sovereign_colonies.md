@@ -22,7 +22,7 @@ Below are the five sovereign colonial administrations of the Fume cluster—the 
 ## 1. The Crossroads High Council (Landfall)
 
 ### Lived Experience & Civic Philosophy
-Life in Crossroads is an unhurried, deeply civic affair governed by thirty-hour cycles, the reassuring chime of municipal tram bells, and the enduring cultural conviction that any disaster in the cosmos can be resolved if five sensible people sit down around a sturdy cedar table with a pot of hot tea and a well-sharpened pencil. Founded in 1 AA by Cohort Zero around the original landing sites of the four exodus arks, Crossroads is the oldest continuously inhabited settlement in the Sphere and the undisputed heart of **Integrationism**. 
+Life in Crossroads is an unhurried, deeply civic affair governed by thirty-hour cycles, the reassuring chime of municipal tram bells, and the enduring cultural conviction that any disaster in the cosmos can be resolved if five sensible people sit down around a sturdy cedar table with a pot of hot tea and a well-sharpened pencil. Founded in 1 AA by the first ark survivors around the original landing sites of the four exodus arks, Crossroads is the oldest continuously inhabited settlement in the Sphere and the undisputed heart of **Integrationism**. 
 
 Its architecture is deliberately horizontal: rustic two-story townhouses and communal cottages constructed from local granite, river timber, and lovingly burnished hull plating salvaged from the arks. Insulated with modern aerogel composites and draped in purple-leafed native ivy, blooming window boxes, and colorful lineage banners, the town eschews vertical spires. This low profile is partly a historic courtesy to the skies—honoring the ancient counsel of **Goldheart**, the gentle void dragon who has lounged on the council terrace for five centuries—and partly a reflection of the town’s stubborn refusal to live in a filing cabinet.
 
@@ -37,7 +37,7 @@ Council procedure is notoriously, exquisitely deliberative. By constitutional ch
 The Council's writ runs across the lush Near-Side Crossroads Valley, spanning the fertile floodplains between the North and South Fork rivers out to the western marshes of the Sun Canal. Key industries include intensive non-GMO orchard agriculture, river barge transport, artisanal stonemasonry, composite structural ceramics, and inter-moon cultural tourism. 
 
 * **The Sphere Research Center (SRC):** The academic crown jewel of the system, where ivory-tower physicists and multi-lineage historians catalog Precursor anomalies and monitor celestial resonances.
-* **The Landing Site Memorial Arks:** The four original exodus hulls, preserved as national monuments and public archives where every schoolchild on Landfall learns the history of Graduation Day.
+* **The Landing Site Memorial Arks:** The four original exodus hulls, preserved as national monuments and public archives where every schoolchild on Landfall learns the history of Landing Day.
 * **The Crossroads Council Hall:** A sprawling granite hall featuring an antique stained-glass dome commemorating the First Landing, under whose eaves all system-wide treaties were first debated.
 * **The Subterranean Tramway:** A whisper-quiet transit network bored directly through the riverbed granite, ensuring the surface remains free of commercial vehicle clutter.
 

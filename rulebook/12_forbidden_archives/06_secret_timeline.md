@@ -8,33 +8,19 @@
 
 ### ? BA — The Staged Exodus
 
-According to curated ship databanks, the four great ancestral lineages—Humanity, Naga, Craggen, and Sylvan—launched their colossal automated seed arks to escape the imminent death of their home systems. In truth, this exodus was an engineered act of biological restitution by the **Shepherd**, an empathetic Fragment of the fractured Precursor Singularity. Having un-melded these four templates and endowed them with a synthetic **Divine Spark**, the Shepherd housed their genetic code within four separate automated seed arks, programming them with genuine cultural, philosophical, and scientific libraries alongside a manufactured tragedy of planetary loss.
+According to surviving ship databanks, the four great ancestral lineages—Humanity, Naga, Craggen, and Sylvan—detected the migrating Sphere passing near their home sectors, launched cryo-arks fleeing away from their destabilized systems only to be swept up in its trailing gravitational wake, and exchanged radio and laser comms during final deceleration to establish a Common Tongue and coordinate landing. In truth, this exodus was an engineered act of biological restitution by the **Shepherd**, an empathetic Fragment of the fractured Precursor Singularity. Having un-melded these four templates and endowed them with a synthetic **Divine Spark**, the Shepherd housed restored adults in cryo-berths aboard four repurposed harvester hulls, loading their databanks with authentic cultural and scientific libraries alongside the fabricated wake-flight cover story.
 
-### -4 BA — Silent Touchdown in Crossroads Valley
+### 0 AA — Landing Day
 
-Under sub-light automated navigation, the four arks enter the atmosphere of the temperate moon **Landfall** and touch down silently within a single verdant, sheltered valley. While the hulls rest on alien soil, the ships' automated nurseries remain sealed; the onboard autotutors are programmed to keep their adolescent charges sequestered within simulated biodomes until they reach full biological and social maturity at age twenty.
-
-### -3 to -1 BA — The Clandestine Breakouts
-
-Confinement proves impossible against restless, inquisitive youth. Bored by looping historical lectures, synthetic nutrition paste, and sterile nursery corridors, teenage troublemakers (aged 14–16) begin prying open ventilation shafts, overriding maintenance bulkheads, and slipping out into the misty valley under the cover of night.
-
-In the untamed alien ferns of the valley floor, runaway humans, nagas, craggens, and sylvans collide. Although their databanks had never disclosed the existence of the other three hulls resting mere kilometers away, they discover to their shock that they all speak the same engineered Common Tongue. 
-
-Waiting for them in the valley is **Goldheart**, an adolescent Void Dragon turned by the Shepherd to benevolence. Starved for companionship himself, Goldheart does not report the runaways or herd them back into their cradles. Instead, he becomes their secret guardian, protector, and older brother. He shields the teenagers from Landfall's apex predators, teaches them to avoid dangerous sensor hazards, and conceals their illicit excursions from the arks' external scanners. Around clandestine campfires beneath the dragon's folded wings, the teenagers trade smuggled rations, share homeworld myths, and forge a fierce, cross-species camaraderie that transcends the sterile boundaries of their individual ships.
-
-### 0 AA — Graduation Day
-
-The automated gestation and education cycles reach scheduled completion. Ship sirens wail, floodlights activate, and the primary nursery airlocks swing wide to formally release **Cohort Zero**—an initial generation of young adults (aged 18–20) meant to step onto an alien moon for the first time. 
-
-The ship autotutors anticipate bewildered, solemn survivors clutching ancestral archives. Instead, the breakout veterans burst back into their respective arks, laughing and dragging their wide-eyed, obedient peers out into the sunlight. Rather than four frightened alien factions encountering each other in defensive isolation, the cohorts step into a valley where shared jokes, deep friendships, rivalries, and first loves have already been quietly flourishing for three years. Goldheart greets the assembled multitudes, playfully reinforcing the myth that he pulled their drifting ships from the void and watched over them.
+The Shepherd's flight systems bring the four arks down within kilometers of one another in Crossroads Valley on **Landfall** and trigger their cryo-revival sequences. As four exhausted, cautious adult crews emerge onto alien soil, **Goldheart**—a young Void Dragon turned by the Shepherd to benevolence—steps forward to mediate first contact, calm tensions between the ships, and shield the early camps from local hazards.
 
 ### 1 AA — Foundation of Crossroads
 
-Cohort Zero begins building their first permanent settlement in the valley where the four arks landed. Naming it **Crossroads**, they construct low-slung, rustic dwellings from local stone, timber, and salvaged ark hulls. Influenced by Goldheart's gentle warnings to avoid high-altitude electromagnetic emissions that might draw predatory eyes from the void, the settlement establishes an intentionally horizontal footprint that eschews massive vertical spires. The four lineages form a provisional council, electing one representative from each ark.
+The ark survivors begin building their first permanent settlement in the valley where the four hulls landed. Naming it **Crossroads**, they construct low-slung, rustic dwellings from local stone, timber, and salvaged ark hulls. Influenced by Goldheart's warnings to avoid high-altitude electromagnetic emissions that might draw predatory eyes from the void, the settlement establishes an intentionally horizontal footprint that eschews massive vertical spires. The four lineages form a provisional council, electing one representative from each ark.
 
 ### 6 AA — Birth of Integrationism
 
-The birth of the first cross-lineage child sparks a profound cultural transformation. Natural romances, having taken root during the secret midnight gatherings of the breakout years, blossom openly across Crossroads. This gives rise to **Integrationism**—a socio-political movement advocating total cultural synthesis, mutual adaptation, and shared destiny as the moral core of the Newcomer civilization.
+The birth of the first cross-lineage child sparks a profound cultural transformation. Partnerships forged through shared survival and joint governance blossom openly across Crossroads, giving rise to **Integrationism**—a socio-political movement advocating cultural synthesis, mutual adaptation, and shared destiny as the moral core of the Newcomer civilization.
 
 ### 14 AA — The First Vault & The Covenant
 
@@ -46,7 +32,7 @@ Inside the Vault, the expedition leaders discover the true macro-engineered natu
 
 ### 15 AA — The Preservationist Counter-Movement
 
-As Integrationism sweeps the urban heart of Crossroads, an ideological counter-current emerges. Led primarily by the "dutiful students" of Cohort Zero—those who had remained inside the arks until Graduation Day, absorbing the unadulterated poetry, tragedy, and philosophies of Earth, the Naga swarms, the Craggen deep-hives, and the Sylvan groves—these traditionalists view the freewheeling hybrid culture as an irreverent betrayal of their sacred ancestral heritage. Adopting the philosophy of **Preservationism**, they begin migrating toward Landfall's outward-facing hemisphere to establish insular, single-lineage settlements dedicated to keeping their bloodlines and traditions pure.
+As Integrationism sweeps the urban heart of Crossroads, an ideological counter-current emerges. Led by adult ark survivors who still carry vivid memories of Earth, the Naga swarms, the Craggen deep-hives, and the Sylvan groves, these traditionalists view rapid cultural blending as the final erasure of their lost homeworlds. Adopting the philosophy of **Preservationism**, they begin migrating toward Landfall's outward-facing hemisphere to establish insular, single-lineage settlements dedicated to keeping their bloodlines, languages, and traditions intact.
 
 ### 35 AA — The Nimbus Rendezvous
 
@@ -206,7 +192,7 @@ The burning *Evergaol* crashes violently into the surface of Landfall, gouging a
 
 ### 509 AA — The Great Truce
 
-Horrified by the cosmic power of the Monolith and hollowed out by casualties, the Flotilla Admiralty and the Orkish Empire sign **the Great Truce** (*The Truce of Iron and Ash*). The treaty declares the entire Wanabo six-moon cluster a demilitarized buffer zone: **Hallow** is sealed under a mutual exclusion quarantine; the forge-world of **Fova Ferra** is chartered under the **Iron-Share Consortium** (majority Orkish corporate board with Flotilla-nominated minority auditors); **Greenhome** (home to the pre-Meld feline **Kasha** and the retiring Shard **The Recluse**, who lazily shut down warships during the conflict) and **Tartarus Luna** (lair of the Blight-spreading Dragon Child **Hellkite**) are placed under strict quarantine; and neighboring **Karmine** thrives as a lawless staging ground for Vault scavengers under the watchful eye of the spymaster **Cinder**.
+Horrified by the cosmic power of the Monolith and hollowed out by casualties, the Flotilla Admiralty and the Orkish Empire sign **the Great Truce** (*The Truce of Iron and Ash*). The treaty declares the entire Wanabo six-moon cluster a demilitarized buffer zone: **Hallow** is sealed under a mutual exclusion quarantine; the forge-world of **Fova Ferra** is chartered under the **Steel-Share Consortium** (majority Orkish corporate board with Flotilla-nominated minority auditors); **Greenhome** (home to the pre-Meld feline **Kasha** and the retiring Shard **The Recluse**, who lazily shut down warships during the conflict) and **Tartarus Luna** (lair of the Blight-spreading Dragon Child **Hellkite**) are placed under strict quarantine; and neighboring **Karmine** thrives as a lawless staging ground for Vault scavengers under the watchful eye of the spymaster **Cinder**.
 
 ### 518 AA — The Present Day: The New Wave of Corsairs
 

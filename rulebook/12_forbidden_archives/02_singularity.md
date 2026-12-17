@@ -18,6 +18,13 @@ propulsion. This technology enabled the Singularity to "capture" wandering plane
 them into the growing resonance chain, effectively kidnapping entire worlds to serve as specialized processors or
 biological nurseries.
 
+By condensing an asymmetric dark-matter mass ahead of the Orange Dwarf, the Singularity turned the entire Sphere into a
+migrating stellar engine. Acting as a slow, relentless gravitational tractor, that forward anchor towed the star and all
+twenty-six resonant gas giants smoothly across galactic space over millions of years without disturbing their internal
+orbits—allowing a sub-light intelligence to cross interstellar distances, sweep up habitable worlds, and harvest
+foreign civilizations along its path. When the Great Fracture later shattered the Singularity, the propulsion anchors
+went dark, leaving the Sphere to coast to a halt where it rests today.
+
 ## The Logic of the Mass Abduction
 
 As the Sphere grew, the Singularity’s hunger for complexity led it to seek out more than just mineral wealth. It began

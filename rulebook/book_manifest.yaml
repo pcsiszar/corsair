@@ -151,23 +151,21 @@ sequence:
     part: "Part IV: Worlds of the Sphere"
     type: "chapter"
     chapter_number: 8
-    title: "Planetary Gazetteer"
+    title: "History & Planetary Gazetteer"
     afpub: "affinity/chapters/08_Gazetteer.afpub"
     layout: "two_column"
     files:
-      - "08_gazetteer/01_corridors_of_the_sphere.md"
-      - "08_gazetteer/02_sphere_macro_engineering.md"
+      - "08_gazetteer/01_history_of_the_sphere.md"
+      - "08_gazetteer/02_corridors_of_the_sphere.md"
       - "08_gazetteer/03_fume_cluster.md"
-      - "08_gazetteer/04_landfall.md"
-      - "08_gazetteer/05_xara_cluster.md"
-      - "08_gazetteer/06_wanabo_primary_pair.md"
-      - "08_gazetteer/07_wanabo_trojan_pairs.md"
+      - "08_gazetteer/04_xara_cluster.md"
+      - "08_gazetteer/05_wanabo_cluster.md"
 
   - id: "09_factions_and_history"
     part: "Part IV: Worlds of the Sphere"
     type: "chapter"
     chapter_number: 9
-    title: "Factions & History"
+    title: "Factions of the Sphere"
     afpub: "affinity/chapters/09_Factions.afpub"
     layout: "two_column"
     files:
