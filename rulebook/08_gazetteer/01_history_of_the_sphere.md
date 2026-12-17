@@ -1,4 +1,4 @@
-# Chapter 8: History & Planetary Gazetteer
+# Chapter 8: The Sphere
 
 Newcomer civilization is young—just over five centuries old. Its history does not stretch into forgotten millennia; it lies within living memory of the colonization of the outer moons and the Scavenger Wars. Every major treaty, border dispute, and institutional rivalry in 518 AA traces directly back to events recorded since the arrival on Landfall.
 

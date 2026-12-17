@@ -151,8 +151,8 @@ sequence:
     part: "Part IV: Worlds of the Sphere"
     type: "chapter"
     chapter_number: 8
-    title: "History & Planetary Gazetteer"
-    afpub: "affinity/chapters/08_Gazetteer.afpub"
+    title: "The Sphere"
+    afpub: "affinity/chapters/08_The_Sphere.afpub"
     layout: "two_column"
     files:
       - "08_gazetteer/01_history_of_the_sphere.md"

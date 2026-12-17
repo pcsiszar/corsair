@@ -1,4 +1,4 @@
-# Planetary Gazetteer
+# Geography and Transit
 
 If you ask an astrophysicist at the Sphere Research Center to describe where they live, they will lean back, clean their spectacles with a microfiber cloth, and sketch a cosmic masterpiece. They will draw you an amber dwarf star of exquisite stability, ringed by twenty-six colossal gas giants locked in a mathematical hymn called the 4:2:1 Laplace resonance. They will point to eight-hundred-thousand-kilometer safe orbits where tidal forces are neatly balanced against magnetic sheaths, and show you binary Earth-mass twins that dance around shared barycenters every thirty hours without ever once crashing into each other. They will call it the greatest feat of astrophysical engineering in the known universe. They would technically be correct, even if you were just trying to make smalltalk.
 
