@@ -1,5 +1,3 @@
-# Bestiary: Void, Frontier & Precursor Threats
-
 ## 5. The Void & Orbital Corridors
 
 The deep space between planetary atmospheres is silent, cold, and crowded with pressurized tin cans, orbital customs transfer hubs, and the decaying metal bones of starships that ran out of reaction mass centuries ago.

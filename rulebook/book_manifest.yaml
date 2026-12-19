@@ -57,10 +57,11 @@ sequence:
     layout: "two_column"
     files:
       - "02_characters/01_player_characters.md"
-      - "02_characters/02_condition_and_harm.md"
+      - "02_characters/02_peoples_of_the_sphere.md"
       - "02_characters/03_character_creation.md"
       - "02_characters/04_traits.md"
-      - "02_characters/05_advancement.md"
+      - "02_characters/05_condition_and_harm.md"
+      - "02_characters/06_advancement.md"
 
   - id: "03_classes"
     part: "Part II: Character Creation & Classes"
@@ -174,9 +175,10 @@ sequence:
       - "09_factions_and_history/03_sovereign_colonies.md"
       - "09_factions_and_history/04_megacorporations.md"
       - "09_factions_and_history/05_civilian_institutions.md"
-      - "09_factions_and_history/06_underworld_syndicates.md"
-      - "09_factions_and_history/07_alien_powers.md"
-      - "09_factions_and_history/08_timeline_of_the_sphere.md"
+      - "09_factions_and_history/06_the_corsair_organization.md"
+      - "09_factions_and_history/07_underworld_syndicates.md"
+      - "09_factions_and_history/08_alien_powers.md"
+      - "09_factions_and_history/09_timeline_of_the_sphere.md"
 
   - id: "interlude_04_space_tourism"
     type: "interlude"
@@ -197,7 +199,7 @@ sequence:
     afpub: "affinity/chapters/10_GM_Operations.afpub"
     layout: "two_column"
     files:
-      - "10_gm_operations/01_tracks_and_clocks.md"
+      - "10_gm_operations/01_running_the_game.md"
       - "10_gm_operations/02_time_management_rules.md"
       - "10_gm_operations/03_time_management_examples.md"
       - "10_gm_operations/04_social_interactions.md"
@@ -206,6 +208,7 @@ sequence:
       - "10_gm_operations/07_investigation_and_exploration.md"
       - "10_gm_operations/08_tactical_chases.md"
       - "10_gm_operations/09_macro_manhunts_and_walkthrough.md"
+      - "10_gm_operations/10_npc_guidelines.md"
 
   - id: "11_gm_threats_and_rewards"
     part: "Part V: Running the Game & Classified Vault"
@@ -215,12 +218,11 @@ sequence:
     afpub: "affinity/chapters/11_GM_Threats_and_Rewards.afpub"
     layout: "two_column"
     files:
-      - "11_gm_threats_and_rewards/01_npc_guidelines.md"
-      - "11_gm_threats_and_rewards/02_bestiary_core_and_fume.md"
-      - "11_gm_threats_and_rewards/03_bestiary_frontier_and_vaults.md"
-      - "11_gm_threats_and_rewards/04_exotic_hardware.md"
-      - "11_gm_threats_and_rewards/05_mission_generator.md"
-      - "11_gm_threats_and_rewards/06_open_play_contracts.md"
+      - "11_gm_threats_and_rewards/01_bestiary_core_and_fume.md"
+      - "11_gm_threats_and_rewards/02_bestiary_frontier_and_vaults.md"
+      - "11_gm_threats_and_rewards/03_exotic_hardware.md"
+      - "11_gm_threats_and_rewards/04_mission_generator.md"
+      - "11_gm_threats_and_rewards/05_open_play_contracts.md"
 
   - id: "12_forbidden_archives"
     part: "Part V: Running the Game & Classified Vault"

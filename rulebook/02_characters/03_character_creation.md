@@ -64,9 +64,9 @@ Choose a race for your character. Your race represents your character's biologic
 
 - **Human:** *Adaptable, ambitious, and widespread humanoids found across the Sphere.*
     - Gain **+4 XP** (for a total of 10 starting XP).
-- **Craggen:** *Stout, small-sized humanoids with mineral-dense skin and crystalline gemstone eyes.*
+- **Craggen:** *Short, slender humanoids with dark, mineral-dense skin, bony platelets, and crystalline gemstone eyes.*
     - Gain **+2 points** distributed between **Finesse** and **Knowledge** (+2/+0, +1/+1, or +0/+2).
-- **Naga:** *Cold-blooded, bipedal reptilians adorned with vibrant, decorative cranial crests.*
+- **Naga:** *Cold-blooded, bipedal reptilians adorned with swept horns and vibrant, decorative cranial crests.*
     - Gain **+2 points** distributed between **Agility** and **Instinct** (+2/+0, +1/+1, or +0/+2).
 - **Sylvan:** *Imposing, powerful humanoids marked by majestic manes, pointed ears, and chlorophyllic skin.*
     - Gain **+2 points** distributed between **Strength** and **Presence** (+2/+0, +1/+1, or +0/+2).
@@ -78,9 +78,9 @@ Choose a race for your character. Your race represents your character's biologic
     - Gain **+2 XP** (for a total of 8 starting XP), plus **+1 Finesse** or **+1 Knowledge**.
 - **Dwarf:** *Dense, subterranean humanoids combining crystalline skin deposits with muscular, reinforced frames.*
     - Gain **+1 Strength** or **+1 Presence**, plus **+1 Finesse** or **+1 Knowledge**.
-- **Kobold:** *Cunning, small-stature reptilians crowned with natural, gemstone-patterned facial bone masks.*
+- **Kobold:** *Cunning, slender reptilians crowned with a natural bone faceplate spanning the forehead and upper cheekbones.*
     - Gain **+1 Agility** or **+1 Instinct**, plus **+1 Finesse** or **+1 Knowledge**.
-- **Troll:** *Towering, horned humanoids with thick hides, prominent tusks, and striking skin pigmentation.*
+- **Troll:** *Towering, heavily muscled horned humanoids with thick scaly hides, prominent tusks, and mosslike body hair.*
     - Gain **+1 Strength** or **+1 Presence**, plus **+1 Agility** or **+1 Instinct**.
 
 ## Class (MANTLE Rig)

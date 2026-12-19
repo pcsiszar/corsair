@@ -2,7 +2,7 @@
 
 In *Corsair*, time is far more than a passive background counter or a bookkeeping chore. It is an active, versatile narrative engine and the Game Master's sharpest tool for generating suspense, driving tactical decisions, and making the Sphere feel like a living, reactive environment. Whether counting down the seconds until an airlock cycles, coordinating a multi-hour precinct investigation across an orbital station, or scheduling long-haul interplanetary burns between binary moons, managing time effectively ensures that the story never stalls and that every player choice carries weight.
 
-This guide provides Game Masters with a unified framework for governing time across all three of the game's core pacing tiers, using a tangible token economy, seamless zoom transitions, synchronized party clocks, and escalating countdown tracks.
+This guide provides Game Masters with a unified framework for governing time across all three of the game's core pacing tiers, using a tangible token economy, seamless zoom transitions, synchronized party clocks, and escalating round timers.
 
 ---
 
@@ -14,7 +14,7 @@ Regardless of whether a round encompasses fifteen seconds of life-or-death firef
 
 1. **Refilling the Active Pacing's AP:** Every character present in the scene recharges their Action Points back to their maximum (3 AP) for that specific pacing tier.
 2. **Advancing the World Clock:** In-game time advances by the duration of the completed round, updating astronomical positions, shift schedules, and operational windows.
-3. **Advancing Countdown Tracks:** Active Countdown Tracks and ticking clocks increment, moving impending complications one step closer to fruition.
+3. **Advancing Round Timers:** Active countdown clocks and deadlines tick forward, moving impending complications one step closer to fruition.
 4. **Resolving Scheduled Narrative Events:** Pre-planned world actions—such as a scheduled shuttle launch, a security patrol shift, or an atmospheric scrub cycle—occur on their designated rounds regardless of player intervention.
 5. **Introducing New Scene Elements:** The GM introduces reactive complications, calls in enemy reinforcements, or mutates the environment in response to the players' accomplishments or blunders.
 
@@ -124,20 +124,20 @@ By alternating between groups at the boundary of broader Action Points, the GM k
 
 With the core pacing framework established, Game Masters can deploy several specialized operational tools to transform time into a dynamic, dramatic antagonist.
 
-### Tool 1: Countdown Tracks & Ticking Clocks
+### Tool 1: Countdown Clocks & Round Timers
 
-In high-stakes scenes, the GM should rely on **Countdown Tracks** to make the passage of time visible and perilous. Unlike long-term campaign projects, immediate encounter countdowns should remain tight, urgent, and focused. As a standard rule of thumb, encounter countdowns made up on the fly should be calibrated to **1, 2, or at most 3 rounds**:
+In high-stakes scenes, the GM should rely on **Countdown Clocks** to make the passage of time visible and perilous. Unlike long-term campaign deadlines, immediate encounter countdowns should remain tight, urgent, and focused. As a standard rule of thumb, encounter timers made up on the fly should be calibrated to **1, 2, or at most 3 rounds**:
 
 * **1 Round (Immediate Crisis / Flash Window):** An emergency that demands instant reaction before the window slams shut. Examples include diving through an emergency blast door before it locks, hacking an override terminal before security purge gas releases, or a 1-round preparation boundary before a target vehicle speeds past.
 * **2 Rounds (The Tactical Standard):** The ideal baseline for high-tension tactical encounters. Two rounds provide enough breathing room for players to coordinate actions, set up Teamwork combos, or spend Action Effects, while keeping the pressure suffocatingly high. This is the standard duration for NPC **Patience** in social negotiations and standard response times for station security patrols.
 * **3 Rounds (Extended Crisis):** Reserved for multi-stage disasters requiring divided focus, such as stabilizing a venting fusion core while fending off boarders, or racing to extract critical data before a facility initiates self-destruct.
-* **Tracks of 8+ Segments:** Sizing tracks to 8, 10, or 12 segments is reserved strictly for macro campaign-level arcs (such as an orbital decay timer over multiple sessions or a syndicate manhunt across the Fume cluster), never for immediate encounter clocks.
+* **Longer Campaign Timers:** Multi-round clocks of 6 or more ticks are reserved strictly for macro campaign-level arcs (such as an orbital decay deadline over multiple sessions or a syndicate manhunt across the Fume cluster), never for immediate encounter timers.
 
 #### Modulating Clocks Dynamically
-While a Countdown Track automatically advances by 1 segment at the End of the Round, player choices should directly accelerate or delay the countdown:
-* **Burning Time:** Reckless, loud, or blundering actions (such as firing an unsilenced rifle in an unsuppressed corridor or failing a stealth test near an acoustic sensor) immediately burn an extra segment on the countdown clock.
-* **Buying Time:** Clever tactical maneuvers (such as deploying an electromagnetic jammer, sealing a secondary pressure bulkhead, or slicing a transit schedule) can erase a marked segment, granting the crew a vital extra round to accomplish their goals.
-* **Milestone Triggers:** For 2- and 3-round tracks, the GM can anchor escalating complications to specific segments. For example, on segment 1 of a security track, local klaxons blare; on segment 2, automated corridor bulkheads drop; on segment 3, a heavily armored response team breaches the room.
+While a Countdown Clock automatically advances by 1 tick at the End of the Round, player choices should directly accelerate or delay the countdown:
+* **Burning Time:** Reckless, loud, or blundering actions (such as firing an unsilenced rifle in an unsuppressed corridor or failing a stealth test near an acoustic sensor) immediately burn an extra tick on the countdown clock.
+* **Buying Time:** Clever tactical maneuvers (such as deploying an electromagnetic jammer, sealing a secondary pressure bulkhead, or slicing a transit schedule) can restore a tick, granting the crew a vital extra round to accomplish their goals.
+* **Milestone Triggers:** For 2- and 3-round clocks, the GM can anchor escalating complications to specific ticks. For example, on tick 1 of a security countdown, local klaxons blare; on tick 2, automated corridor bulkheads drop; on tick 3, a heavily armored response team breaches the room.
 
 ### Tool 2: Preparation Boundaries & Fortification Windows
 

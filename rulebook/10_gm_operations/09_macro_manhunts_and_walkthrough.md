@@ -1,5 +1,3 @@
-# Macro Pursuits & The Manhunt Walkthrough
-
 ## Macro Pursuits: The Place-to-Place Manhunt (Hideout & Heat)
 
 In the hard-vacuum realism of the Sphere, breaking immediate visual contact or ducking into an asteroid's radar shadow does not mean a fugitive has vanished from the cosmos. Sensor telemetry persists, surveillance archives record transit corridors, transponder pings echo across orbital beacons, and station marshals seal sector bulkheads. A successful getaway in Moment-to-Moment tactical combat represents **tactical disengagement**, not **strategic disappearance**. 
@@ -228,7 +226,7 @@ As the *Kestrel* clears station space into low orbit, the syndicate's offshore p
 
 ---
 
-## Chapter Summary & Quick Reference
+# Chapter Summary & Quick Reference
 
 * **The Escape Action:** Costs **1 Place-to-Place AP** and ends your current tactical turn. In vehicles and ships, 1 pilot pays for the entire vessel. On foot, groups coordinate via **Teamwork Cell Escapes**.
 * **The Guardrails:** (1) Tactical Clearance (outside CQC / 0 spaces and unrestrained); (2) Open egress vector; (3) Operational mobility (conscious, unrestrained; starships must break out of Dogfight Mode onto the Macro-Grid first).

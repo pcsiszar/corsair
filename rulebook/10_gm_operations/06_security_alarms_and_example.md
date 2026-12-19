@@ -1,5 +1,3 @@
-# Security Measures, Alarms & Infiltration Walkthrough
-
 ## 3. Security Measures: Locks, Traps & Sensors
 
 Facilities across the Sphere protect their assets with layered physical and electronic obstacles. To prevent arbitrary rulings, *Corsair* categorizes all security measures into three distinct mechanical archetypes: **Passive Security**, **Active Security**, and **Sensory Equipment**.

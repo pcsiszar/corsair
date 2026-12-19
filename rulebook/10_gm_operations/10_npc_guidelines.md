@@ -1,17 +1,15 @@
-# Chapter 11: Adversaries, Contracts & Exotic Hardware
-
-## NPC Guidelines
+# NPC Guidelines
 
 Designing and running non-player characters (NPCs) in Corsair should be efficient for the Game Master while remaining
 tactically engaging for the players. These guidelines provide a framework for creating enemies that range from
 disposable grunts to formidable bosses.
 
-### NPC Philosophy: Simplicity and Scale
+## NPC Philosophy: Simplicity and Scale
 
 To keep the game moving, NPCs are built with less granularity than Player Characters. The goal is to allow the GM to
 handle dozens of enemies without getting bogged down in individual stat blocks.
 
-#### 1. Grunts and Minions
+### 1. Grunts and Minions
 
 Most "cannon fodder"—corporate guards, street thugs, or basic alien drones—use **Uniform Attributes**. The GM can quickly assemble these using the **Tier** baselines. Unique mechanical traits for more complex enemies are defined as **Properties**.
 
@@ -21,7 +19,7 @@ Most "cannon fodder"—corporate guards, street thugs, or basic alien drones—u
   reaches 0, the NPC is defeated or incapacitated.
 * **Customizing Attributes:** While uniform attributes are ideal for fast GM bookkeeping, you can freely break away from uniform arrays whenever a character concept, enemy archetype, or tactical role demands it. For example, a nimble scout or sniper might have Agility 5 and Strength 2 instead of a uniform Physical 4, or an interrogator might possess Presence 5 and Knowledge 2. Customize individual attributes as needed while using the Tier baselines as your benchmark.
 
-#### 2. Squads and Mobs (Mass Action)
+### 2. Squads and Mobs (Mass Action)
 
 When NPCs outnumber players, they operate in **Squads**. Rather than relying on bespoke mob stat blocks or complex tracking, a squad is simply **a group of up to 4 enemies who occupy the same space and act exclusively through standard Teamwork**.
 
@@ -33,7 +31,7 @@ When NPCs outnumber players, they operate in **Squads**. Rather than relying on 
 * **Morale & Disband:** When a squad is reduced to **1 surviving member**, the squad disbands. The lone survivor loses coordinated Teamwork benefits and either retreats, dives for heavy cover, or surrenders.
 * **Squad Movement & Tactical Pacing:** To keep combat fluid and prevent hordes from functioning as static gun turrets, squads should typically spend **1 AP on Squad Advance** (maneuvering or taking cover) and **1–2 AP on firing** per round. This models authentic squad movement-to-contact and creates natural dynamic firefights.
 
-#### 3. Categories: Standard, Elite, and Boss
+### 3. Categories: Standard, Elite, and Boss
 
 The enemy's role determines their resilience and action economy, regardless of their Tier.
 
@@ -45,11 +43,11 @@ The enemy's role determines their resilience and action economy, regardless of t
 
 ---
 
-### NPC Tiers
+## NPC Tiers
 
 Tiers represent the raw power, training, and equipment quality of an NPC. Use the table below to set baseline stats, then apply the **Category** modifiers.
 
-#### Baseline Stats by Tier
+### Baseline Stats by Tier
 
 | Tier  | Phys | Ment | Move | DMG Bonus | Protection | Hit Points |
 |:------|:-----|:-----|:-----|:----------|:-----------|:-----------|
@@ -64,7 +62,7 @@ Tiers represent the raw power, training, and equipment quality of an NPC. Use th
 * **Damage Bonus:** Added to the final result of successful attacks.
 * **Protection:** Reduces incoming damage. **Protection Ceiling:** Personal armor for humanoid NPCs is capped at **4** (representing military ceramic strike plates or heavy ballistic carapace). Protection ratings of **5 or higher** are reserved strictly for mechanized walkers, armored vehicles, fortified gun emplacements, or massive armored alien fauna, which require anti-materiel weapons or heavy demolition ordnance to penetrate.
 
-#### NPC Properties
+### NPC Properties
 
 Rather than generic tactics, unique NPC behaviors should be codified as **Properties**. These are passive or active abilities that define how the NPC interacts with the environment and the Corsairs. 
 
@@ -72,7 +70,7 @@ Rather than generic tactics, unique NPC behaviors should be codified as **Proper
 * **Elite/Boss Properties:** May have 2+ properties.
 * **Cost:** Significant properties might increase the NPC's point cost (refer to the Tier/Category table for guidance).
 
-#### Category Modifiers (HP, AP, & Protection)
+### Category Modifiers (HP, AP, & Protection)
 
 Apply these to the Tier baselines to finalize the NPC.
 
@@ -90,11 +88,11 @@ Apply these to the Tier baselines to finalize the NPC.
 
 ---
 
-### Encounter Building (The Point System)
+## Encounter Building (The Point System)
 
 To balance an encounter, Game Masters use a **Point Budget** based on the number of players and the desired difficulty. You "spend" this budget on NPCs by their Tier and Category.
 
-#### 1. NPC Costs
+### 1. NPC Costs
 
 Every NPC has a base cost determined by their Tier. You then pay an additional cost if they are an **Elite** or a **Boss**.
 
@@ -110,7 +108,7 @@ Every NPC has a base cost determined by their Tier. You then pay an additional c
   * A **Tier 2 Fireteam** (2 guards) costs **4 Points**, while a full **Tier 2 Squad** (4 guards) costs **8 Points**.
   * A **Tier 3 Veteran Pair** (2 operatives) costs **8 Points**.
 
-#### 2. Encounter Budget
+### 2. Encounter Budget
 
 Calculate the total budget by multiplying the **Difficulty Value** by the number of players in the Corsair Cell. Each step up in difficulty provides enough additional points to add one tactical squad, fireteam, or specialist operative to the field.
 
@@ -123,41 +121,41 @@ Calculate the total budget by multiplying the **Difficulty Value** by the number
 
 ---
 
-### Running Encounters
+## Running Encounters
 
 Once the math is settled, consider the narrative and tactical context of the fight.
 
-#### 1. Objective-Based Combat
+### 1. Objective-Based Combat
 
 Combat is more engaging when the goal is not just "clear the room." Players might be trying to activate a terminal,
 escape with data, or hold a position until a ship arrives. The combat ends when the objective is met, regardless of how
 many enemies remain. This encourages players to focus on movement and utility rather than just raw damage.
 
-#### 2. Reinforcements and Waves
+### 2. Reinforcements and Waves
 
 Instead of placing all enemies on the map at once, have them enter in waves. Every round, new units can arrive from
 elevators, airlocks, or drop pods. This keeps the tactical situation fluid and forces players to adapt to new threats
 from unexpected angles.
 
-#### 3. Escalation & De-escalation
+### 3. Escalation & De-escalation
 
 If an encounter feels too trivial, call in reinforcements. If it's too perilous, have the enemies pivot to a non-lethal
 objective, like capturing a player or securing cargo. This allows the GM to modulate the challenge in real-time without
 breaking the narrative.
 
-#### 4. Telegraphing Threats
+### 4. Telegraphing Threats
 
 For Bosses and powerful Elites, telegraph their most devastating moves one turn in advance. Describing how a "Heavy Mech
 is charging its railgun" or a "combat drone is spooling its capacitor coils" gives players a vital turn to dive for cover or use a
 defensive ability. This makes high-damage attacks feel like a tactical challenge rather than a random punishment.
 
-#### 5. Environmental Interaction
+### 5. Environmental Interaction
 
 The battlefield should be more than just a grid. Use explosive canisters, venting steam pipes, or unstable platforms to
 change the environment. Allow players (and NPCs) to interact with these—shooting a steam pipe to create a smoke screen
 or hacking a bridge to trap an enemy.
 
-#### 6. Morale and Surrender
+### 6. Morale and Surrender
 
 NPCs are people (or at least sentient entities) with their own survival instincts. Professional mercenaries might
 surrender if their leader falls, and corporate security might retreat to call for backup if they take heavy casualties.

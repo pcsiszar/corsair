@@ -1,10 +1,10 @@
-# Time Management: Practical Examples in Action
+## Practical Examples in Action
 
 The following narrative examples demonstrate how the GM wields time, action points, and pacing transitions across all three tiers of play.
 
 ---
 
-## Example 1: The Badlands Ambush (Place to Place into Moment to Moment)
+### Example 1: The Badlands Ambush (Place to Place into Moment to Moment)
 
 > Jax, Silas, and Tessa have tracked an illicit syndicate arms convoy transporting stolen military-grade munitions across the arid moon of Suncatcher. Navigating the windswept badlands in their rugged all-terrain rover, the crew arrives at a jagged sandstone canyon roughly twenty minutes ahead of the convoy’s projected arrival time. 
 >
@@ -66,7 +66,7 @@ The following narrative examples demonstrate how the GM wields time, action poin
 
 ---
 
-## Example 2: The Stolen Scientist (Place-to-Place Investigation with Countdown Track)
+### Example 2: The Stolen Scientist (Place-to-Place Investigation with Countdown Clock)
 
 > In the neon-drenched, rain-swept aerostat metropolis of Cloudspire on Nimbus, Dr. Yune—a senior metallurgist at the Sphere Research Center (SRC) developing bleeding-edge recoil-compensation hardware for firearms—has vanished without a trace. The SRC contacts Jax, Silas, and Tessa with an urgent plea: local corporate competitors have deployed a shadow team to abduct and interrogate Dr. Yune, extract her encryption keys, and smuggle the schematics off-world before authorities intervene. Time is strictly of the essence—the sooner the crew tracks down and extracts Dr. Yune alive, the larger their mission bonus payout.
 >
@@ -124,7 +124,7 @@ The following narrative examples demonstrate how the GM wields time, action poin
 
 ---
 
-## Example 3: Shore Leave, Repairs & Station Gigs (Day-to-Day Pacing)
+### Example 3: Shore Leave, Repairs & Station Gigs (Day-to-Day Pacing)
 
 > Following their high-stakes extraction on Cloudspire, Jax, Silas, and Tessa dock their starship at **Port Zenith**, a bustling commercial orbital station suspended in the upper atmosphere of Landfall. With their mission bounty banked, the crew schedules a **24-hour layover** to heal injuries, repair orbital micro-fractures on the ship's hull, restock supplies, procure new tactical hardware, and pick up local freelance work.
 >
