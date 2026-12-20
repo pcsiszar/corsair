@@ -68,6 +68,7 @@ Rather than generic tactics, unique NPC behaviors should be codified as **Proper
 
 * **Standard Properties:** Most NPCs have 0-1 properties.
 * **Elite/Boss Properties:** May have 2+ properties.
+* **Special Attack Properties:** Any property that deals direct damage follows the same logic as MANTLE abilities—the NPC rolls a **Success Test** using an Attribute to determine damage (Success Points), and targeted Corsairs may spend **1 AP** to **Contest** it.
 * **Cost:** Significant properties might increase the NPC's point cost (refer to the Tier/Category table for guidance).
 
 ### Category Modifiers (HP, AP, & Protection)

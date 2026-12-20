@@ -218,11 +218,10 @@ sequence:
     afpub: "affinity/chapters/11_GM_Threats_and_Rewards.afpub"
     layout: "two_column"
     files:
-      - "11_gm_threats_and_rewards/01_bestiary_core_and_fume.md"
-      - "11_gm_threats_and_rewards/02_bestiary_frontier_and_vaults.md"
+      - "11_gm_threats_and_rewards/01_bestiary_underworld_and_aliens.md"
+      - "11_gm_threats_and_rewards/02_bestiary_fauna_and_precursors.md"
       - "11_gm_threats_and_rewards/03_exotic_hardware.md"
       - "11_gm_threats_and_rewards/04_mission_generator.md"
-      - "11_gm_threats_and_rewards/05_open_play_contracts.md"
 
   - id: "12_forbidden_archives"
     part: "Part V: Running the Game & Classified Vault"

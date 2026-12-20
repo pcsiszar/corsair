@@ -170,6 +170,14 @@ You can contest **Success Tests** as well. If, after contesting, no 8+ dice rema
 
 You can also contest actions that would normally not require a test (such as shushing someone before they can speak, or preventing an enemy you knocked prone from standing up). When this happens, you declare your intent to contest, and the contested creature must decide if they are willing to perform a **Simple Test** to complete their action—which you can then contest—or forego it altogether.
 
+### Contesting Area of Effect Tests
+
+Area of Effect (AoE) attacks—such as explosives, MANTLE area abilities, or a Boss's concussive shockwave—resolve with a **single shared Success Test** rolled against everyone caught in the affected area. Each target in the area may individually spend **1 AP** to **Contest** the roll (for example, rolling **Agility** to dive behind cover or **Strength** to brace against a shockwave).
+
+When contesting an AoE, your **Contest Roll** Hits eliminate the highest dice from **your own personal copy of the attacker's roll** rather than removing dice for everyone else in the area. If your Contest eliminates every `8+` die from your copy, the attack yields **0 Success Points** against you—negating both the damage and any secondary rider such as a Push Effect. If any `8+` dice remain on your copy, you suffer damage equal to the highest remaining die, and only un-eliminated Hits on your copy can fuel **Crit** or **Blast** bonuses against you.
+
+Dedicated area-defense counter-measures that physically intercept an attack at its source—such as an **APS Beacon** shooting down a grenade mid-flight—are the sole exception: their Contest Hits eliminate dice from the **shared pool for everyone**.
+
 ### Contest Example
 
 Returning to our gunslinger Jax: On their turn, one of the gangers returns fire, scoring a `[7, 8, 9]` on the Action Roll. Normally, Jax would take a hit, but he decides to Contest this roll by diving for cover. The GM says this requires a good helping of Agility and Instinct. Jax has Agility 3 and Instinct 2, so he gets to roll with 3d10 for his **Contest Roll** scoring a `[3, 8, 10]`. Jax's two hits eliminate the two hits from the gangers Action Roll, meaning the contest was succesful and Jax dodged the bullet.

@@ -136,6 +136,16 @@ Some truly massive creatures may be so large that they occupy multiple spaces at
 of the creature (like a giant limb or a tail) might extend into adjacent spaces, counting as a Large or Huge entity in
 each of those spaces for the purposes of capacity and targeting.
 
+### Entering Full Spaces & Climbing Larger Units
+
+When a creature attempts to move into a space that does not have enough remaining capacity to hold it, how it enters depends on its size relative to the occupants already there:
+
+* **Climb a Larger Unit:** If a creature in the space is at least **one size category larger** than you (such as a standard-sized Corsair moving into a **Large** or **Huge** enemy's space), you may spend **1 Hit** from your movement **Success Test** to climb directly onto it. While perched on top of the larger unit, you share its space without counting against the space's capacity and **move along with the larger unit** whenever it moves.
+* **Shove an Equal-Sized Unit:** Against an occupant of the **same size**, you must spend a **Hit** during your movement test to trigger a **Push Effect**, shoving them out of the space to make room. If you do not push them out, you cannot enter the full space.
+* **Automatically Shove Smaller Units:** If you are **larger** than the occupants (such as a **Huge** combat walker or apex behemoth moving into a space held by standard-sized infantry), you **automatically shove** the smaller creatures out of the space in the direction of your movement unless they stop you using **Contesting Movement**.
+
+**Terrain Collision:** Whenever a shoved or pushed creature cannot move in the direction it is pushed because solid terrain—such as a bulkhead, wall, or cliff face—blocks its path, it slams into the obstacle and takes **damage equal to the Success Points of the movement test** (reduced by Protection as normal).
+
 ## Close Quarters Combat (CQC)
 
 Combat in Corsair often gets personal. When you are in the same space as a hostile creature, you are considered to be in
