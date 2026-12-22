@@ -21,7 +21,7 @@ Action Effects are activated during your **Action Roll**. By setting aside Hits 
 Success Effects are activated during your **Success Roll**, allowing you to amplify the effectiveness or intensity of an action that has already proven successful:
 
 * **Crit Effect:** The primary Success Effect across all Success Rolls. For every Hit (8+) sacrificed from your Success Roll pool, you add **+2 Success Points** directly to your highest remaining die value.
-* **Push Effect:** Leverage raw momentum or physical force to reposition a target. For each Hit sacrificed from your Success Roll, you knock or force the target backward by up to 4 meters. If you wish to maintain pressure or stay in close proximity, you may move along with the target as they are displaced without spending additional movement. Push Effects can only be activated if **Strength** (or a similar physical power attribute) is included in the test's Attribute Pair; they cannot be activated with tests relying solely on finesse, mental, or social attributes.
+* **Push Effect:** Leverage raw momentum or physical force to reposition a target. For each Hit sacrificed from your Success Roll, you knock or force the target backward by up to 4 meters. If solid terrain blocks the target's path, it slams into the obstacle, adding a flat **+3 damage** per blocked 4-meter push to an attack's damage total. If you wish to maintain pressure or stay in close proximity, you may move along with the target as they are displaced without spending additional movement. Push Effects can only be activated if **Strength** (or a similar physical power attribute) is included in the test's Attribute Pair; they cannot be activated with tests relying solely on finesse, mental, or social attributes.
 
 ## Removing Effects
 

@@ -32,27 +32,21 @@ When authoring any piece of Exotic Hardware, anchor its description in real-worl
 
 ---
 
-## 3. Balancing Invariants: Load, AP & Round-Based Cooldowns
+## 3. Balancing Invariants: Load & Per-Item Design Space
 
-Unlike D&D, which relies on a flat "3 Attunement Slots" rule, *Corsair* balances Exotic Hardware through **Load Encumbrance**, **Action Economy**, and **Round-Based Cooldown Pacing**:
+Unlike D&D, which relies on a flat "3 Attunement Slots" rule, *Corsair* balances Exotic Hardware through **Load Encumbrance** and **bespoke per-item rules**:
 
 1. **Load Taxation Over Arbitrary Caps:**
    * Exotic Hardware carries substantial Load (typically **Load 2 to Load 5** for weapons and rigs; **Load 3 to Load 6** for heavy carapaces).
    * Because an operative's maximum carrying capacity is strictly capped at **$12 + (\text{Strength} \times 2)$**, equipping multiple exotic systems forces meaningful tactical tradeoffs—sacrificing extra ammo rigs, heavy sidearms, or auxiliary toolkits.
-2. **Action Point (AP) Economy:**
-   * Activating an active exotic function costs **1 AP** (or acts as an enhancement to an existing 1-AP test).
-   * Passive systems provide situational bonuses (Upgrades, flat Protection, or specialized contest pools) that activate conditionally rather than granting unconditional power spikes.
-3. **Pacing Cooldowns Across Round Scales:**
-   * Bleeding-edge prototypes push capacitors and cooling loops to their limits. Cooldowns are calibrated to *Corsair's* three narrative round tiers:
-     * **1 Moment-to-Moment Round (~5–10 seconds):** Recharges at the start of the operative's next combat turn. Used for micro-capacitor discharges and reaction pulses (e.g., pulsed electromagnetic deflector coils).
-     * **1 Place-to-Place Round (~1 hour):** Recharges after completing the current tactical breach or short transit, allowing thermal loops to flush and coolant reservoirs to settle (e.g., thermal flash-vent carapaces, harmonic disruption heads, neuro-chemical stim shunts).
-     * **1 Day-to-Day Round (24 hours):** Recharges after a full downtime cycle and complete shipboard overhaul (e.g., emergency gravitational rebirth warplate).
-4. **Zero-Division Math & Flat Integer Bonuses:**
+2. **Per-Item Activation & Usage Rules (No Blanket AP/Cooldown Rule):**
+   * Do not impose a universal AP cost or universal cooldown structure across all Exotic Hardware. Every item defines its own activation cost (0 AP, 1 AP, passive, triggered) and any usage limits or pacing constraints directly within its own entry to preserve maximum design space.
+3. **Zero-Division Math & Flat Integer Bonuses:**
    * Adhere strictly to the Zero-Division Rule: never use formulas with division (no $\text{STR}/2$ or $\text{Knowledge}/3$).
    * Bonuses must be flat integers ($+1$, $+2$, $+3$) or direct Attribute references (e.g., *"equal to the lower attribute of the test"*).
    * Upgrades/Downgrades must respect the system hard cap of **6 net Upgrades or Downgrades**.
    * *Note: Keep mathematical design rules in this skill document; do not clutter the player-facing equipment book with authoring invariants.*
-5. **Non-Customizable Architecture (No Upgrade Kits):**
+4. **Non-Customizable Architecture (No Upgrade Kits):**
    * Exotic weapons, protective carapaces, and systems **cannot accept standard mastercrafted Upgrade Kits** (no +1 Damage, no Weight Reduction, no aftermarket modular attachments).
    * Rationale: Exotic items already incorporate extreme, bespoke physics mechanics (e.g., armor-bypassing, cryo flash-freeze, continuous dark-matter arcs, or molecular severance). Allowing standard upgrade kits (+1 to +3 damage, -1 Load) would cause runaway mathematical inflation and break combat balance.
    * Their statistics, Damage Bonuses, and Load values are permanently fixed as written.
@@ -94,7 +88,7 @@ When creating a new piece of Exotic Hardware, ensure every entry satisfies the f
 - [ ] **Physical Explanation:** Explicitly describes the physical materials, power source, and working mechanism.
 - [ ] **Rarity Tier & Price Placement:** Assigned to Tier 1, 2, 3, or 4 with corresponding credit valuation, positioned in proper ascending price order.
 - [ ] **Load Encumbrance:** Appropriately heavy Load (typically 2 to 5, or 1/2 for single-use items) to enforce equipment tradeoffs.
-- [ ] **Action Economy & Cooldown:** Clear AP cost, test pair (if rolling), and round-based cooldown (1 moment-to-moment, 1 place-to-place, or 1 day-to-day round).
-- [ ] **Self-Contained Rules:** All mechanical triggers, bonuses, and effects are completely explained within the item entry.
+- [ ] **Manufacturer Prefix (When Applicable):** Write out the full company name in front of corporate products (e.g., *Ker'Satz Korp*, *Vandal's Workshop*, *Panthera Arms*, *Caldera Foundry*, *Chidori-Qwei Combatwear*) rather than acronyms.
+- [ ] **Self-Contained Rules:** All mechanical triggers, AP costs, usage limits, bonuses, and effects are completely explained within the item entry itself.
 - [ ] **Zero-Division Compliance:** Flat integer math only (+1, +2, etc.); no division formulas.
 - [ ] **Tone Alignment:** Narrative flavor text emulating Terry Pratchett's dry wit and grounded *Expanse*/*Cowboy Bebop* realism.

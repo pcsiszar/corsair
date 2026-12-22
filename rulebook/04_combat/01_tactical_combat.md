@@ -144,7 +144,7 @@ When a creature attempts to move into a space that does not have enough remainin
 * **Shove an Equal-Sized Unit:** Against an occupant of the **same size**, you must spend a **Hit** during your movement test to trigger a **Push Effect**, shoving them out of the space to make room. If you do not push them out, you cannot enter the full space.
 * **Automatically Shove Smaller Units:** If you are **larger** than the occupants (such as a **Huge** combat walker or apex behemoth moving into a space held by standard-sized infantry), you **automatically shove** the smaller creatures out of the space in the direction of your movement unless they stop you using **Contesting Movement**.
 
-**Terrain Collision:** Whenever a shoved or pushed creature cannot move in the direction it is pushed because solid terrain—such as a bulkhead, wall, or cliff face—blocks its path, it slams into the obstacle and takes **damage equal to the Success Points of the movement test** (reduced by Protection as normal).
+**Terrain Collision:** Whenever a shoved or pushed creature cannot move in the direction it is pushed because solid terrain—such as a bulkhead, wall, or cliff face—blocks its path, it slams into the obstacle. If the push came from an attack, add a flat **+3 damage** per blocked 4-meter push directly to the attack's damage total (reduced by Protection once as part of the attack). If the push came from a non-damaging movement shove, the creature takes **damage equal to the Success Points of the movement test** (reduced by Protection as normal).
 
 ## Close Quarters Combat (CQC)
 

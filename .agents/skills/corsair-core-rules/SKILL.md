@@ -132,6 +132,7 @@ To activate an effect, sacrifice Hits from an Action Roll or Success Roll as ind
 
 ### Success Effects (Activated on Success Roll)
 * **Crit Effect**: Spend Hits on a Success Roll to increase total Success Points by **+2 per Hit spent**.
+* **Push Effect**: Spend Hits on a Success Roll to push a target 4 meters (requires Strength or physical power attribute in pair; you may move along with them). If solid terrain blocks the push, add **+3 damage** per blocked 4-meter push to an attack's damage total.
 
 ### Removing Effects
 A creature in a position to remove an ongoing effect can spend an action and make a **Simple Test** to eliminate 1 Hit set aside for that effect.
