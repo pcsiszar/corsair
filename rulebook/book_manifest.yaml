@@ -231,10 +231,8 @@ sequence:
     afpub: "affinity/chapters/12_Forbidden_Archives.afpub"
     layout: "two_column"
     files:
-      - "12_forbidden_archives/01_precursors.md"
-      - "12_forbidden_archives/02_singularity.md"
-      - "12_forbidden_archives/03_pantheon.md"
-      - "12_forbidden_archives/04_fracture.md"
-      - "12_forbidden_archives/05_shepherd.md"
-      - "12_forbidden_archives/06_secret_timeline.md"
+      - "12_forbidden_archives/01_singularity_and_fracture.md"
+      - "12_forbidden_archives/02_pantheon_and_dragons.md"
+      - "12_forbidden_archives/03_shepherd_and_covenant.md"
+      - "12_forbidden_archives/04_running_the_archives.md"
 

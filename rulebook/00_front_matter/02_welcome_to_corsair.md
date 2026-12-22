@@ -82,5 +82,5 @@ The celestial gazetteer, faction dossiers, and public history of the setting.
 Procedures, campaign structures, threat rosters, high-tier prototypes, and cosmic secrets for the Game Master.
 * **Chapter 10 — GM Operations & Subsystems:** Tracks, Time Management, Social Interactions, Stealth & Infiltration, Investigation & Exploration, and Chases & Pursuits.
 * **Chapter 11 — Adversaries, Contracts & Exotic Hardware:** NPC Creation Guidelines, the Bestiary, Exotic Hardware prototypes and Precursor relics, the procedural Mission Generator, and Open Play Contracts.
-* **Chapter 12 — The Forbidden Archives:** Strictly confidential Game Master lore covering the Precursors, the Singularity, the Pantheon, the Fracture, the Shepherd, and the secret cosmic timeline.
+* **Chapter 12 — The Forbidden Archives:** Strictly confidential Game Master dossier revealing the unredacted cosmic origins of the Sphere, the true history behind the Precursor ruins, and the hidden agendas moving beneath 518 AA.
 

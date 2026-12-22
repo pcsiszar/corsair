@@ -15,7 +15,7 @@ Between planetary municipal codes, corporate enclaves, and Flotilla orbital patr
 
 ## 2. The Cult of the Dragon
 
-**The Cult of the Dragon** is an interplanetary religious movement devoted to the worship of the **Void Dragons**—revering Goldheart, Stormdrinker, the Leviathan, and, among its most extreme frontier splinters, even the Blight-spreading Hellkite as living cosmic deities.
+**The Cult of the Dragon** is an interplanetary religious movement devoted to the worship of the **Void Dragons**—revering Goldheart, Stormdrinker, the Leviathan, and, among its most extreme frontier splinters, even the world-breaking Hellkite as living cosmic deities.
 
 * **Structure & Activities:** Unlike looser fringe groups, the Cult operates as a rigid, hierarchical religious order. Initiates enter at the bottom as **Hatchlings** and rise through draconic ranks—such as **Drakes** and **Wyverns**—toward the secretive **Council of Elder Dragons** that directs doctrine and cell operations from the top. Operating clandestinely across Fume and Wanabo, the Cult recruits heavily among disenfranchised laborers, reef workers, and frontier spacers, funding its chapters through tithes, illicit smuggling, and covert attempts to secure dragon-associated sites and Precursor relics ahead of the SRC.
 * **Current Status (518 AA):** Quietly expanding its interplanetary chapters while drawing growing scrutiny from the ICC and SRC after several coordinated interferences at quarantined Precursor sites.

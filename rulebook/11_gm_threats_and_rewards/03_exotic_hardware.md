@@ -6,7 +6,7 @@ And then there is the other stuff.
 
 Exotic Hardware refers to the narrow, intoxicating, and thoroughly lethal category of equipment that exists far beyond standard military procurement. These are the crown jewels of black-budget corporate skunkworks, the un-cataloged prototypes liberated from clandestine research labs on Nimbus, and the terrifying, cold-glass relics dragged kicking and screaming from subterranean Precursor vaults. In the lexicon of ancient fantasy tabletop games, they are the "magic items" of *Corsair*—objects possessing properties that seem to bend the rules of engagement.
 
-Yet in accordance with the fundamental laws of the Sphere, there is no magic here. Every prototype operates on bleeding-edge physics, extreme thermal shunting, and precision mechanical engineering. Every Precursor relic is a solid-state transducer tapping into the diffuse dark matter halo engineered by the Singularity. They are rare, exorbitantly expensive, and carried only by veterans who have both the coin to afford them and the physical constitution to carry their crushing weight.
+Yet in accordance with the fundamental laws of the Sphere, there is no magic here. Every prototype operates on bleeding-edge physics, extreme thermal shunting, and precision mechanical engineering. Every Precursor relic is a solid-state transducer tapping into the diffuse dark-matter halo permeating the Sphere. They are rare, exorbitantly expensive, and carried only by veterans who have both the coin to afford them and the physical constitution to carry their crushing weight.
 
 ---
 
@@ -30,7 +30,7 @@ To prevent market confusion and establish clear campaign progression, Exotic Har
 | **Tier 1** | **Mil-Spec Skunkworks** | $15,000 – 30,000 \text{ CR}$ | Limited-run military trials, skunkworks modifications, and high-spec aerospace machining from premier foundries (Caldera Foundry, Port Zenith Engineering, Panthera Arms). Available through high-end corporate fixers, retired veteran armories, or wealthy colonial sponsors. |
 | **Tier 2** | **Classified Prototypes** | $40,000 – 80,000 \text{ CR}$ | Bleeding-edge corporate espionage targets, hybrid reverse-engineered alien polymers, and experimental cybernetic field rigs. Heavily guarded by corporate strike teams; acquired through corporate black-site heists, black-market auctions, or high-threat unsanctioned contracts. |
 | **Tier 3** | **Precursor Relics** | $100,000 – 250,000 \text{ CR}$ | Intact alien artifacts, non-baryonic catalytic lattices, and self-repairing alloys recovered from deep Vault excavations or the Evergaol crash site. Strictly illegal contraband under the Covenant Accords; traded only in deep-underworld circles (the Jailers, Iron Fang, or Scav warlords). |
-| **Tier 4** | **Singularities & Unique Wonders** | **Priceless** (Not for Sale) | Mythic, one-of-a-kind artifacts of campaign-defining significance (e.g., an intact dreadnought catalytic core, an uncorrupted Shard memory lattice, or an intact Precursor null-beam projector). Found exclusively as major campaign milestones or climactic salvage objectives. |
+| **Tier 4** | **Singularities & Unique Wonders** | **Priceless** (Not for Sale) | Mythic, one-of-a-kind artifacts of campaign-defining significance (e.g., an intact dreadnought catalytic core, an uncorrupted Precursor command lattice, or an intact Precursor null-beam projector). Found exclusively as major campaign milestones or climactic salvage objectives. |
 
 ---
 

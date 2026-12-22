@@ -70,7 +70,7 @@ Sometimes diplomacy and paperwork are already dead. A Takedown sends the crew to
 | 2 | **Subterranean Smuggler Tunnel:** Cramped service shafts or lava tubes with poor comms reception and blind choke points. |
 | 3 | **Refitted Armed Freighter:** A commercial cargo hauler bolted with hidden gun mounts, burning hard along an unpatrolled orbital lane. |
 | 4 | **Deep-Drift Raider Hulk:** A crippled ship drifting cold without thrust gravity, requiring magnetic boots, tethers, and careful breaching. |
-| 5 | **Predator Den or Blight Nest:** A wild territory fouled by local apex fauna or mutagenic spores, where the environment fights alongside the threat. |
+| 5 | **Apex Predator Den:** A wild canyon, cavern, or reef territory claimed by territorial megafauna, where the terrain fights alongside the threat. |
 | 6 | **Hijacked Resource Platform:** An offshore rig, orbital refinery, or geothermal station packed with volatile fuel lines and heavy machinery. |
 
 ---
@@ -94,7 +94,7 @@ A Rescue turns violence into a liability. Explosives collapse unstable roofs, st
 | 2 | **Desperate Hostage-Takers:** Cornered fugitives or radicalized workers who took a public transit hub or clinic on impulse and are losing their nerve. |
 | 3 | **Failing Life Support:** A punctured spin-habitat section or crippled passenger liner venting oxygen one bulkhead at a time. |
 | 4 | **Industrial Catastrophe:** A cave-in at a geothermal mine, a flooded Pelagian pontoon, or a runaway reactor coolant leak. |
-| 5 | **Quarantine Pocket:** Researchers or colonists trapped inside a sealed wing after a Blight exposure or toxic atmospheric breach. |
+| 5 | **Quarantine Pocket:** Researchers or colonists trapped inside a sealed wing after a radiation leak, pathogen spill, or toxic atmospheric breach. |
 | 6 | **Downed Shuttle Crew:** Survivors scattered around a crashed lander in hostile weather, extreme cold, or predatory wilderness. |
 
 ---
@@ -117,7 +117,7 @@ Across the Sphere—from the cracked war-trenches of Hallow to the quarantined c
 | 1 | **Dormant Precursor Constructs:** Automated defense drones or catalytic power relays that wake up when disturbed by radio or thermal signatures. |
 | 2 | **Structural Decay:** Rusted catwalks, brittle vacuum seals, or shifting tectonic plates ready to crush careless explorers. |
 | 3 | **Rival Claim-Jumpers:** A greedy Scav crew or black-market salvage team already inside, rigging charges and shooting anyone who follows. |
-| 4 | **Biological Contamination:** Aggressive frontier spores, toxic mold, or Blight residue that fouls suit filters and mutates local wildlife. |
+| 4 | **Toxic or Caustic Contamination:** Corrosive volcanic ash, aggressive fungal spores, or industrial chemical leaks that eat through suit seals and filters. |
 | 5 | **Interdiction Hardware:** Leftover wartime proximity mines, automated sensor buoys, or Flotilla quarantine locks that treat everyone as trespassers. |
 | 6 | **Extreme Environment:** Blistering geothermal vents, sub-zero glacial crevasses, crushing deep-sea pressure, or blinding electromagnetic interference. |
 
@@ -191,7 +191,7 @@ The Flotilla is stretched thin, and colonial borders are raw. Often a Corsair ce
 | 3 | **Skyline Accords Friction:** A colonial governor and a Flotilla patrol commander locked in an armed standoff over custody of a prisoner or ship. |
 | 4 | **Contested Salvage Claim:** Rival independent crews and a megacorp subsidiary aiming guns at each other over a freshly discovered wreck. |
 | 5 | **Border Incident:** A tense confrontation on Avon or in the Wanabo buffer involving Ancestral hawks, Orkish traders, or Steel-Share auditors. |
-| 6 | **Quarantine Panic:** Armed colonists trying to block refugees or a suspected Blight-exposed ship from docking at their station. |
+| 6 | **Quarantine Panic:** Armed colonists trying to block refugees or a radiation-contaminated transport from docking at their station. |
 
 ---
 
@@ -248,8 +248,8 @@ Most contracts take place wherever the crew is already docked or patrolling. If 
 | 2 | **Irul'oa** | Glassed savannas and deep subterranean foundries humming with heavy industry. |
 | 3 | **Avon'ria** | Relic impact craters and solemn vigil halls; tension between Pure Blade hawks and Gilded Youth. |
 | 4 | **Avon'oa** | Copper-moss highlands and bustling Newcomer cultural festival hubs. |
-| 5 | **Oran'ria** | Colossal tidal megawaves sweeping past sculpted monuments left by the Sculptor. |
-| 6 | **Oran'oa** | Cobalt wetlands and wild megafauna sanctuaries watched by the Menagerie Keeper. |
+| 5 | **Oran'ria** | Colossal tidal megawaves sweeping past mirror-polished peaks and wind-singing Precursor monuments. |
+| 6 | **Oran'oa** | Quarantined cobalt wetlands and mist-shrouded sanctuaries prowled by colossal Great Beasts. |
 
 #### Wanabo Cluster (d6)
 
@@ -260,7 +260,7 @@ Most contracts take place wherever the crew is already docked or patrolling. If 
 | 3 | **Homestead** | Rebuilding agrarian colony trying to hold the peace after the Frontier War. |
 | 4 | **Fova Ferra** | Heavy industrial forge world governed by the Ork-majority Steel-Share Consortium. |
 | 5 | **Greenhome** | Quarantined jungle moon of the feline Kasha tribes, watched over by the sleeping Recluse. |
-| 6 | **Tartarus Luna** | Bio-hazard nightmare moon choked by the mutagenic Blight and ruled by Hellkite. |
+| 6 | **Tartarus Luna** | Volcanic hellscape cracked apart and actively prowled from orbit by the Void Dragon Hellkite. |
 
 #### Orbital Hubs & Deep Drift (d6)
 
@@ -299,7 +299,7 @@ Once you know the world, roll a **Venue** to give the session an immediate physi
 | 3 | **Scav Raiders:** Bio-augmented void pirates and relic hunters who fight dirty in zero-g and narrow corridors. |
 | 4 | **Hostile or Corrupt Local Authorities:** Precinct officers, customs inspectors, or militia backing the wrong side—shooting them carries heavy political fallout. |
 | 5 | **Automated Security:** Turrets, locked bulkheads, drone patrols, or dormant Precursor constructs that never negotiate or tire. |
-| 6 | **Frontier Fauna or Blight Threats:** Territorial apex predators, cave-dwelling ambushers, or Blight-mutated horrors indifferent to badges and bribes. |
+| 6 | **Frontier Megafauna:** Territorial apex predators, subterranean ambushers, or swarming canyon beasts indifferent to badges and bribes. |
 
 ### 5. The Complication
 

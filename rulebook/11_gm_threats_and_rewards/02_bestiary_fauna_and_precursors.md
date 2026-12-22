@@ -126,19 +126,19 @@ Deployed to lock down major vault intersections, elevator shafts, and containmen
 
 * **Phys:** 5 | **Ment:** 5
 * **Health (HP):** 18 | **Action Points (AP):** 3 | **Move:** 4m
-* **Protection:** 4 *(Heavy Monolith Alloy Plating)*
+* **Protection:** 4 *(Heavy Precursor Alloy Plating)*
 * **Combat:** Acc Array: 5 / 5 / 4 / 2 *(Tungsten Rail-Flechette Gun)* | **DMG Bonus:** +3
 
 
 #### Vault Warden-Construct
 
-Guarding the deepest inner sanctums where dormant Shards, containment cores, or intact Precursor archives remain sealed, the Vault Warden-Construct is a massive, four-armed guardian automaton hovering on heavy magnetic induction coils. Its multi-faceted torso rotates independently to track threats from every angle, firing heavy tungsten rail-spikes from articulated shoulder pylons while using torso-mounted acoustic transducers to slam compressed air shockwaves into advancing boarding teams.
+Guarding the deepest inner sanctums where dormant Precursor command cores, high-energy containment arrays, or intact subterranean archives remain sealed, the Vault Warden-Construct is a massive, four-armed guardian automaton hovering on heavy magnetic induction coils. Its multi-faceted torso rotates independently to track threats from every angle, firing heavy tungsten rail-spikes from articulated shoulder pylons while using torso-mounted acoustic transducers to slam compressed air shockwaves into advancing boarding teams.
 
 **Category:** Boss *(Hard Target)* | **Tier:** 4 | **Cost:** 12 pts
 
 * **Phys:** 5 | **Ment:** 5
 * **Health (HP):** 52 | **Action Points (AP):** 7 | **Move:** 6m
-* **Protection:** 6 *(Solid-State Monolith Alloy)*
+* **Protection:** 6 *(Solid-State Precursor Alloy)*
 * **Combat:** Acc Array: 6 / 5 / 4 / 2 *(Shoulder Rail-Spike Projectors)* | **DMG Bonus:** +3 | **Melee DMG Bonus:** +4 *(Articulated Crushing Limbs)*
 * **Legendary Reactions:** 2 Free Reactions per round strictly for Evasion or Parry Contest rolls.
 * **Property — Huge:** Occupies an entire 4m space.
