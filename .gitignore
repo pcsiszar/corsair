@@ -41,3 +41,6 @@ build/
 __pycache__/
 *.py[cod]
 *$py.class
+
+### Affinity Publisher ###
+*.afpub~lock~
