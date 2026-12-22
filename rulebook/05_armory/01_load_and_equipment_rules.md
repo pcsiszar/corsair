@@ -36,15 +36,7 @@ Melee weapons are engineered for brutal close-quarters combat. Each weapon deals
 
 #### Ranged Weapons
 
-Ranged weapons are defined by their Accuracy, Rate of Fire, Damage Bonus, and Minimum Strength.
-
-* **Accuracy:** Ranged attacks always pair the weapon's Accuracy at the target's distance with the character's **Finesse** attribute (**Accuracy + Finesse**). Accuracy is listed as an array of four values corresponding to the four standard combat range bands:
-  * **Short Range:** 0–5 spaces (~0–20m)
-  * **Medium Range:** 6–12 spaces (~20–40m)
-  * **Long Range:** 13–20 spaces (~40–80m)
-  * **Extreme Range:** 20+ spaces (~80m+)
-* **Rate of Fire (RoF):** Represents cyclic fire capability and burst control. RoF sets the maximum limit on the total number of **Crit Effects** and **Chain Effects** that can be activated on an attack roll.
-* **Damage Bonus:** A flat integer bonus added directly to the total success points of a successful attack.
+Ranged weapons are defined by their **Accuracy Array** (*Short / Medium / Long / Extreme* across the four combat Range Bands), **Rate of Fire (RoF)** (capping combined **Crit** and **Chain** Effects per attack), **Hands** (`1H` or `2H`), and flat **Damage Bonus**.
 
 ### Armor
 
@@ -66,7 +58,7 @@ Gear is a broad category encompassing all other mission-critical tactical equipm
 * **Detection & Surveillance:** Passive sensors, reconnaissance drones, and forensic spectrometers for gathering situational intelligence.
 * **Survival & Field Utility:** Pressurized environmental suits, encrypted commlinks, and expedition provisions.
 
-Most gear items provide dedicated **Item Attributes** (such as *Thrust*, *Medicine*, *Sensors*, or *Hacking*) that pair with a character's core attributes for tests costing **1 Action Point (AP)**.
+Most gear items provide dedicated **Item Attributes** (such as *Mobility*, *Medicine*, *Sensors*, or *Hacking*) that pair with a character's core attributes for tests costing **1 Action Point (AP)**.
 
 ## Equipment Damage & Repairs
 

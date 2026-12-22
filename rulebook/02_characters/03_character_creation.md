@@ -185,12 +185,12 @@ Select one firearm based on your operative's desired effective engagement range 
     * **Compact SMG** (Submachine Gun, 2H | Load 2 | Dmg +1 | RoF 2 | Acc: 4 / 3 / 1 / -) — *Rapid-cycling burst automatic for sweeping tight corridor corners.*
     * **Combat Shotgun** (Shotgun, 2H | Load 3 | Dmg +3 | RoF 1 | Acc: 4 / 3 / 0 / -) — *Hard-hitting magazine-fed scattergun engineered for aggressive room clearing.*
 
-* **Mid-Range & General Combat (Medium Range Focus: 6–12 spaces / ~20–40m):**
+* **Mid-Range & General Combat (Medium Range Focus: 6–12 spaces / 24–48m):**
     * **Heavy Revolver** (Handgun, 1H | Load 1 | Dmg +2 | RoF 0 | Acc: 3 / 2 / 1 / -) — *Large-frame magnum sidearm delivering heavy single-shot stopping power.*
     * **Assault Carbine** (Rifle, 2H | Load 3 | Dmg +2 | RoF 2 | Acc: 3 / 3 / 2 / 1) — *Maneuverable shoulder rifle balancing burst fire with engagement capability out to Long range.*
     * **Assault Rifle** (Rifle, 2H | Load 3 | Dmg +2 | RoF 2 | Acc: 2 / 4 / 3 / 1) — *Standard military long gun with peak accuracy at Medium range and full-range coverage.*
 
-* **Long-Range & Standoff (Long & Extreme Focus: 13–20+ spaces / ~40–80+m):**
+* **Long-Range & Standoff (Long & Extreme Focus: 13–20+ spaces / 52–80+m):**
     * **Battle Rifle** (Rifle, 2H | Load 3 | Dmg +4 | RoF 0 | Acc: 2 / 3 / 4 / 2) — *Heavy-caliber semi-automatic rifle engineered for hard-hitting armor penetration.*
     * **Designated Marksman Rifle (DMR)** (Rifle, 2H | Load 4 | Dmg +4 | RoF 1 | Acc: 1 / 3 / 5 / 3) — *Precision-machined optical rifle offering peak accuracy at Long range with semi-auto follow-ups.*
     * **Sniper Rifle** (Rifle, 2H | Load 4 | Dmg +5 | RoF 0 | Acc: 0 / 2 / 5 / 4) — *Extreme standoff bolt-action platform maximizing terminal damage at Extreme range.*
@@ -263,7 +263,7 @@ Jax equips the **Vanguard** chassis—a high-mobility frontline rig featuring a 
   - 3 points to raise **Cannon** from 1 to 4.
   - 1 point to raise **Glider** from 1 to 2.
 * *Class Attributes Final:* **Shield 4**, **Cannon 4**, **Glider 2**.
-* *Starting Package:* Jax selects the **Vanguard Defense Package** (unlocking *Bulwark Anchor*, *Aegis Intercept*, and *Kinetic Deflection*).
+* *Starting Combo:* Jax selects the **Sentinel Combo** (unlocking *Shield Throw*, *Ricochet*, and *Repulse*).
 
 ### Step 4: Core Attributes & Derived Stats
 Jax's six Core Attributes begin at `1 / 1 / 1 / 1 / 1 / 1`. He spends his **10 Creation Points** to build a durable frontline breacher:
@@ -308,7 +308,7 @@ As a Human, Jax has a total budget of **10 XP** to spend:
 * **Core Attributes:** Strength 4, Finesse 4, Agility 3, Knowledge 2, Instinct 2, Presence 1
 * **Derived Stats:** Endurance 4, Willpower 2
 * **Condition Tracks:** Physical 3 × 8 segments | Mental 3 × 6 segments
-* **Class Attributes:** Shield 4, Cannon 4, Glider 2 (Starting Package: Vanguard Defense)
+* **Class Attributes:** Shield 4, Cannon 4, Glider 2 (Starting Combo: Sentinel)
 * **Skills:** *Gunslinging 1* (Accuracy + Finesse; +1 Upgrade)
 * **Traits:** Gunslinger (4 XP), Marksman (4 XP)
 * **Combat Loadout:** Armored Jacket (Prot 3, Load 2), Boarding Axe (Dmg +2, Load 2), Heavy Revolver (Dmg +2, Load 1, Acc 3/2/1/-), Deployable Medium Cover (Load 3), Mechanic's Kit (Load 2), Commlink (Load 0)

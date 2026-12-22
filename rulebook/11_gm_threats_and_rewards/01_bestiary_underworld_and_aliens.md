@@ -98,7 +98,92 @@ Whether ruling a Badlands smuggling house, commanding a Wanabo Warlord brigade, 
 
 ---
 
-### 2. The Ancestrals of X'ara
+### 2. Corporate Security & Rogue Corsairs
+
+Not every firefight pits a Corsair cell against street criminals or foreign empires. Serving an ICC warrant inside an upper-spire penthouse, auditing an off-books deep-reef lab, or hunting down an ousted operative whose charter was revoked by Port Zenith brings a crew face to face with uniformed professionals, private military contractors, and black-flagged **Rogue Corsairs** wired into active MANTLE hardware. Use the Tier 1 to Tier 4 profiles below for municipal precincts, megacorporate house guards (*Caldera Iron Guard*, *Hexagon Vanguard*, *Panthera Tactical Solutions*, *Chidori-Qwei Silk Guard*), and rogue cells.
+
+#### Precinct & Facility Watchman
+
+Gate guards, Nightwatch patrolmen, warehouse watch-crews, and junior corporate security clerks form the everyday perimeter of civilized ports and company compounds. Dressed in pressed utility uniforms or light stab vests, they are paid to check identity chits, deter casual trespassers, and hit the panic switch the moment real gunmen walk through the airlock.
+
+**Category:** Standard | **Tier:** 1 | **Cost:** 1 pt
+
+* **Phys:** 2 | **Ment:** 2
+* **Health (HP):** 9 | **Action Points (AP):** 3 | **Move:** 4m
+* **Protection:** 0 *(Uniform Jacket or Light Vest)*
+* **Combat:** Acc Array: 3 / 2 / 1 / - *(Service Pistol or Stun Carbine)* | **DMG Bonus:** +0
+* **Property — Perimeter Comms:** Gains **1 Upgrade** on **Success Tests** made to raise a facility alarm.
+
+#### Corporate Security Trooper
+
+Full-time house troops—such as *Caldera Foundry Iron Guard*, *Pelagia Tidewarden* boarding details, and *High Pylon Security* response squads—train extensively in corridor containment and asset defense. Equipped with matching composite vests, riot visors, encrypted throat mics, and reliable assault carbines, they hold choke points in tight pairs while waiting for heavy backup.
+
+**Category:** Standard | **Tier:** 2 | **Cost:** 2 pts
+
+* **Phys:** 3 | **Ment:** 3
+* **Health (HP):** 12 | **Action Points (AP):** 3 | **Move:** 4m
+* **Protection:** 1 *(Corporate Ballistic Vest)*
+* **Combat:** Acc Array: 3 / 3 / 2 / 1 *(Assault Carbine)* | **DMG Bonus:** +1
+* **Property — Interlocking Guard:** While sharing a space with at least one allied Corporate Security unit, gains **+1 Protection** against attacks originating outside their space.
+
+#### PMC Strike Contractor
+
+When a megacorporation needs an industrial strike broken quietly, a prototype convoy escorted across Wanabo, or a rival research annex raided off the books, they retain heavy private military contractors like *Panthera Tactical Solutions (PTS)* or *Ker'Satz Hexagon Vanguard*. Clad in matte plate carriers and modular helmets, they breach behind stun ordnance and push aggressively into close range.
+
+**Category:** Elite | **Tier:** 2 | **Cost:** 4 pts
+
+* **Phys:** 3 | **Ment:** 3
+* **Health (HP):** 20 | **Action Points (AP):** 3 | **Move:** 4m
+* **Protection:** 2 *(Modular Plate Carrier)*
+* **Combat:** Acc Array: 4 / 3 / 1 / - *(Combat Shotgun or Tactical SMG)* | **DMG Bonus:** +1 | **Melee DMG Bonus:** +2 *(Weighted Shock Baton)*
+* **Property — Flashbang Entry:** Once per encounter, the Contractor may spend 1 AP to throw a **Flashbang Munition** (**Ordnance 5, Area Stun, 4m Radius**) at a space within Short Range.
+
+#### Corporate Black-Ops Agent
+
+Operating from unnumbered executive budgets, elite corporate troubleshooters—most famously *Chidori-Qwei's Silk Guard* and executive counter-espionage cleaners—handle delicate extractions, witness silencing, and black-site defense. Wearing acoustic-muffled smart-fiber suits and carrying suppressed precision firearms, they strike from ambush angles and break contact cleanly if an operation's cover is blown.
+
+**Category:** Standard | **Tier:** 3 | **Cost:** 4 pts
+
+* **Phys:** 4 | **Ment:** 4
+* **Health (HP):** 15 | **Action Points (AP):** 3 | **Move:** 4m
+* **Protection:** 2 *(Muffled Smart-Fiber Suit)*
+* **Combat:** Acc Array: 3 / 4 / 4 / 2 *(Suppressed Carbine or DMR)* | **DMG Bonus:** +2 | **Melee DMG Bonus:** +2 *(Tactical Dagger)*
+* **Property — Active Chameleon Weave:** Begins an encounter concealed behind a **1-Hit Sustained Blocker** against detection tests; this Blocker drops until the end of the round whenever the Agent fires an unsuppressed weapon or takes damage.
+
+#### Rogue Corsair Operative
+
+Because the Corsair Organization maintains no Internal Affairs police, operatives who have their charter revoked for corruption, illegal black-ops, or breaking neutrality—and refuse to turn in their hardware—become **Rogue Corsairs**, hunted by former peers under Oversight bounties. Dangerous, field-wise, and still wired into un-returned **MANTLE** combat frames, a squad of two to four Rogues mirrors a player cell's own bag of tricks.
+
+**Category:** Elite | **Tier:** 3 | **Cost:** 6 pts
+
+* **Phys:** 4 | **Ment:** 4
+* **Health (HP):** 24 | **Action Points (AP):** 3 | **Move:** 4m
+* **Protection:** 3 *(Tactical Battleplate & MANTLE Harness)*
+* **Combat:** Acc Array: 4 / 4 / 3 / 1 *(Custom Carbine or Battle Rifle)* | **DMG Bonus:** +2 | **Melee DMG Bonus:** +3 *(Boarding Axe or Shortsword)*
+* **Property — Active MANTLE Chassis *(Choose One)*:** Assign each Rogue Operative one of the five chassis signatures below to build varied rival cells:
+  * **Conduit Rig:** Once per round, add **+2 elemental damage** and a free 4-meter **Push** to one attack, *or* spend 0 AP when hit in CQC to deal **4 thermal/galvanic damage** to the attacker.
+  * **Hazard Rig:** Hits with attacks apply **1 persistent Downgrade** to the target (max 1 active per target), *or* spend 1 AP to lob a corrosive aerosol cloud at Short Range (4m space: **Physical** Success Test damage to all inside and obscures line of sight until end of round).
+  * **Pilot Rig:** Accompanied by a detached **Exodrone** (`12 HP`, `Protection 1`, moves alongside the Rogue for 0 AP). While active, the Rogue gains **1 Upgrade** on attacks from synced targeting and may redirect one incoming hit per round onto the Exodrone.
+  * **Vanguard Rig:** Gains **+1 Protection** (`Protection 4` total) from a deployed kinetic Shield, and may spend 1 AP to execute a 12-meter flying Glider charge into melee (ignoring Difficult Terrain) and attack as part of the same action.
+  * **Weaver Rig:** Once per round, spend 1 AP to either sweep an adjacent 4m space with nanite ribbons (**Physical** Success Test `+ 2` Slashing damage to all enemies there) or restore **4 HP** to themselves or an ally in their space.
+
+#### Rogue Corsair Captain
+
+A veteran cell leader who walked away from Port Zenith with an upgraded MANTLE frame, an un-flagged corvette, and a decade of dirty frontier survival tricks. Whether running a deniable corporate wetwork crew or carving out an outlaw fiefdom between Karmine and the Badlands, a Rogue Captain reads player combos immediately, punishes sloppy positioning, and fights like someone who knows exactly what waits aboard the *Justiciar* if taken alive.
+
+**Category:** Boss | **Tier:** 4 | **Cost:** 12 pts
+
+* **Phys:** 5 | **Ment:** 5
+* **Health (HP):** 52 | **Action Points (AP):** 7 | **Move:** 4m
+* **Protection:** 5 *(Mastercrafted Carapace & Overclocked MANTLE)*
+* **Combat:** Acc Array: 5 / 5 / 4 / 2 *(Mastercrafted Rifle or Hand Cannon)* | **DMG Bonus:** +3 | **Melee DMG Bonus:** +4 *(Mastercrafted Boarding Blade)*
+* **Legendary Reactions:** 2 Free Reactions per round strictly for Evasion or Parry Contest rolls.
+* **Property — Overclocked MANTLE Frame:** Select **two** chassis signatures from *Active MANTLE Chassis* above (representing a high-level dual-modded suit), or select **one** signature and grant **1 free Upgrade** on all attacks and Contests using it.
+* **Property — Veteran Tactical Read:** Once per round, when a player character within line of sight declares a **Delayed Action** or activates an **Action Effect**, the Captain may immediately reposition up to **4 meters** for 0 AP.
+
+---
+
+### 3. The Ancestrals of X'ara
 
 Residing across the six uniform moons of the X'ara cluster, the Ancestrals are a tall, pale, biologically uniform species bound to the theological dogma of the **Sacred Vigil**. While officially at peace with Newcomer civilization under the Ancestral Treaty of 432 AA, militant **Pure Blade** hawks and strict temple garrisons increasingly clash with Corsairs along the Avon border and around quarantined ruins. Ancestral forces fight with eerie composure, clean white-and-slate composite armor, high-efficiency electromagnetic coilguns, and focused electromagnetic pulse (EMP) emitters designed to short out unshielded Newcomer electronics and MANTLE telemetry links.
 
@@ -168,7 +253,7 @@ A senior strategist and master warrior of the Pure Blade hawk faction, a Command
 
 ---
 
-### 3. The Orkish Empire
+### 4. The Orkish Empire
 
 Centered on the Vrakka cluster beyond Wanabo, the Orkish Empire is an austere, autocratic martial civilization ruled by Emperor Vrakketh. Whether encountered as rogue Free-Companies in Karmine's canyons, armed security for the Steel-Share Consortium on Fova Ferra, or imperial border detachments testing the 509 AA truce, Orks fight with grim discipline, thick stamped steel plate, heavy kinetic firepower, and an absolute refusal to yield ground.
 
@@ -194,7 +279,7 @@ Trained from youth under the unyielding martial code of Vrakketh's legions, an O
 * **Health (HP):** 12 | **Action Points (AP):** 3 | **Move:** 4m
 * **Protection:** 1 *(Lacquered Iron Cuirass)*
 * **Combat:** Acc Array: 4 / 3 / 2 / - *(Heavy Battle Rifle)* | **DMG Bonus:** +1
-* **Property — Advancing Volley:** The Line Trooper suffers no accuracy Downgrades from firing on the move after spending AP to advance in the same turn.
+* **Property — Advancing Volley:** Whenever the Line Trooper moves at least 1 space closer to an enemy and makes a ranged attack against that enemy during the same turn, the attack gains **1 Upgrade**.
 
 #### Ork Breacher
 
@@ -206,7 +291,7 @@ Packed into armored boarding torpedoes designed to punch straight through enemy 
 * **Health (HP):** 20 | **Action Points (AP):** 3 | **Move:** 4m
 * **Protection:** 2 *(Riveted Boarding Plate)*
 * **Combat:** Acc Array: 4 / 2 / - / - *(Riot Scattergun)* | **DMG Bonus:** +1 | **Melee DMG Bonus:** +3 *(Hydraulic Siege Hammer)*
-* **Property — Unyielding Frame:** The Breacher cannot be moved by a Push Effect unless the attacker spends at least 2 Action Roll Hits.
+* **Property — Unyielding Frame:** The Breacher cannot be moved by a Push Effect unless the attacker spends at least 2 Hits on the Push Effect.
 
 #### Ork Honor Vanguard
 
@@ -252,7 +337,7 @@ Dropped from orbit inside armored impact cages that slam into contested terrain 
 
 ---
 
-### 4. The Scavs (Scavenger Raider Clans)
+### 5. The Scavs (Scavenger Raider Clans)
 
 Drifting through the unpatrolled void between clusters aboard unpressurized, tumbling Hulk-Nests, the Scavs are a cloned, four-armed raider species engineered for zero-gravity survival. Divided into competing clans such as the *Rust-Weevils*, *Void-Leeches*, and *Iron-Gnawers*, they raid freighters, relief ships, and frontier stations to strip copper cabling, electronics, and Precursor salvage for **The Great Tithe**. In combat, Scavs swarm through darkened shafts and zero-g compartments using hooked magnetic claws, industrial cutting tools, and scrap-built weapons.
 

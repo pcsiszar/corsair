@@ -70,7 +70,7 @@ Combat injuries and psychological strain are inevitable hazards of the trade. Wh
 ### The Long Rest Action
 A character who spends **1 Day-to-Day AP** resting quietly in their quarters or undergoing treatment in a medical facility executes a **Long Rest**. 
 
-To resolve a Long Rest, the player makes a **Success Test** using **Endurance + Willpower**. Because attribute pairs always use the lower rating as the base dice pool, an operative with Endurance 4 and Willpower 2 rolls 2 base dice.
+To resolve a Long Rest, the player makes a **Success Test** using **Endurance + Willpower**. As with all Success Tests, the base dice pool equals the **higher** rating in the Attribute Pair—so an operative with Endurance 4 and Willpower 2 rolls 4 base dice.
 
 Every Success Point (SP) generated on the roll is freely allocated to restore the character's Condition tracks:
 * **Light Wounds & Light Stress:** Restoring 1 Light Wound or 1 Light Stress costs **1 Success Point**.
@@ -138,7 +138,7 @@ When the vessel is berthed at an orbital station, naval shipyard, or planetary s
 
 ## 6. Shopping & Commercial Bazaars
 
-Every civilized spaceport, orbital aerostat, and domed mining settlement hosts bustling commercial concourses where Corsairs can spend their contract earnings.
+Every civilized spaceport, orbital station, and domed mining settlement hosts bustling commercial concourses where Corsairs can spend their contract earnings.
 
 Spending **1 Day-to-Day AP** on a shopping excursion allows an operative to browse local vendor stalls, military surplus depots, and tech bazaars, purchasing any weapons, armor, ammunition, tool kits, and gear cataloged in the rulebook that falls within that port's commercial market tier.
 

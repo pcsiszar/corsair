@@ -108,7 +108,7 @@ The Melee Package routes high-density capacitor currents directly through forear
 * **Cost:** 0 AP
 * **Trigger:** When declaring a melee attack or elemental melee strike.
 * **Effect:** *Subdermal conduits flash with kinetic energy, amplifying close-quarters impact.* You gain **+1 Charge** of the chosen element and apply the matching effect to the strike:
-  * **Flame:** Thermal backblast detonates on contact. The attack deals a flat **+1 Damage Bonus per active Charge** (including the Charge just gained), or you may spend your strike's momentum to **Push** the target 1 space (2 meters) per active Charge.
+  * **Flame:** Thermal backblast detonates on contact. The attack deals a flat **+1 Damage Bonus per active Charge** (including the Charge just gained), or you may spend your strike's momentum to **Push** the target 1 space (4 meters) per active Charge.
   * **Frost:** Sub-zero frost coats the target's limbs and servos. For each **active Charge** you hold (including the Charge just gained), apply **1 standard Downgrade** to the target's physical tests until the end of the round.
   * **Lightning:** High-voltage static leaps between targets. If the attack hits, you can chain the strike to **1 additional adjacent enemy per active Charge** (including the Charge just gained) without sacrificing Hits.
 
@@ -183,7 +183,7 @@ The Restoration Package routes delicate micro-currents and regulated thermal gra
 * **Resource Cost:** Requires and consumes 3 Charges
 * **Cost:** 0 AP
 * **Target:** You or a single ally occupying your current space.
-* **Effect:** *Your plates release a massive metabolic and neuro-electrical surge to reconstruct damaged tissue, supercharge adrenaline, and restart stopped hearts.* The chosen target heals **Light Wounds or Light Stress** (recipient's choice) equal to your **chosen elemental Attribute + your Willpower or Toughness** (your choice). In addition, based on the element consumed:
+* **Effect:** *Your plates release a massive metabolic and neuro-electrical surge to reconstruct damaged tissue, supercharge adrenaline, and restart stopped hearts.* The chosen target heals **Light Wounds or Light Stress** (recipient's choice) equal to your **chosen elemental Attribute + your Willpower or Endurance** (your choice). In addition, based on the element consumed:
   * **Flame:** Searing thermal stimulation and metabolic overdrive stoke fiery vigor; the target gains **+1 Upgrade** on all **Strength** and **Presence** tests for the rest of the round.
   * **Frost:** Endothermic crystalline biogel flash-freezes across vitals; the target gains **+1 Upgrade** on all **Finesse** tests for the rest of the round, and gains **+4 Protection** against the next attack targeting the recipient that would hit.
   * **Lightning:** Galvanic cardiac-synaptic resuscitation surges through reflexes; the target gains **+1 Upgrade** on all **Agility** tests for the rest of the round, and this ability can resurrect the target if they died during the current round, immediately reviving them to consciousness with their healed Light Wounds.

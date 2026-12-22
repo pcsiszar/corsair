@@ -43,7 +43,7 @@ When an investigation or manhunt begins without an immediate preceding chase (su
 * **Hideout 0 (Amateur / In Plain Sight):** A panicked corporate clerk or drunk mercenary stumbling through open plazas. Requires a standard **Simple Test (1 Hit)** to run down.
 * **Hideout 1 (Improvising Runner):** A low-level smuggler diving into back alleys and paying off dockworkers on the fly. Requires **2 total Hits** to locate.
 * **Hideout 2 (Professional Operative — Standard Baseline):** A trained syndicate courier, bounty hunter, or covert agent with pre-planned fallback routes, burner communicators, and local sympathizers. Requires **3 total Hits** to locate.
-* **Hideout 3+ (Ghost / Master Infiltrator):** A deep-cover intelligence officer, Shadow specialist, or corporate phantom utilizing biometric scramblers, encrypted dummy servers, and air-gapped safehouses. Requires **4+ total Hits** to crack.
+* **Hideout 3+ (Ghost / Master Infiltrator):** A deep-cover intelligence officer, covert Weaver, or corporate phantom utilizing biometric scramblers, encrypted dummy servers, and air-gapped safehouses. Requires **4+ total Hits** to crack.
 
 ---
 
@@ -154,8 +154,8 @@ Before they can slap binders on Kaelen, the syndicate's heavy mercenary strike t
 > * Silas rolls **Agility (3) + Instinct (4)** = 4d10: `[3, 5, 8, 9]`. (Two Hits: 8, 9).
 > * Tessa rolls **Agility (4) + Instinct (3)** = 4d10: `[4, 6, 7, 7]`. (Zero Hits!).
 > * Jax rolls **Agility (3) + Strength (5)** = 5d10: `[2, 4, 8, 8, 10]`. (Three Hits: 8, 8, 10).
-> * Because Tessa rolled zero Hits while shielding the evidence lockbox, she is lagging behind. The Corsairs utilize **Teamwork Dice Swapping**! Jax passes one of his `8`s to Tessa, and Silas passes his `8` to Tessa, taking her unneeded `7`s.
-> * Final Cell Pools: Silas `[3, 5, 7, 9]`, Tessa `[4, 6, 8, 8]`, Jax `[2, 4, 7, 8, 10]`. Every operative now holds at least one Hit!
+> * Because Tessa rolled zero Hits while shielding the evidence lockbox, she is lagging behind. The Corsairs utilize **Teamwork Dice Swapping**! Jax passes one of his extra `8`s to Tessa in exchange for one of her unneeded `7`s, while Silas holds onto both of his Hits.
+> * Final Cell Pools: Silas `[3, 5, 8, 9]`, Tessa `[4, 6, 7, 8]`, Jax `[2, 4, 7, 8, 10]`. Every operative now holds at least one Hit!
 
 > **4. The Pursuers' Contest:**
 > Because Tessa deployed a smoke canister across the threshold, the GM rules that the syndicate pursuers suffer **1 Downgrade** to their contest rolls, stepping one d10 down to a d8.
@@ -163,7 +163,7 @@ Before they can slap binders on Kaelen, the syndicate's heavy mercenary strike t
 > * **Mercenary A** rolls: `[2, 5, 8]` on the d10s and `3` on the d8. That is **one Hit (8)**.
 > * **Mercenary B** rolls: `[4, 6, 7]` on the d10s and `5` on the d8. That is **zero Hits**.
 > * With one total Hit scored across both pursuers, the mercenaries eliminate the highest die from Silas's pool (the `9`).
-> * Silas still retains an un-eliminated `7`, while Tessa retains `[8, 8]` and Jax retains `[8, 10]`.
+> * Silas still retains an un-eliminated Hit (`8`), while Tessa retains `[8]` and Jax retains `[8, 10]`.
 > * Jax hauls Silas through the transit security gate as Tessa triggers the emergency override, slamming the armored turnstiles shut behind them and severing the mercenaries' visual pursuit! **Clean Escape on Foot!**
 > * **Transitioning to Place-to-Place (Hideout & Heat):** With four net Hits surviving across the cell (`8, 8, 8, 10`), the Corsairs establish a formidable **Hideout 3** buffer against the street mercenaries. Furthermore, because these are localized warehouse thugs lacking station-wide authority, the GM assigns the pursuit **Heat 1 (~20 minutes)**. The Corsairs spend their next Place-to-Place AP riding the high-speed transit line down to the lower freight yard, cleanly outlasting the Heat before the syndicate can organize a search!
 
@@ -203,26 +203,26 @@ The transit car drops the cell at the lower freight yard where their customized 
 
 ### Phase 3: The Orbital Intercept Burn
 
-With Kaelen in custody and the seized Precursor coil locked in the rover's vault, the Corsairs reach Port Zenith's outer launch pad and board their light frigate, the *Kestrel*, to transport the prisoner and evidence to the Flotilla battlecruiser *Iron Bastion*.
+With Kaelen in custody and the seized Precursor coil locked in the rover's vault, the Corsairs reach Port Zenith's outer launch pad and board their **RF "Kestrel"** light patrol cutter to transport the prisoner and evidence to a Flotilla Patrol Wing cruiser holding high orbit.
 
-As the *Kestrel* clears station space into low orbit, the syndicate's offshore pirate gunship—the *Viper's Talon*—drops out of high orbit to ambush the *Kestrel* and eliminate Kaelen before he can testify!
+As the *Kestrel* clears station traffic control into low orbit, an unmarked Iron Fang **RF "Talon"** light interceptor drops out of a shipping lane shadow to ambush the *Kestrel* and silence Kaelen before he can testify!
 
 > **1. Macro-Grid Positioning:**
-> The *Kestrel* clears the station envelope onto the **Macro-Grid (1 km hexes)** outside Dogfight Mode, starting 2 hexes away from the pirate gunship. All clearance guardrails are met.
-> * Tessa, at the helm, declares an orbital escape burn toward the Flotilla battlecruiser's patrol lane, spending the ship's **1 Place-to-Place AP**.
-> * The pirate gunship commits **1 Place-to-Place AP** to pursue and interdict.
+> The *Kestrel* clears the station envelope onto the **Macro-Grid (1 km hexes)** outside Dogfight Mode, starting 2 hexes away from the syndicate *Talon*. All clearance guardrails are met.
+> * Tessa, strapped into the Pilot seat, declares an orbital escape burn toward the Flotilla cruiser's patrol lane, spending the ship's **1 Place-to-Place AP**, while Silas routes emergency reactor current to the engines from the Engineer seat (**Power Distribution**, scoring 3 Hits for **+3 Upgrades** to *Engines*).
+> * The syndicate *Talon* commits **1 Place-to-Place AP** to pursue and interdict.
 
 > **2. The Escape Burn Roll & G-Strain:**
 > In the open void, the test uses **Acceleration + Acceleration**.
-> * The *Kestrel* has an **Acceleration of 7**. Tessa pushes the fusion drive to emergency military thrust!
-> * Tessa rolls 7d10: `[1, 3, 5, 8, 8, 9, 10]`. That is **four Hits** (`8`, `8`, `9`, and `10`)!
-> * **G-Strain in Pursuit:** Because each Hit scored on an orbital burn inflicts **2 Light Wounds (2 LW)** of G-Strain, the extreme multi-g acceleration inflicts **8 Light Wounds** (4 Hits × 2 LW) on everyone aboard. Silas, Tessa, Jax, and their prisoner in the holding cell are pinned helplessly into their crash couches, blood pooling in their extremities under brutal G-forces!
+> * The *Kestrel* has **Acceleration 3**, plus **+1 Upgrade** from Tessa's Pilot Seat and **+3 Upgrades** from Silas's Power Distribution (**4 Upgrades** total—stepping all 3 base dice up to `d12`s and adding `+1d10`!). Tessa pushes the fusion drive to emergency thrust!
+> * Tessa rolls `3d12 + 1d10`: `[8, 9, 11]` on the d12s and `[8]` on the d10. That is **four Hits** (`8`, `8`, `9`, and `11`)!
+> * **G-Strain in Pursuit:** Normally, each Hit scored on an orbital pursuit burn inflicts **2 Light Wounds** of G-Strain (8 LW total), but the *Kestrel*'s standard **Injector Seats** halve pursuit G-Strain to **4 Light Wounds** across everyone strapped aboard. Silas, Tessa, Jax, and their prisoner in the crash-rigged brig grit their teeth as brutal multi-g thrust pins them deep into their cushions!
 
-> **3. The Pirate Gunship Contests:**
-> The pirate gunship has an **Acceleration of 6**. Its pilot rolls 6d10: `[2, 4, 6, 7, 8, 9]`. Two Hits (`8` and `9`).
-> * The pirate gunship's two hits eliminate the *Kestrel*'s `10` and `9`.
+> **3. The Syndicate Interceptor Contests:**
+> The syndicate *Talon* has **Acceleration 4**, plus **+1 Upgrade** from its Pilot Seat (`1d12 + 3d10`). Its pilot rolls `[9]` on the d12 and `[2, 6, 8]` on the d10s—**two Hits** (`8` and `9`).
+> * The *Talon*'s two Hits eliminate the *Kestrel*'s `11` and `9`.
 > * The *Kestrel* still retains two un-eliminated Hits (`8` and `8`)!
-> * **Clean Orbital Escape!** The *Kestrel*'s fusion plume blazes against the black, breaking past the pirate's missile tracking envelope and leaping into the protective patrol line of the Flotilla fleet. The prisoner and contraband are delivered safely into custody, and the Corsairs have successfully executed their mandate!
+> * **Clean Orbital Escape!** The *Kestrel*'s fusion plume blazes against the black, pulling past the *Talon*'s missile envelope and coasting safely beneath the point-defense umbrella of the Flotilla cruiser. The prisoner and contraband are delivered into lawful custody, and the Corsairs have cleanly executed their mandate!
 
 ---
 

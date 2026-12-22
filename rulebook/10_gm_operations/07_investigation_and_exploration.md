@@ -1,6 +1,6 @@
 # Investigation & Exploration
 
-In *Corsair*, investigation and exploration are never reduced to passive pixel-hunting or a series of binary perception rolls that bring the story to a grinding halt on a single failed die. Whether operatives are searching the lavish, high-gravity penthouse of a corrupt shipping oligarch on Port Zenith, scouring the frost-rimmed bulkheads of a derelict frigate tumbling through Fume's rings, or picking their way through the radioactive rubble of a Precursor vault, the environment is a tactile, living puzzle designed to be prodded, interrogated, and dismantled.
+In *Corsair*, investigation and exploration are never reduced to passive pixel-hunting or a series of binary perception rolls that bring the story to a grinding halt on a single failed die. Whether operatives are searching the lavish outer spin-ring penthouse of a corrupt shipping oligarch on Port Zenith, scouring the frost-rimmed bulkheads of a derelict frigate tumbling through Fume's rings, or picking their way through the radioactive rubble of a Precursor vault, the environment is a tactile, living puzzle designed to be prodded, interrogated, and dismantled.
 
 Rather than waiting for the Game Master to call for rolls, players are encouraged to treat the physical space as real. They ask pointed questions, examine curious anomalies, and apply their tools with purpose. To govern this dynamic conversation without bogging down the session, *Corsair* organizes investigative scenes around three core concepts: **Keys**, **Veils**, and **Shrouds**, all bound to the ticking heartbeat of the **Action Point (AP)** economy and the **End of the Round**.
 
@@ -163,7 +163,7 @@ While the examples above focus on forensic detective work within rooms and offic
 +--------------------+---------------------------------------+---------------------------------------+
 | Point of Interest  | Mahogany desk, terminal, wall art     | Shattered airlock, collapsed gantry   |
 | Veil (Soft)        | False drawer bottom, hidden switch    | Hidden maintenance crawlway, rift     |
-| Shroud (Hard)      | Tumbler lock, encrypted firewall      | Welded bulkhead, superheated plasma   |
+| Shroud (Hard)      | Tumbler lock, encrypted firewall      | Welded bulkhead, superheated steam    |
 | Lockdown           | Multi-stage safe tumblers (1–3 Hits)  | Heavy structural debris (1–3 Hits)    |
 | The Key            | Incriminating ledger, biometric chit  | Safe transit route to the Reactor Core|
 +--------------------+---------------------------------------+---------------------------------------+
@@ -171,7 +171,7 @@ While the examples above focus on forensic detective work within rooms and offic
 
 ### Environmental Hazards as Shrouds
 In hostile exploration environments, natural or systemic hazards act as Shrouds blocking the party's path forward:
-* **Welded or Jammed Blast Doors:** A heavy titanium bulkhead deformed by explosive decompression. Bypassing it is a Shroud requiring **Strength + Strength** with hydraulic jaws or **Knowledge + Finesse** with an industrial plasma cutting torch. High-grade bulkheads possess **Lockdown 2**, requiring multiple cuts to drop the plate.
+* **Welded or Jammed Blast Doors:** A heavy titanium bulkhead deformed by explosive decompression. Bypassing it is a Shroud requiring **Strength + Strength** with hydraulic jaws or **Knowledge + Tinkering** with an industrial thermal lance. High-grade bulkheads possess **Lockdown 2**, requiring multiple cuts to drop the plate.
 * **Superheated Coolant Leaks:** A ruptured high-pressure conduit vents scalding chemical vapor across the only corridor leading to Engineering. The leak is a Shroud with **Lockdown 1**. Operatives can shut the regional valve using **Finesse + Agility** (timing the vents between bursts) or **Knowledge + Finesse** (remotely isolating the line from an auxiliary sub-station).
 * **Decompressed Hull Breaches:** A micro-meteorite puncture has vented the atmosphere from a central transit corridor. Navigating the zero-g vacuum without safety tethers is a Shroud requiring **Agility + Finesse** (operating magnetic boots and thruster packs).
 
@@ -187,7 +187,7 @@ Exploration sites are rarely single-corridor killboxes; they feature forgotten s
 To illustrate how Keys, Veils, Shrouds, Lockdown, Traps, and the End of the Round function together in play, consider the following scenario.
 
 ### The Setup
-Two New Wave Corsairs—**Silas** (an agile infiltrator specializing in Finesse and covert bypasses) and **Tessa** (an engineer specializing in Knowledge and electronic slicing)—have infiltrated the luxury high-gravity penthouse of Director Vane, an oligarch on Port Zenith suspected of smuggling military coilgun munitions to frontier pirates. 
+Two New Wave Corsairs—**Silas** (an agile infiltrator specializing in Finesse and covert bypasses) and **Tessa** (an engineer specializing in Knowledge and electronic slicing)—are executing a sealed ICC search warrant inside the luxury outer spin-ring penthouse of Director Vane, a shipping oligarch on Port Zenith suspected of smuggling military coilgun munitions to frontier pirates. 
 
 The cell has slipped into Vane's executive office while he attends a banquet on the lower promenade. The scene is running in **Place-to-Place pacing** (~15–30 minutes per round; 3 AP per character). The GM places a 3-box Countdown Track on the table labeled **"Dockside Security Patrol Sweep [ ][ ][ ]"**.
 
@@ -225,7 +225,7 @@ Silas must now neutralize the wire before cracking the lock.
 ### Step 4: Cracking the Drawer Lock (Shroud with Lockdown)
 With the alarm bypassed, Silas tackles the lock itself.
 * **The Obstacle:** The GM notes this is a reinforced biometric electronic deadbolt—a fortified Shroud with **Lockdown 2**.
-* **Silas acts (1 AP):** Silas connects his electronic bypass pick to the deadbolt's maintenance pins. He spends **1 AP** and makes a **Finesse (4) + Finesse (4)** Simple Test. His specialized Locksmith Kit provides **1 Upgrade**, stepping one of his d10s up to a d12.
+* **Silas acts (1 AP):** Silas connects his **Engineer's Kit** (**Locksmith 4**) to the deadbolt's maintenance pins. He spends **1 AP** and makes a **Finesse (4) + Locksmith (4)** Simple Test, gaining **1 Upgrade** from his *Lockpicking 1* Skill (stepping one of his d10s up to a d12).
 * **The Roll:** Silas rolls 3d10 and 1d12, scoring `[2, 6, 7]` on the d10s and `[10]` on the d12! That is **one Hit (`10`)**.
 * **The Result:** One Hit removes 1 set-aside Hit from the Shroud's Lockdown pool. The heavy deadbolt clicks, internal gears spinning, but the secondary magnetic latch remains engaged. The Shroud is reduced to **Lockdown 1**. Silas has **1 AP remaining**.
 

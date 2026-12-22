@@ -22,6 +22,6 @@ As operatives spend Action Points and roll **Simple Tests** (or apply tactical a
 
 ### Tracking Deadlines with Round Timers
 
-When an external event is unfolding regardless of what the crew does—an airlock venting oxygen, a Flotilla patrol cutter closing to intercept, or a shuttle preparing to lift off—set a visible **Round Timer** and tick it down by one at the **End of the Round**. Most immediate scenes run best on tight **1- to 3-round** timers, while longer multi-scene pursuits and campaign deadlines scale naturally into **Hour-to-Hour** or **Day-to-Day** pacing (detailed in the next section).
+When an external event is unfolding regardless of what the crew does—an airlock venting oxygen, a Flotilla patrol cutter closing to intercept, or a shuttle preparing to lift off—set a visible **Countdown Track** and tick it down by one at the **End of the Round**. Most immediate scenes run best on tight **1- to 3-round** tracks, while longer multi-scene pursuits and campaign deadlines scale naturally into **Place-to-Place** or **Day-to-Day** pacing (detailed in the next section).
 
 Placing a **Blocker Effect** against a **Round Timer** gives your table instant, transparent stakes: the players can see both how much resistance remains in front of them and how many rounds they have before the world hits back.

@@ -41,7 +41,7 @@ Mobility hardware overcomes zero-gravity environments, vertical terrain, and pla
 * **Grapple (Xm) & Target Displacement:** Firing a grapple launcher costs **1 AP** and expends **1 Charge**. It can target solid anchor points or creatures within its maximum range (**8 meters** for Standard, **16 meters** for Tactical):
   * **Inanimate Targets & Terrain:** Automatic success (no roll required). The motorized winch immediately pulls the user in a straight line directly to the anchor point.
   * **Hostile Creatures:** Resolved as a **Complex Test** using **Mobility + Strength**:
-    * **Tether Pull (Push Effect):** Each Hit spent on the roll can trigger a **Push Effect** that pulls the target creature 1 space (2 meters) directly towards the user.
+    * **Tether Pull (Push Effect):** Each Hit spent on the roll can trigger a **Push Effect** that pulls the target creature 1 space (4 meters) directly towards the user.
     * **Advancing:** Following the pull, the user can freely decide to move any number of spaces along the tether line towards the target (up to entering the target's space).
     * **Tearing Damage (Optional):** If the user desires, the grapple claw tears into the target upon impact, dealing damage equal to the **Success Points** generated on the Success Roll.
 * **Utility Cordage:** Simple braided line with no intrinsic roll required. Provides physical support for climbing, hoisting, or securing objects at the GM's discretion.

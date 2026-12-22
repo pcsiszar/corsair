@@ -135,7 +135,7 @@ The Assault Module enhances dynamic movement, enabling the Exodrone to scale ver
 
 **Jump Pack `[Free Action]`**
 * **Cost:** 2 Batteries
-* **Effect:** The Exodrone fires integrated vector thrusters, gaining the **Mobility** virtual item attribute equal to 3 + Pilot Class Level. Until the end of round, the Exodrone's and the wearer's base movement speed becomes 12, it may sacrifice Hits on movement tests to gain +4 meters of movement per Hit spent and it and its wearer ignores difficult terrain and all damage from falling until end of turn. If in mid-air, it falls at the end of the Player Turn, taking no damage.
+* **Effect:** The Exodrone fires integrated vector thrusters, gaining the **Mobility** virtual item attribute equal to `3 + Pilot Class Level`. Until the end of the round, the Exodrone's and the wearer's base movement speed becomes **12 meters** (moving `12 meters + Success Points` on movement Success Tests paired with **Mobility**), any **Crit Effects** activated on movement tests add **+4 Success Points (+4 meters)** per Hit spent instead of +2, and both the Exodrone and its wearer can fly and ignore Difficult Terrain and falling damage until the end of the turn. If in mid-air, it falls safely at the end of the Player Turn, taking no damage.
 
 ### Recon Module
 

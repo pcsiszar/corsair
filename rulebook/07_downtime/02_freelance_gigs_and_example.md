@@ -169,7 +169,7 @@ Whenever an operative browses a local job board, roll **1d100** (or have the pla
 > ```
 >
 > ### Shift 1: Morning Operations (3 AP Spent)
-> * **Medbay Long Rest (Jax, 1 AP):** Jax took heavy shrapnel during the interdiction, leaving Track I of his Physical Condition filled with 4 Light Wounds and 1 Aggravated Wound (inflicting **Impaired Strength**). Jax books a treatment bunk at Port Zenith's dockside clinic. Contract healthcare covers the clinic fee, granting **+1 Upgrade** to his Long Rest test. Jax pairs **Endurance 3** and **Willpower 2**; taking the lower attribute and applying the clinic's Upgrade gives him a pool of 1d10 and 1d12. Jax rolls a `10` on the d12—scoring **10 Success Points**!
+> * **Medbay Long Rest (Jax, 1 AP):** Jax took heavy shrapnel during the interdiction, leaving Track I of his Physical Condition filled with 4 Light Wounds and 1 Aggravated Wound (inflicting **Impaired Strength**). Jax books a treatment bunk at Port Zenith's dockside clinic. Contract healthcare covers the clinic fee, granting **+1 Upgrade** to his Long Rest test. Jax pairs **Endurance 3** and **Willpower 2**; taking the higher attribute (**Endurance 3**) and applying the clinic's Upgrade gives him a pool of 2d10 and 1d12. Jax rolls `[4, 7]` on the d10s and a `10` on the d12—scoring **10 Success Points**!
 >   * He spends **2 SP** to clear the 1 Aggravated Wound.
 >   * He spends **4 SP** to heal all 4 Light Wounds.
 >   * With Track I completely cleared, Jax immediately removes the **Impaired** condition from Strength, restoring his full combat capability.

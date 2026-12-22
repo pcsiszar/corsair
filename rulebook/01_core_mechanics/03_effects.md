@@ -32,16 +32,16 @@ A character may attempt to cleanse an active effect, such as Blocker or Downgrad
 Certain Effects can be sustained over time rather than depleting after a single use. An Effect can become a **Sustained Effect** whenever there is an active physical object (such as magnetic restraints, deployed gear, a smoke screen, or specialized equipment) or an ongoing continuous action sustaining it.
 When an Effect is sustained, any set-aside Hits or mechanical benefits do not deplete when triggered. Instead, the full pool of set-aside Hits or advantages resets after each affected action or attempt.
 Sustained Effects can be applied to any Effect type where continuous operation makes logical narrative sense—most commonly Blocker Effects or ongoing Upgrade/Downgrade Effects.
-A Sustained Effect can be removed just like a regular Effect. In addition, simple narrations can also cause the source of the effect to cease it's proper function (like an ally simply cutting the restraints you were bound by that were the source of the Blocker effect).
-A Sustained Blocker is removed as soon as an action it was meant to block is successfully resolved, despite the Blocker. For example, a guard seeing through a disguise or a prisoner breaking free of their restrains.
+A Sustained Effect can be removed just like a regular Effect. In addition, simple narrations can also cause the source of the effect to cease its proper function (like an ally simply cutting the restraints you were bound by that were the source of the Blocker effect).
+A Sustained Blocker is removed as soon as an action it was meant to block is successfully resolved, despite the Blocker. For example, a guard seeing through a disguise or a prisoner breaking free of their restraints.
 
 ## Example
 
-> Jax found himself cornerned in the wilderness by a pack of the local variety of predators. There are three beasts closing in on him with nasty looking claws and even nastier teeth.
+> Jax finds himself cornered in the wilderness by a pack of three local predators closing in on him with nasty claws and even nastier teeth.
 > 
-> The Corsair draws knife and attacks first with **Agility(3) + Finesse(5)** `[3, 5, 8, 8, 9]`. He uses the two extra hits from the Action Roll for a Chain Effect, letting him attack two additional targets, meaning all 3 beasties get a taste of his blade.  
+> The Corsair draws a Piercing **Stiletto** (+0 Damage Bonus, favored pair **Agility + Finesse**) and strikes first with **Agility (3) + Finesse (5)**, rolling `[3, 5, 8, 8, 9]` on his Action Roll. One Hit succeeds on the attack, and he spends his two extra Hits on a **Chain Effect** to include two additional targets—meaning all three beasts get a taste of his blade.
 > 
-> He then moves to the Success roll scoring `[6, 9, 10]`. His highest result is a 10, which he could bank for a Gambit, but decides to use instead. He also uses the 9 to activate a Crit Effect, increasing his total Success Points by 2. His knife deals +3 extra damage bringing the total to 10+2+3=15 damage on each attacker, for a total of 45 damage.
+> Selecting 3 dice from his Action Roll pool for his **Success Roll** (matching his lower Attribute, **Agility 3**), Jax rolls `[6, 9, 10]`. His highest result is a `10`, which he could bank for a **Gambit**, but decides to keep on the attack instead. He sacrifices the `9` Hit to activate a **Crit Effect**, adding +2 Success Points. Adding his `+3` Favored Pair Damage Bonus (equal to his lower Attribute, **Agility 3**), Jax deals `10 + 2 + 3 = 15` damage to each predator, for 45 damage across the pack.
 
 ## Summary: Tests & Dice Modifiers
 
@@ -60,7 +60,7 @@ A Sustained Blocker is removed as soon as an action it was meant to block is suc
 
 | Scope / Rule | Timeframe & Cost | Operational Flow |
 | --- | --- | --- |
-| **Day to Day** | Days to weeks (`3 AP` / round) | Broadest zoom for interstellar transit, ship repairs, and extended downtime. |
+| **Day to Day** | Days to weeks (`3 AP` / round) | Broadest zoom for interplanetary transit, ship repairs, and extended downtime. |
 | **Place to Place** | Minutes to hours (`3 AP` / round) | Mid-level zoom for exploring stations, asteroid fields, or crime scenes. |
 | **Moment to Moment** | ~10–20 seconds (`3 AP` / round) | Tactical zoom for firefights, frantic chases, and tense negotiations. |
 | **Action Points (AP)** | `3 AP` / round; swap after `2+ AP` | Every Test, Contest, or Teamwork contribution costs `1 AP`; players always act first. |

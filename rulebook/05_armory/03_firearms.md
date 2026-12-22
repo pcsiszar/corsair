@@ -8,21 +8,13 @@ In the cold vacuum of space, across contested orbital platforms, and inside pres
 
 Every firearm is defined by its mechanical attributes, which dictate how it performs across tactical engagement distances and how it pairs with your character's combat attributes:
 
-* **Accuracy (Short / Medium / Long / Extreme):** Firearms are calibrated for specific operational distances. Accuracy provides an array of four numerical ratings corresponding to the four standard combat Range Bands. When making a ranged attack with a firearm, the test is always resolved using **Accuracy + Finesse**, pairing the weapon's Accuracy rating at your target's current range band with your character's Finesse attribute:
-  * **Short Range (S):** 0–5 spaces (~0–20 meters). Tight corridors, cabin breeches, and point-blank skirmishes.
-  * **Medium Range (M):** 6–12 spaces (~20–40 meters). Standard cargo bays, hangar decks, and station concourses.
-  * **Long Range (L):** 13–20 spaces (~40–80 meters). Long maintenance tunnels, external hull gantries, and open terrain.
-  * **Extreme Range (E):** 20+ spaces (~80+ meters). Distant perimeter defense, open planetary surface engagements, and sniper perches. A dash (`-`) indicates the weapon cannot effectively engage targets at that distance.
+* **Accuracy (Short / Medium / Long / Extreme):** Lists four ratings across the standard tactical Range Bands—**Short** (`0–5 spaces` / `0–20m`), **Medium** (`6–12 spaces` / `24–48m`), **Long** (`13–20 spaces` / `52–80m`), and **Extreme** (`20+ spaces` / `80+m`)—paired with your **Finesse** (**Accuracy + Finesse**). A dash (`-`) means the firearm cannot effectively engage targets at that range.
 
-* **Rate of Fire (RoF):** The weapon's cyclic rate and burst control. Mechanically, RoF establishes a strict upper limit on the total number of **Crit Effects** and **Chain Effects** you can activate on a single attack roll:
-  * **Heavy-Hitters (RoF 0):** High-caliber single-shot rifles, heavy revolvers, and slug guns. They deliver massive kinetic shock on a single impact but lack the burst capacity to trigger RoF-based Crits or Chain onto secondary targets.
-  * **Precision & Semi-Auto (RoF 1):** Standard service pistols, designated marksman rifles, and tactical shotguns that support disciplined shot placement (up to 1 Crit or Chain effect).
-  * **Burst & Automatic (RoF 2):** Versatile assault carbines, combat shotguns, and compact submachine guns that accommodate multiple follow-up impacts or multi-target splits (up to 2 Crit/Chain effects).
-  * **Rapid Suppression & Rotary (RoF 3–4):** High-cyclic automatic rifles, squad automatic weapons, heavy machine guns, and rotary cannons built for wide-angle saturation and suppressive sweeps (up to 3–4 Crit/Chain effects).
+* **Rate of Fire (RoF):** Sets the maximum combined number of **Crit Effects** and **Chain Effects** you can activate on a single attack (`RoF 0` single-shot heavy hitters cannot trigger RoF-based Crits or Chains, while `RoF 1` through `RoF 4` platforms scale from disciplined semi-automatic follow-ups to full rotary suppression).
 
-* **Damage Bonus (Dmg Bonus):** A flat numerical value added directly to the total success points generated on a successful attack roll. Heavier weapons firing high-grain ammunition or hyper-velocity darts possess substantially larger flat Damage Bonuses.
+* **Damage Bonus (Dmg Bonus):** A flat numerical value added directly to the Success Points generated on a successful attack roll.
 
-* **Hands:** Indicates whether the weapon is a sidearm designed for one-handed operation (**1H**) or a shoulder-fired/braced platform requiring both hands (**2H**).
+* **Hands:** Indicates whether the weapon is a sidearm designed for one-handed operation (**1H**—eligible for dual wielding under the ranged combat rules in Chapter 4) or a shoulder-fired/braced platform requiring both hands (**2H**).
 
 * **Load:** The mass and physical bulk of the weapon as governed by the inventory Load system.
 
@@ -99,16 +91,6 @@ Crew-served and reinforced heavy weapons requiring substantial physical leverage
 
 ---
 
-## Dual Wielding Firearms
-
-A combatant can choose to wield a one-handed firearm in each hand, laying down intense suppressive fire or engaging multiple targets simultaneously.
-
-* **One-Handed Only:** You can only dual wield firearms with the **1H** designation (holding one sidearm in each hand).
-* **Combined Firepower (Damage & RoF):** When making a ranged attack while dual wielding two 1H firearms, you combine the offensive output of both weapons, adding together both the flat **Damage Bonus** and the **Rate of Fire (RoF)** of the two firearms.
-* **Worse Accuracy:** Discharging two weapons simultaneously compromises sight alignment and muzzle stability. When resolving the attack test, you must use the **worse (lower) Accuracy rating** at the target's current range band between the two wielded firearms.
-
----
-
 ## Firearm Upgrade Kits
 
 Stock firearms can be customized into precision mastercrafted weapons through high-tolerance machining, carbon-fiber skeletal framing, match-grade barrels, tuned gas pistons, and custom optics. Because each subsequent modification requires increasingly complex gunsmithing, upgrade kits escalate in cost with every installation.
@@ -123,28 +105,3 @@ Stock firearms can be customized into precision mastercrafted weapons through hi
   * **Lethal Tuning:** Match-grade barrel rifling, bored chambers, or high-pressure gas regulators increase the weapon's flat **Damage Bonus by +1**.
   * **Recoil Dampening:** Hydraulic buffer tubes, muzzle brakes, or counter-weighted bolts increase the weapon's **Rate of Fire (RoF) by 1**.
   * **Optic Calibration:** Advanced holographic sights, thermal optics, or precision focal lenses increase the weapon's **Accuracy by +1** at one designated range band (e.g., Medium Range Accuracy +1).
-
----
-
-## Example: Ranged Combat in Action
-
-> ### Tactical Example: The Hangar Deck Firefight
-> Jax advances down an industrial catwalk overlooking a contested cargo hangar. Positioned **8 spaces (~26 meters)** away behind low freight containers, an armed syndicate mercenary returns fire. The distance places the mercenary squarely at **Medium Range**.
-> 
-> Jax is armed with an **Assault Rifle** (Accuracy `2 / 4 / 3 / 1`, RoF 2, 2H, Load 3, and a **+2 Damage Bonus**). Jax's character sheet shows **Finesse 5**, **Instinct 3**, and **Strength 4**.
-> 
-> 1. **Determining the Test Pool:** Jax prepares a precision shot, declaring an **Accuracy + Finesse** Complex Test. At Medium Range, the Assault Rifle has an **Accuracy of 4**. Pairing Jax's **Finesse 5** with the rifle's **Accuracy 4**, the higher attribute is Finesse 5 and the lower attribute is Accuracy 4.
-> 
-> 2. **Action Roll (Higher Attribute = Finesse 5):** Jax rolls 5d10 for the Action Roll: `[2, 5, 8, 8, 9]`. The roll yields three Hits (`8`, `8`, and `9`). Because the Action Roll succeeded (at least one 8+), Jax spends one of his extra Hits (`8`) to activate an **Upgrade Effect**, stepping up one die in his upcoming Success Roll from a d10 to a **d12**. Jax retains the remaining Hits for resolution.
-> 
-> 3. **Success Roll (Lower Attribute = Accuracy 4):** Jax now takes a pool equal to the weapon's Accuracy at this range (**4 dice**). With the Upgrade Effect applied, Jax rolls 3d10 and 1d12: rolling `[4, 7, 8]` on the d10s and a `10` on the upgraded d12.
-> 
-> 4. **Activating Effects & RoF Limits:** The Success Roll produced two Hits (`8` and `10`). Jax spends both Hits on **Crit Effects** to maximize damage (+2 Success Points per Crit). Because the Assault Rifle has **RoF 2**, it perfectly accommodates spending 2 Hits on Crits (reaching the rifle's full burst capacity).
-> 
-> 5. **Calculating Total Damage:**
->    * Highest remaining non-spent die: **7 Success Points**
->    * Two Crit Effects (+2 each): **+4 Success Points**
->    * Rifle Flat Damage Bonus: **+2**
->    * **Total Damage Dealt:** 7 + 4 + 2 = **13 points of damage**.
-> 
-> The rifle burst punches through the container seam, striking the mercenary for 13 points of damage.

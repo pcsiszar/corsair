@@ -15,7 +15,7 @@ quickly cover a long journey.
 
 * **Day to Day:** This is the most "zoomed-out" level of play. It's used to cover long periods of time in which the
   characters are engaged in ongoing activities, but nothing requires immediate, second-by-second attention. This could
-  be a day spent repairing the ship, a week of interstellar travel, or a month of downtime in a bustling city.
+  be a day spent repairing the ship, several days of interplanetary travel, or a month of downtime in a bustling city.
 
 * **Place to Place:** This is the mid-level scope, focusing on a specific location and the events that unfold there.
   It's used for exploring a space station, navigating a dangerous asteroid field, or investigating a crime scene. Time
@@ -32,7 +32,7 @@ quickly cover a long journey.
 
 ## Action Points
 
-Action Points are the currency you spend to perform any sort of action requiring a test. Every Test you take, regardless of it's kind, requires 1 Action Point.
+Action Points are the currency you spend to perform any sort of action requiring a test. Every Test you take, regardless of its kind, requires 1 Action Point.
 Every Contest you take also costs an Action Point. When working as a Team, each participant has to pay an Action Point to participate in the test.
 
 In some cases the GM might also call on you to spend an Action Point without taking a test, for example, to transit from one location to the next.
@@ -47,7 +47,7 @@ scene's pacing that lasts until all actors have spent all their action points or
 A round in moment-to-moment pacing is only a dozen or so seconds long. In place-to-place pacing, a round might last from
 minutes to a few hours, while in day-to-day pacing, it's a full day.
 
-Every round begins by all ceatures refilling their Action Points of the current pacing to the maximum.
+Every round begins by all creatures refilling their Action Points of the current pacing to the maximum.
 
 When the round ends, the GM gets an opportunity to introduce new characters into the scene, based on the broader scope
 of the scene that's playing out and the amount of time that passed during the round. This can be new reinforcements
@@ -92,7 +92,7 @@ During high-stakes encounters, characters do not always act immediately; often, 
 
 * **Action Point & Turn Accounting:** The 1 AP cost is paid **on the turn you set up the delayed action**, counting against the 2 AP limit of that turn. When the trigger condition occurs and you take your action, it requires **0 additional AP** in that moment, and it does not count against the AP limit of the turn in which it triggers.
 
-* **Resolution and Expiration:** When the trigger condition is met, you immediately execute the declared test or action. If you take a test before the trigger occurs, if something prevents you from taking the specified action, or if the round ends without the trigger occuring, your delayed action is lost.
+* **Resolution and Expiration:** When the trigger condition is met, you immediately execute the declared test or action. If you take a test before the trigger occurs, if something prevents you from taking the specified action, or if the round ends without the trigger occurring, your delayed action is lost.
 
 * **Delayed Teamwork Actions:** Multiple characters can coordinate to set up a shared delayed action (such as establishing a crossfire overwatch or setting a synchronized ambush).
   * **Setup:** All participants must share the same space, spend **1 AP** each, and agree upon the exact same **Trigger**, **Target**, and **Timing** (Before or After). Each participant prepares the action and Attribute Pair appropriate to their weapon or tool. An ally can spend 1 AP on a subsequent turn to join an existing ally's delayed action if they enter their space.
@@ -105,4 +105,4 @@ The GM can transition between pacings as the story demands.
 
 * **Zooming In:** When a broader scene suddenly becomes more dangerous or dramatic, the GM can "zoom in." For example, while the crew is exploring an abandoned freighter (Place to Place), they might be ambushed by barricaded pirate scavengers, instantly shifting the scene to Moment to Moment. When zooming in, all characters present in the scene refill their Action Points in the new, narrower pacing to their maximum (3 AP) and begin a fresh round. Any ongoing effects created in the broader pacing are retained.
 
-* **Zooming Out:** When a high-stakes scene concludes, the GM "zooms out" back to the broader pacing. Players set aside their tactical Action Points and resume the broader pacing with their remaining broader Action Points. If characters still have Action Points remaining in that broader round, they continue their shift or day; if all broader AP have been spent, the broader round concludes at the End of the Round. All ongoing effect created in the narrower pacing are lost.
+* **Zooming Out:** When a high-stakes scene concludes, the GM "zooms out" back to the broader pacing. Players set aside their tactical Action Points and resume the broader pacing with their remaining broader Action Points. If characters still have Action Points remaining in that broader round, they continue their shift or day; if all broader AP have been spent, the broader round concludes at the End of the Round. All ongoing effects created in the narrower pacing are lost.

@@ -21,7 +21,7 @@ Every melee weapon is defined by its mechanical attributes, which dictate how it
 
 * **Damage Bonus (Dmg Bonus):** A flat numerical value added directly to the total success points generated on a successful attack roll. Weapons with higher Minimum Strength requirements are heavier and more devastating, featuring significantly larger flat Damage Bonuses.
 
-* **Hands:** Indicates whether the weapon is naturally wielded in one hand (**1H**) or requires both hands (**2H**).
+* **Hands:** Indicates whether the weapon is naturally wielded in one hand (**1H**) or requires both hands (**2H**). One-handed melee weapons can be paired with an off-hand shield or dual wielded using the close-combat rules in Chapter 4.
 
 * **Load:** The mass and physical bulk of the weapon as governed by the inventory Load system.
 
@@ -50,16 +50,6 @@ The table below outlines standard melee weapon archetypes across all weight clas
 | **Halberd / Poleaxe** | Piercing | 5 | 2H | +4 | 4 | 4,500 | Long two-handed polearm capped with a reinforced piercing spike and axe head. |
 | **Greatsword** | Slashing | 5 | 2H | +4 | 4 | 5,000 | Massive two-handed blade that leverages full body rotation for devastating cleaves. |
 | **Heavy Maul** | Striking | 5 | 2H | +4 | 4 | 4,800 | Enormous two-handed sledgehammer delivering catastrophic, armor-pulverizing force. |
-
----
-
-## Dual Wielding
-
-A combatant can choose to hold and fight with a weapon in each hand, creating a rapid, aggressive combat style that overwhelms opponents with combined offensive pressure.
-
-* **One-Handed Only:** You can only dual wield weapons with the **1H** (one-handed) designation. You must meet the Minimum Strength requirement of each weapon individually to wield them simultaneously in separate hands.
-* **Combined Damage Bonus:** When you make a melee attack while dual wielding two 1H weapons, you gain the flat **Damage Bonus of both weapons** added to your total outcome.
-* **Attack Resolution:** When attacking, you designate which of your two weapons is leading the strike to determine the attack's **Damage Type** (Piercing, Slashing, or Striking) and its corresponding favored Attribute Pair. If your declared action utilizes that favored pair, you also add the lower attribute of the test to the combined damage.
 
 ---
 
@@ -92,21 +82,3 @@ Shields are rigid defensive barriers constructed from ballistic polymers, layere
 | **Buckler** | +1 | 2 | 1H | 1 | 800 | Compact arm-mounted composite disc designed to parry blades and deflect shrapnel. |
 | **Riot Shield** | +2 | 4 | 1H | 2 | 2,500 | Reinforced transparent polycarbonate barrier providing solid torso and limb coverage. |
 | **Ballistic Shield** | +3 | 6 | 1H | 4 | 6,500 | Heavy ceramic-composite assault pavise built to withstand high-caliber kinetic fire. |
-
----
-
-## Example: Melee Combat in Action
-
-> ### Tactical Example: The Boarding Action Strike
-> Jax enters a contested airlock space occupied by a hostile pirate enforcer. Armed with a **Boarding Axe** (a Slashing weapon with Min STR 3, 1H, Load 2, and a **+2 Damage Bonus**), Jax initiates a close-quarters melee strike. Jax's character sheet shows **Strength 5**, **Agility 4**, and **Finesse 3**.
-> 
-> Because the Boarding Axe is a **Slashing** weapon, its favored Attribute Pair is **Agility + Strength**. Jax declares a sweeping overhand cleave, taking full advantage of the weapon's favored pair. With his Strength 5, Jax easily satisfies the weapon's Min STR 3 requirement, allowing him to wield it effortlessly in one hand.
-> 
-> 1. **Action Roll:** Jax rolls a dice pool equal to the higher attribute in the pair (**Strength 5**), rolling 5d10: `[3, 5, 7, 8, 9]`. Both `8` and `9` are Hits (8+), meaning the Action Roll succeeds. Jax spends one of his Hits (`8`) to activate an **Upgrade Effect**, stepping up one die in his upcoming Success Roll from a d10 to a **d12**.
-> 2. **Success Roll:** Moving to the Success Roll for the lower attribute (**Agility 4**), Jax rolls 3d10 and 1d12: rolling `[4, 6, 7]` on the d10s and a `9` on the upgraded d12. The highest single die value is **9**, granting Jax a base of **9 Success Points**.
-> 3. **Calculating Damage:** Because Jax attacked using the weapon's favored pair (**Agility + Strength**), he adds the value of the lower attribute (**Agility 4**) directly to his damage:
->    * Base Success Points: **9**
->    * Favored Pair Bonus (Lower Attribute = Agility): **+4**
->    * Weapon Flat Damage Bonus: **+2**
-> 
-> Jax deals a total of **15 points of damage** (9 + 4 + 2), smashing through the pirate enforcer's defenses.

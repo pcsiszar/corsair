@@ -113,7 +113,7 @@ Hostile, arrogant, or predatory NPCs do not simply defend; they strike at the ps
 
 The GM resolves this as a **Complex Test** using the NPC's **Presence + Willpower** against the target character's mental defenses:
 * **The Action Roll:** The NPC rolls dice equal to their higher attribute. If at least one die lands on 8+, the verbal blow strikes home.
-* **The Success Roll:** The NPC rolls dice equal to their lower attribute. The highest die represents the **Success Points** of psychological trauma dealt.
+* **The Success Roll:** The NPC selects dice from their Action Roll pool equal to their lower attribute (carrying over upgraded dice) and rolls them. The highest die represents the **Success Points** of psychological trauma dealt.
 * **Inflicting Strain:** Success Points are marked as **Light Wounds** on the target PC's **Mental Condition Track I**. If the track fills, the character suffers an **Impaired** mental attribute (suffering 1 Downgrade on all subsequent tests involving that attribute), rattling their composure for the remainder of the negotiation.
 
 ### 3. Arguing and Disrupting (Active)
@@ -166,7 +166,7 @@ Both Jax and Tessa begin the round with **3 Action Points (AP)** each. The stand
 
 #### Player Turn 1 (2 AP Spent)
 * **Jax (1 AP):** Jax opens the standoff by assessing their adversaries rather than shouting blind threats. Spending 1 Action Point, Jax makes an **Instinct (4) + Presence (3)** Simple Test to read the scrappers' body language and defensive layout, rolling 4d10: `[3, 5, 8, 9]`. Jax scores two Hits (`8` and `9`). The GM reveals the gang's collective Determination (7) and the extreme urgency of the clock (Patience 1). Critically, Jax spots that the scrappers' heavy weapon is jammed and Brant keeps glancing toward the docking airlock—they are stalling, praying for their extraction shuttle. Jax spends his second Hit on an **Upgrade Effect** for Tessa. *(Jax: 2 AP remaining)*
-* **Tessa (0 AP — Free Roleplay):** Tessa immediately exploits this opening using **Clever Roleplay**. Because talking is free, delivering this revelation requires no Action Points. She taps her data slate into the overhead monitor grid, displaying station sensor telemetry that shows the scrappers' extraction cutter already burning hard into deep space. Tessa calls across the bay: *"Your pilot panicked when the alarms tripped, Brant. Look up. Your ride just jumped out of the sector. Nobody is coming to pull you out."*
+* **Tessa (0 AP — Free Roleplay):** Tessa immediately exploits this opening using **Clever Roleplay**. Because talking is free, delivering this revelation requires no Action Points. She taps her data slate into the overhead monitor grid, displaying station sensor telemetry that shows the scrappers' extraction cutter already burning hard into deep space. Tessa calls across the bay: *"Your pilot panicked when the alarms tripped, Brant. Look up. Your ride just lit its main drive and burned hard out of orbit. Nobody is coming to pull you out."*
 * **The GM's Call:** Showing irrefutable visual proof of abandonment strikes directly at their core survival. Rather than merely granting an Upgrade on a persuasion roll, the GM makes the call that this point is so devastating that **no roll is required at all**. The GM clears **1 point of Determination from Brant and 1 point from each of his 5 hirelings**, swatting away 6 points of Determination without spending an Action Point! The group's pooled Determination plummets from **7 down to 1**. *(Tessa: 3 AP remaining)*
 * **Tessa (1 AP):** Capitalizing instantly on the chaos, Tessa spends 1 Action Point to deliver a pressing ultimatum, rolling a **Presence (4) + Willpower (3)** Simple Test with her upgraded pool (3d10 and 1d12 from Jax's Upgrade Effect). Tessa rolls: `[4, 7, 7]` on the d10s and `10` on the d12. That `10` is a Hit! This Hit strips away the **final point of Determination** (1 - 1 = 0). The scrappers' collective resolve collapses; with Determination at 0, they now need only 1 final Hit to turn their panic into an actual surrender. *(Tessa: 2 AP remaining)*
 
@@ -177,7 +177,7 @@ Both Jax and Tessa begin the round with **3 Action Points (AP)** each. The stand
 * The GM rolls a Complex Test for Brant's **Presence (3) + Willpower (3)** against Jax:
   1. **Action Roll:** Brant rolls 3d10, getting `[2, 7, 9]`. The `9` is a Hit—the threat strikes home.
   2. **Success Roll:** Brant rolls 3d10, getting `[3, 6, 7]`. The highest die is `7`.
-* Jax takes **7 Light Wounds** to his **Mental Condition Track I**. With Endurance/Willpower of 3, Jax has 7 segments per track (4 + 3 = 7). Track I fills completely, inflicting the **Impaired** condition on Jax's **Presence** (imposing 1 Downgrade) for the rest of the scene.
+* Jax takes **7 Light Wounds** to his **Mental Condition Track I**. With **Willpower 3**, Jax has 7 segments per Mental track (4 + 3 = 7). Track I fills completely, inflicting the **Impaired** condition on Jax's **Presence** (imposing 1 Downgrade) for the rest of the scene.
 
 *Control returns to the players.*
 

@@ -31,7 +31,7 @@ The Hazard's abilities are powered by the internal pressure of their ChemPack's 
   * **Pressure 2:** **d10** Volatile Die.
   * **Pressure 3:** **d12** Volatile Die.
 * **Inherent Volatility:** Whenever Pressure is **1 or higher**, rolling your active Volatile Die is **mandatory** on all tests using Hazard Attributes. The Volatile Die cannot be stepped up, stepped down, or modified by standard Upgrades or Downgrades.
-* **Test Pool Integration:** In Simple and Success Tests, roll the Volatile Die alongside your standard test pool. In Complex Tests, the Volatile Die is added to your Action Roll pool; if selected as one of your kept dice during the Success Roll, its face value determines your Success Points as normal.
+* **Test Pool Integration:** In Simple and Success Tests, roll the Volatile Die alongside your standard test pool. In Complex Tests, the Volatile Die is added to your Action Roll pool; if you select it as one of your kept dice to roll on the Success Roll, its rolled face value can determine your Success Points (and triggers a Rupture on an 8+) as normal.
 
 ### Rupture Resolution (Chamber Blowout)
 

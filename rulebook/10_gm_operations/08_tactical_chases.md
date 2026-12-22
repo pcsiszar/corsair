@@ -149,12 +149,12 @@ Pursuits unfold across three distinct operational environments, each defined by 
 +-----------------+-----------------------+-----------------------+---------------------------------------+
 | Ground Vehicles | Acceleration + Accel. | Acceleration + Accel. | Cannot be contested on foot!          |
 |                 | (Open Terrain)        | (Open Terrain)        | Speed tier differences grant Upgrades;|
-|                 | Maneuvering + Instinct| Maneuvering + Instinct| collision damage on brutal turns.     |
+|                 | Maneuverability+Instinct| Maneuverability+Instinct| collision damage on brutal turns.     |
 |                 | (Crowded / Canyons)   | (Crowded / Canyons)   |                                       |
 +-----------------+-----------------------+-----------------------+---------------------------------------+
 | Space Combat    | Acceleration + Accel. | Acceleration + Accel. | Must break out of Dogfight Mode first;|
 |                 | (Open Void)           | (Open Void)           | G-Strain: 2 LW per Hit on burns;      |
-|                 | Maneuvering + Instinct| Maneuvering + Instinct| pursuer intercepts at Dogfight Pos 8+.|
+|                 | Maneuverability+Instinct| Maneuverability+Instinct| pursuer intercepts at Dogfight Pos 8+.|
 |                 | (Debris / Asteroids)  | (Debris / Asteroids)  | Cannot be contested by non-spacecraft.|
 +-----------------+-----------------------+-----------------------+---------------------------------------+
 ```
@@ -176,7 +176,7 @@ High-speed vehicular chases occur across planetary surfaces, subterranean highwa
 
 * **Standard Attribute Pairs:**
   * **Open Terrain / Straightaways:** **Acceleration + Acceleration**. On wide salt flats, paved highways, or open tundra, the chase comes down to raw horsepower, torque, and turbine thrust. The vehicle's Acceleration rating forms the test pool.
-  * **Crowded Corridors / Canyon Runs / Urban Streets:** **Maneuvering + Instinct**. When weaving through civilian traffic, dodging falling rock pillars, or taking ninety-degree turns around industrial bulkheads, raw speed gives way to vehicle handling (**Maneuvering**) and the driver's reflexive reaction time (**Instinct**).
+  * **Crowded Corridors / Canyon Runs / Urban Streets:** **Maneuverability + Instinct**. When weaving through civilian traffic, dodging falling rock pillars, or taking ninety-degree turns around industrial bulkheads, raw speed gives way to vehicle handling (**Maneuverability**) and the driver's reflexive reaction time (**Instinct**).
 * **The Foot-to-Vehicle Invariant:** **Motorized vehicles cannot be contested on foot!** If a quarry boards an operational ground vehicle (such as a hover-skimmer, combat rover, or speeder bike) and satisfies the clearance guardrails, pursuers on foot cannot spend Place-to-Place AP to chase them down. The vehicle escapes automatically unless the pursuers have their own vehicles, orbital gunships, or readied anti-vehicle heavy weaponry.
 * **Speed Tier Differentials:** When vehicles of vastly different performance classes engage in a pursuit, the faster craft gains **1 Upgrade** per speed tier advantage over its rival (e.g., a lightweight military hover-interceptor chasing a lumbering six-wheel mining hauler gains 2 Upgrades).
 
@@ -188,7 +188,7 @@ Starship pursuits take place in the cold vacuum of orbital space, asteroid belts
 * **Dogfight Breakaway Prerequisite:** Space combat operates on two scales: the close-quarters **Dogfight Scale (1–10)** and the orbital **Macro-Grid (1 km hexes)**. A starship cannot declare an orbital Escape Attempt while locked in Dogfight Mode. The pilot must first spend tactical actions to execute a **Breakaway** (shifting the scale to neutral Position 4+) and move onto the Macro-Grid outside the opponent's hex before declaring an escape burn.
 * **Standard Attribute Pairs:**
   * **Open Void Escape Burns:** **Acceleration + Acceleration**. High-thrust brachistochrone escape trajectories rely purely on engine burn capability. Both quarry and pursuer roll their ship's **Acceleration** rating.
-  * **Debris Fields / Dense Asteroids / Station Superstructures:** **Maneuvering + Instinct**. Weaving through orbital shipyards or dense ring systems pairs the ship's **Maneuvering** rating with the pilot's **Instinct**.
+  * **Debris Fields / Dense Asteroids / Station Superstructures:** **Maneuverability + Instinct**. Weaving through orbital shipyards or dense ring systems pairs the ship's **Maneuverability** rating with the pilot's **Instinct**.
 * **Physiological G-Strain:** Spacecraft in *Corsair* do not possess inertial dampeners. When pilots push sub-light drives to emergency burn levels, the crushing acceleration takes a severe physical toll on living bodies. In pursuit burns, **each Hit (8+) scored on the roll triggers 2 Light Wounds (2 LW) of G-Strain** across everyone aboard the vessel. This damage cannot be reduced by personal armor Protection (though shipboard internal modules such as Injector Seats halve it). Pilots must therefore balance the tactical necessity of scoring high Hits against the risk of inflicting massive physical trauma on their own crew.
 * **The Non-Spacecraft Invariant:** Starships executing an orbital burn cannot be contested by surface vehicles or infantry.
 * **Interception Consequence:** If an orbital pursuer wins the contest, they immediately intercept the quarry on the Macro-Grid, pulling directly into **Dogfight Mode** at **Position 8, 9, or 10 (Advantage)** on the quarry's tail!
@@ -230,7 +230,7 @@ The physical distance separating quarry and pursuers at the moment the escape is
 Beyond distance, the Game Master has complete flexibility to award situational Upgrades or Downgrades based on creative player tactics, deployed gear, and environmental conditions. Rather than consulting a rigid index, the GM evaluates the scene narratively:
 * **Concealment & Obscurance:** Deploying a smoke canister, cutting station lighting, or vanishing into heavy steam can impose 1 or 2 Downgrades on pursuers lacking thermal sensors.
 * **Physical Barriers:** Slamming a hydraulic blast door, scattering caltrops, or dropping cargo crates can impose a Blocker Effect or force pursuers to overcome a Shroud before they can follow.
-* **Class Features:** Operatives leveraging signature features—such as a Hazard's chemical screen, a Shadow's optical cloak, or a Pilot's emergency thrust injection—should be rewarded with Upgrades, Downgrades, or Blocker Effects fitting the scale of their action.
+* **Class Features:** Operatives leveraging signature features—such as a Hazard's chemical screen, a Pilot's Active Camouflage, a Weaver's MirageWeave, or a Vanguard's Glider boost—should be rewarded with Upgrades, Downgrades, or Blocker Effects fitting the scale of their action.
 * **Terrain:** Labyrinthine back-alleys or dense civilian markets might grant the quarry an Upgrade if they know the layout, while wide, brightly lit concourses might grant an Upgrade to pursuers with clear lines of sight.
 
 ---

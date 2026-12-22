@@ -1,64 +1,78 @@
 # The X’ara Cluster
 
-Ninety million kilometers east of Fume sits **X’ara**, a ringed gas giant banded in pale pearl-ivory ammonia ice clouds over deep slate-indigo depths. Unlike the sharp geographical extremes of the Fume cluster, X’ara’s six worlds are remarkably uniform, temperate Earth-mass moons matching Landfall’s baseline climate—distinguished primarily by local soil chemistry, ancient Precursor infrastructure, and Ancestral cultural landmarks.
+Ninety million kilometers east of Fume—a two-point-two-day continuous burn across quiet interplanetary void—orbits **X’ara**, a ringed gas giant banded in pale pearl-ivory ammonia clouds over deep slate-indigo storms. Every veteran spacer who makes the eastern run for the first time remarks on the same eerie sensation upon dropping into X'ara's 800,000-kilometer habitable track: it feels less like entering a frontier star cluster than stepping onto a spotless white rug in someone else's ancestral parlor while wearing greasy work boots.
 
-In the Ancestral language, the suffixes *-ria* / *-lia* and *-oa* denote the first and second worlds of each binary pair (representing 1 and 2).
+Where Fume's six moons are a noisy geological grab-bag of deserts, ice sheets, gas chasms, and global seas, X’ara’s three binary pairs are uncannily uniform. All six worlds are temperate, Earth-mass moons matching Landfall’s mild baseline climate and thirty-hour orbital rhythm—distinguished not by crushing extremes of heat or cold, but by odd local soil chemistry, ancient Precursor debris, and the quiet, watchful presence of the **Ancestrals**.
+
+The Ancestrals are the oldest continuous society in mapped space: tall, pale, biologically uniform humanoids governed from behind closed doors by an undying spiritual sovereign known to diplomats as the **Archon**, under a monastic civic creed called the **Sacred Vigil**. In their measured, vowel-rich tongue, binary twins are never given mismatched names; instead, the suffixes *-ria* (or *-lia*) and *-oa* mark the first and second worlds of each shared barycenter (1 and 2). Since First Contact in **425 AA** and the signing of the **Ancestral Treaty (432 AA)**, peace between Fume and X'ara has rested on a very simple diplomatic fence: Newcomers stay strictly inside their assigned lanes, nobody touches the sacred worlds at L5, and everyone pretends not to notice the generational culture war simmering across the festival ferries at L4.
 
 ---
 
 ## 1. The Primary Pair (Barycenter): Irul’lia and Irul’oa (Irul 1 & 2)
 
-Situated at the base of the orbital track, these twin Earth-mass worlds serve as the sovereign, heavily fortified home
-territory of the Ancestrals.
+For nine hundred and ninety-nine out of every thousand Newcomers who travel east to X'ara, the sovereign capital binary of **Irul** is a place experienced entirely through reinforced porthole glass, passive sensor displays, and thirty-page customs questionnaires. Under the 432 AA treaty, neither moon is open to general commerce, tourism, or freelance prospecting—and the Ancestral patrols enforcing that rule are excruciatingly polite right up to the second they lock electromagnetic pulse arrays onto your reactor bus.
 
-* **Irul’lia (Irul 1):** The first world of the primary pair mirrors Landfall’s baseline geography, though high
-  atmospheric concentrations of xenon and iodine compounds give its massive northern pine and taiga forests a dark
-  purple hue. The planet serves as the administrative core of the Ancestral civilization. Its Inner Face is dominated by
-  sprawling, highly advanced spires that tap directly into the planetary lithospheric dynamo. While the society here is
-  almost entirely closed off to outsiders, the Flotilla is permitted to maintain a single highly secured diplomatic
-  consulate on the surface—the only enclave where Newcomers are legally allowed to clear transit protocols and interface
-  directly with Ancestral officials.
-* **Irul’oa (Irul 2):** The second world is a protective and industrial counterpart. While its geography matches
-  Irul'lia's temperate baseline, high concentrations of surface silicates cause its equatorial savannas to grow stiff,
-  glassy, golden-orange grasses. Its Outer Face is a barren, glassed desert, constantly scorched by the radiation
-  leaking through the edges of the cluster's magnetic shield. It houses hyper-advanced, subterranean manufacturing bays
-  and automated cloning facilities dating back millions of years—monumental assets that are fiercely guarded by the
-  reclusive Ancestral military.
+### Irul’lia (Irul 1): View from the Consulate Fence
+
+From low orbit, **Irul’lia** looks like Landfall repainted in royal twilight: high atmospheric trace concentrations of xenon and iodine compounds give its sweeping northern taiga and broadleaf forests a deep, velvety plum-purple cast under the amber sun. Across its Inner Face rise slender, ivory-and-slate spires that tap cleanly into the moon's lithospheric heat without cooling towers, smoke plumes, or orbital junk. What unnerves visiting Newcomer pilots most is the radio spectrum. Drop toward Cloudspire or Port Zenith and your comms console howls with traffic beacons, dockside arguments, crane telemetry, and forty competing noodle advertisements; drop toward Irul'lia and the receivers are dead quiet save for a single crystal-clear approach tone guiding your hull down to one paved square kilometer of treaty ground.
+
+That square kilometer is the **Flotilla Diplomatic Consulate**—the sole enclave on either Irul world where outsiders are legally permitted to set foot on soil. Staffed by whispered-voiced Scout and Administrative Wing attachés who spend their one-year tours drinking imported tea and reviewing comma placements on transit manifests, the consulate operates like an airlock between two different speeds of history.
+
+When a chartered **Corsair** crew lands at the consulate pad—typically escorting a Colonial Forum envoy, handing over recovered Ancestral relics, or validating a cross-border ICC warrant—they are met at the ramp by robed Vigil protocol clerks and silent **Vigil Sentinels** in smooth matte-white composite armor. Visitors may walk the consulate courtyard, admire the purple pines beyond the perimeter wall, and present sealed dispatches inside the outer audience pavilion; they may not step three paces onto the white-stone municipal boulevard outside without an armed escort and a writ signed on behalf of the **Archon**. Through the pavilion arches, Irul'lia appears serene, spotless, and deeply unsettling: walkways where nobody hurries, plazas without street vendors or graffiti, and citizens who perform the exact same craftwork and seasonal observances their great-grandparents performed four centuries ago, convinced by the Sacred Vigil that the Sphere was handed down complete by its Makers and that tinkering with tomorrow is a vulgar mistake.
+
+### Irul’oa (Irul 2): The Closed Arsenal
+
+Hanging sixty-one thousand kilometers overhead is **Irul’oa**, Irul'lia's heavily fortified industrial twin. While its temperate air and sea ratios mirror its sister moon, dense surface silicates make its broad equatorial savannas sprout stiff, glassy grasses that shimmer burnished gold and copper in the wind, while its Outer Face—exposed along the thinned outer rim of the pair's magnetic sheath—has been baked over eons into a silent desert of fused natural glass.
+
+No Newcomer ship has ever been granted landing clearance on Irul'oa. Long-range passive optical scans from Flotilla courier lanes confirm only that beneath those golden glass-grass plains sit vast, automated subterranean manufacturing halls and ancient biological cloning complexes maintained since time out of mind by the Ancestral military. Sleek, crystalline **Void-Cutters**—propelled by high-efficiency ion drives that leave almost no thermal wake—patrol Irul'oa's L1 envelope around the clock. Any commercial packet or lost salvage skiff whose flight vector sags within ten thousand kilometers of Irul'oa's upper atmosphere is met within minutes by two Void-Cutters broadcasting clean coordinates back toward L4 and an unspoken promise that a second warning will shut down the intruder's life-support electronics for the tow ride out.
+
+---
 
 ## 2. The Leading Pair (L4 Trojans): Avon’ria and Avon’oa (Avon 1 & 2)
 
-Occupying the leading Lagrangian point, this binary pair acts as an orbital graveyard for Precursor debris. It has
-evolved into a unique cultural convergence zone, famous across the system for its massive cultural festivals.
+Eight hundred thousand kilometers ahead of hushed, closed Irul sits the **Avon** binary—and if the Sacred Vigil was supposed to keep Ancestral civilization insulated from messy Newcomer habits, Avon is where the insulation wore clean through.
 
-* **Avon’ria (Avon 1):** This world features temperate forests and broad oceans, but its soil is pocketed by
-  hyper-velocity impacts from mechanical detritus. The flora here is radiotrophic, jet-black, and silicon-based. Avon 1
-  is primarily populated by the Ancestrals. It plays host to solemn, highly ritualistic festivals where the Ancestrals
-  commemorate their history and lineage, celebrating their proximity to the relics of their "Gods."
-* **Avon’oa (Avon 2):** The second Avon world features high surface copper deposits, staining its extensive moss-like
-  ground cover an intense, metallic green, with rivers of liquid mercury cutting through the plains. This moon is
-  heavily Newcomer-leaning, populated mostly by Preservationist communities. The cultural festivals here are vibrant,
-  chaotic, and artistic, serving as a hub where Newcomer subcultures display their unique traditions. The Ancestrals
-  find these cultural displays deeply endearing, making Avon 2 a rare point of genuine, friendly interaction between the
-  two civilizations.
+Ages ago, orbital dynamics turned the L4 Lagrange pocket into a gravitational catch-basin for ancient Precursor mechanical flotsam, peppering both moons with hyper-velocity debris craters and inert alloy shards. When negotiators drafted the **Ancestral Treaty of 432 AA**, splitting the L4 pair seemed like tidy statesmanship: **Avon’ria (Avon 1)** remained under Ancestral temple administration, while **Avon’oa (Avon 2)** was opened to peaceful Newcomer **Preservationist** settlement. Neither side stopped to calculate that separating pious young monks and boisterous festival artisans by an eighty-minute shuttle hop was functionally identical to building a monastery across the street from a carnival.
+
+### Avon’ria (Avon 1): The Great Schism
+
+Visually, **Avon’ria** is stark and solemn. Ancient hyper-velocity impacts seeded its temperate basins with heavy metallic detritus, giving rise to strange, silicon-rich radiotrophic forests whose leaves and bark are matte jet-black, rustling like stiff parchment against pale stone shrines. For millennia, Ancestrals traveled to Avon 1 for quiet, strictly choreographed remembrance festivals honoring their lineage among the half-buried wreckage of their "Gods."
+
+In **518 AA**, those quiet shrine plazas are crackled with generational tension. Nearly ninety years of watching bright ferry plumes cross over from Avon 2—and sneaking contraband data-slates back inside robe sleeves—have split Avon 1 society down the middle:
+
+* **The Gilded Movement:** Young Ancestrals—artisans, junior temple clerks, students, and off-duty initiates—who looked across the binary gap at noisy, mortal, endlessly improvising Newcomers and fell hopelessly in love with the mess. Gilded youth dye bright gold and copper threads into the hems of their austere grey tunics, trade bootleg **Sphere Broadcast Service** music recordings, argue passionately over abstract painting and street food, and petition the Irul priesthood for travel visas to visit Landfall and Cloudspire.
+* **The Pure Blade:** Watching young initiates hum spacer rock ballads in temple courtyards has driven Ancestral military traditionalists to cold fury. Organized around senior garrison commanders and aristocratic **Pure Blade Duelists**, this militant hawk faction views Newcomer culture as a spiritual contagion—and sees the Flotilla's post-war ship shortage as a once-in-a-millennium window to tear up the 432 AA treaty and purge outsiders from X'ara by force.
+
+Officially, Avon 1's orbital ports remain open to licensed diplomatic shuttles and registered festival ferries from Avon 2. Unofficially, Pure Blade garrison captains subject arriving Newcomer hulls to three-hour "electromagnetic safety inspections," confiscate crates of harmless novels as "unlicensed electronics," and shadow visiting crews down black-tree avenues waiting for an excuse to make an arrest.
+
+### Avon’oa (Avon 2): Copper Moss, Mercury Rivers, and Municipal Chaos
+
+Step off a ferry ramp onto **Avon’oa**, eighty-three minutes away, and the somber stillness evaporates into brass bands, frying oil, and fierce small-town committee arguments.
+
+Avon 2's soil is saturated with native copper and heavy cinnabar ores, coating its rolling hills and river valleys in thick, springy carpets of vivid metallic-green moss. Cutting across those emerald plains are Avon 2's most famous—and logistically maddening—natural landmarks: slow, heavy rivers of **liquid elemental mercury** fed by geothermally warmed mineral springs, flashing like ribbons of polished silver beneath the amber sun. Local civil engineers spend half their lives maintaining sealed vapor-baffle embankments along town waterfronts and reminding off-world tourists that if you fall off a bridge into an Avon 2 river, you will not sink—you will bob around on top like a cork on thirteen-point-five-density liquid metal until harbor wardens fish you out with a crane hook and bill you for chemical decontamination.
+
+Politically, Avon 2 has no single planetary president or corporate board. Settled in the 430s AA by **Preservationist** communities from all four founding templates who wanted room away from Fume's crowded industrial sprawl, the moon is governed by dozens of independent **town councils**, heritage guilds, and festival committees. In theory, these communities moved forty-five light-minutes east to preserve solemn old-world traditions; in practice, putting proud Human folk-luthiers, Naga crest-carvers, Craggen gem-smiths, and Sylvan botanical weavers on the same pleasant green moon turned into a year-round cultural arms race over whose seasonal festival has better lanterns, louder drums, and superior hand-pulled noodles.
+
+Remarkably, visiting Ancestrals—even stiff-backed elders who disapprove of Cloudspire corporations—find Avon 2's earnest, chaotic craft festivals deeply endearing. That warmth makes Avon 2 the busiest diplomatic, commercial, and shadow-ops crossroads in the eastern Sphere. Inside its copper-roofed market towns, **Sphere Broadcast Service** correspondents interview Gilded poets over sweet cider, **Chidori-Qwei** buyers bid quietly on Ancestral composite-weave techniques, **Seventh Wing** agents pose as folklorists watching Pure Blade troop rotations across the sky, and **Corsair** cells get hired by stressed town mayors to quietly extract Gilded defectors or recover stolen temple curios before an Avon 1 patrol cutter turns a missing trinket into an interplanetary crisis.
+
+---
 
 ## 3. The Trailing Pair (L5 Trojans): Oran’ria and Oran’oa (Oran 1 & 2)
 
-Situated at the trailing Lagrangian point, this pair is designated as sacred ground by the Ancestrals. The entire binary
-system operates as a massive, strictly enforced wildlife and historical protection zone where permanent settlement is
-strictly forbidden.
+Trailing 800,000 kilometers behind Irul sits the **Oran** binary—designated sacred ground by the Archon and confirmed under the **Ancestral Treaty of 432 AA** as an absolute historical and ecological sanctuary. Permanent settlement, mining, orbital advertising, and heavy drive burns below low orbit are strictly prohibited on both worlds. Yet because pilgrims are permitted onto Oran 1 under tight seasonal passes—and because unscrupulous collectors in Fume will pay obscene sums for things they are legally forbidden to own—the quietest binary in X'ara generates steady, nerve-wracking work for Corsairs.
 
-* **Oran’ria (Oran 1):** Oran'ria is a temperate world with massive global ocean basins. The 30-hour rotation forces
-  500-meter-tall tidal waves across these oceans, churning up deep-sea iron that feeds massive, blood-red kelp networks
-  along the coastlines. The world is famous for an ancient Precursor visitor who sculpted the landscape into impossible,
-  artistic landmarks. Pilgrims from all across the Sphere travel here to see mirror-polished mountain faces that reflect
-  the amber starlight in dazzling patterns, a field of black flowers filled with geometric stone monuments that sing
-  resonant chords when the wind blows through them, and a gargantuan tree that grew completely around a massive
-  waterfall, its hollowed branches and trunk perfectly guiding the torrent downstream.
-* **Oran’oa (Oran 2):** Locked in a tight gravitational dance with Oran'ria, the second world handles the cluster's
-  tidal energy through its lithosphere, resulting in extensive turquoise-blue wetlands rich in cobalt and sulfur. This
-  misty landscape is home to massive, unique beasts of undocumented origin that defy standard evolutionary
-  classification. According to Ancestral lore, this planet is the resting place of a living, ancient Precursor. It is
-  said she dwells deep within the shifting heart of the world, surrounded by these Great Beasts that she watches over,
-  and in return, they stand vigil as her perpetual guardians.
+### Oran’ria (Oran 1): The Singing Gallery and the Five-Hundred-Meter Tide
 
----
+**Oran’ria** is an ocean-dominated temperate world whose shallow continental shelves and unobstructed global basins turn its thirty-hour binary lock with Oran'oa into a colossal hydraulic pump. Twice every local cycle, **five-hundred-meter-high tidal megawaves** march majestically around the globe at highway speeds, dredging iron-rich silt from the abyssal floor to feed continent-fringing forests of towering, blood-red kelp.
+
+Inland above the high-water basalt cliffs sit landmarks that defy natural geology—said in Ancestral scripture to have been shaped ages ago by a solitary Precursor artisan who treated the entire moon as a sculpture garden. Licensed pilgrim skiffs from both X'ara and Fume touch down on temporary stone pads during low-tide windows to walk silent footpaths past **mirror-polished mountain faces** kilometers high that focus amber starlight across the valleys in shifting geometric lattices; across meadows of jet-black flowers dotted with **hollow basalt monoliths** precision-bored so that incoming tidal gales play slow, resonant harmonic chords audible ten kilometers away; and beneath a single **gargantuan iron-bark megatree** grown seamlessly around a roaring highland cataract, its living hollowed trunk guiding the entire waterfall cleanly down into the plain without spilling a drop.
+
+For port wardens and **Corsairs** working treaty liaison contracts, Oran 1's perils are equal parts awe and tourist stupidity. Every season, at least one misty-eyed pilgrimage charter ignores the thirty-hour tide horn while admiring the singing stones and has to be hauled off a drowned headland five minutes ahead of a half-kilometer wall of red kelp and seawater—while darker jobs involve intercepting black-market relic crews trying to take diamond core-drills to a singing monument before an orbiting Ancestral **Vigil Warden** decides to vaporize their skiff on general principle.
+
+### Oran’oa (Oran 2): The Turquoise Mist and the Great Beasts
+
+Across the 61,000-kilometer gap, **Oran’oa** absorbs the exact same ferocious tidal energy not through global oceans, but through its crust and shallow water table—turning whole continents into warm, mist-shrouded **turquoise-blue wetlands** saturated with dissolved cobalt salts and yellow sulfur springs.
+
+Even Ancestral priests do not land on Oran'oa. While Oran 1 welcomes quiet pilgrims, Oran 2 is sealed behind an unyielding orbital quarantine—not to protect fragile ruins from trespassers, but because the marshland below is heavily occupied. Moving through the steaming blue reed-beds and sunken cypress basins are colossal, undocumented **Great Beasts**—armored, multi-ton amphibians, plated marsh-striders, and bio-luminescent canopy leviathans whose anatomy fits no evolutionary tree recorded by the **Sphere Research Center**.
+
+According to Ancestral tradition, a living Precursor still rests undisturbed deep within the shifting geothermal heart of Oran'oa, tending those impossible creatures like prized garden stock while they stand perpetual watch over her slumber. Whatever truth lies beneath the cobalt mud, the practical reality for spacers in 518 AA is undisputed: commercial biotech poachers who slip a stealth hopper beneath Oran'oa's cloud deck hoping to tranquilize a tissue sample worth millions to black-market gene labs almost never call for legal counsel—they broadcast frantic, static-torn distress beacons begging the nearest **Corsair** corvette to pull them off a sinking mud-bar before whatever just stepped on their shuttle comes back through the mist.

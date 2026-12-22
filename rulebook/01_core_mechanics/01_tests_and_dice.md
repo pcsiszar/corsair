@@ -28,7 +28,7 @@ There are six core Attributes define the fundamental physical and mental faculti
 * **Presence:** Force of personality, charisma, and commanding social authority.
 * **Instinct:** Intuition, acute situational alertness, and gut-level reflexes.
 
-Beyond living characters, the concept of Attributes extends to all corners of the game. Firearms have **Rate of Fire** and **Accuracy** among it's many Attributes. A starship is defined by a whole range of Attributes, such as its **Acceleration**, **Maneouverability**, and **Sensors**. These ratings are the primary factor in determining the outcome of an action. A higher Attribute value signifies greater capability, directly impacting the dice rolls you'll make during the game.
+Beyond living characters, the concept of Attributes extends to all corners of the game. Firearms have **Rate of Fire** and **Accuracy** among its many Attributes. A starship is defined by a whole range of Attributes, such as its **Acceleration**, **Maneuverability**, and **Systems**. These ratings are the primary factor in determining the outcome of an action. A higher Attribute value signifies greater capability, directly impacting the dice rolls you'll make during the game.
 
 ## Attribute Pairs
 
@@ -43,7 +43,7 @@ Here are a few examples of how these might be combined into Attribute Pairs:
 * **Strength + Presence:** To intimidate a guard with a show of force.
 * **Knowledge + Instinct:** To investigate a crime scene, look for clues and deduce what happened.
 * **Accuracy (of your gun) + Finesse:** To fire a ranged weapon.
-* **Manouverability (of your spaceship) + Instinct:** To carefully pilot your ship through a dense asteroid field.
+* **Maneuverability (of your spaceship) + Instinct:** To carefully pilot your ship through a dense asteroid field.
 
 ## Tests
 
@@ -88,8 +88,8 @@ A Complex Test is a two-step process:
    roll a number of d10s equal to the **higher** of the two Attributes in the pair. If your highest die is a 7 or lower,
    your action fails.
 2. **The Success Roll:** If your Action Roll is a success (at least one die shows 8 or higher), you then determine the
-   *quality* of your success. You take a number of dice from the successful roll equal to the **lower** of the two
-   Attributes. The highest value on these dice becomes your "success points."
+   *quality* of your success. Select a number of dice from your Action Roll pool equal to the **lower** of the two
+   Attributes (allowing you to carry over upgraded `d12`s and leave behind downgraded `d8`s whenever possible) and **roll them**. The highest value rolled on these dice becomes your "success points."
 
 Essentially, a Complex Test combines a Simple Test to see if you succeed, and a Success Test to determine the degree of success.
 
@@ -128,7 +128,7 @@ In the rare case that you run out of all dice to downgrade, the test is consider
 
 ## Gambit
 
-**Gambit** is a special resource that bends the odds in the player's favour. It's a pool of dice you've previously saved up to use later when you need it the most. You start each session with **0 Gambit Dice**.
+**Gambit** is a special resource that bends the odds in the player's favor. It's a pool of dice you've previously saved up to use later when you need it the most. You start each session with **0 Gambit Dice**.
 
 ### Earning Gambit
 
@@ -151,9 +151,9 @@ There is one crucial restriction on using **Gambit**: **a player can either spen
 
 Let's see how all these elements come together in play:
 
-* **The Scenario:** Jax is stuck in a firefight against a gang of thugs who chose the wrong day to cross him. His attempts at a peaceful resolution has fallen on deaf ears, and now it's time to end this the hard way. Jax draws his gun, aims, and pulls the trigger. This is a **Complex Test**, as they need to know if the shot hits and how much damage it deals. Shots with a firearm are taken with **Finesse + Accuracy**. Jax has **Finesse 4**, his weapon has **Accuracy 3**, and he holds two d10s in his Gambit pool.
+* **The Scenario:** While serving an arrest warrant in a dockside warehouse, Jax is pinned in a firefight by a gang of armed smugglers who chose the wrong day to resist a Corsair. His attempts at a peaceful resolution have fallen on deaf ears, and now it's time to end this the hard way. Jax draws his gun, aims, and pulls the trigger. This is a **Complex Test**, as they need to know if the shot hits and how much damage it deals. Shots with a firearm are taken with **Finesse + Accuracy**. Jax has **Finesse 4**, his weapon has **Accuracy 3**, and he holds two d10s in his Gambit pool.
 * **1. The Action Roll (Did the shot hit?):** For the first part of a Complex Test, Jax uses the higher of the two Attributes (**Finesse 4**), assembling a dice pool of **4d10**. He rolls `[2, 4, 5, 7]`. The highest result is 7 (a miss). Jax spends a Gambit die: *"I'm spending a Gambit."* He rolls the banked d10 and gets an `[8]`. His pool is now `[2, 4, 5, 7, 8]`. With an 8, the shot now hits.
-* **2. The Success Roll (How much damage was dealt?):** For the second part of a Complex Test, Jax uses the lower Attribute (**Accuracy 3**), taking the 3 highest dice from his pool: `[2, 4, 5]`. The highest die is a 5 (5 points of damage). Jax decides to maximize the damage: *"I'm spending my second Gambit die."* He rolls his second banked d10 and rolls a `[9]`. His Success pool is now `[2, 4, 5, 9]`. The highest result is a 9. Jax's gun has a damage bonus of +3 so the total damage is 12.
+* **2. The Success Roll (How much damage was dealt?):** For the second part of a Complex Test, Jax uses the lower Attribute (**Accuracy 3**), selecting 3 dice from his Action Roll pool and rolling them: `[2, 4, 5]`. The highest die is a 5 (5 points of damage). Jax decides to maximize the damage: *"I'm spending my second Gambit die."* He rolls his second banked d10 and rolls a `[9]`. His Success pool is now `[2, 4, 5, 9]`. The highest result is a 9. Jax's gun has a damage bonus of +3 so the total damage is 12.
 * **Resolution:** Jax deals 12 points of damage to one of the gangsters, taking them out of the fight for good. And with the last roll being a particularly unlucky one that still did the job, Jax likes his odds of survival in this firefight. 
 
 ## Contesting a Test
@@ -180,7 +180,7 @@ Dedicated area-defense counter-measures that physically intercept an attack at i
 
 ### Contest Example
 
-Returning to our gunslinger Jax: On their turn, one of the gangers returns fire, scoring a `[7, 8, 9]` on the Action Roll. Normally, Jax would take a hit, but he decides to Contest this roll by diving for cover. The GM says this requires a good helping of Agility and Instinct. Jax has Agility 3 and Instinct 2, so he gets to roll with 3d10 for his **Contest Roll** scoring a `[3, 8, 10]`. Jax's two hits eliminate the two hits from the gangers Action Roll, meaning the contest was succesful and Jax dodged the bullet.
+Returning to our gunslinger Jax: On their turn, one of the smugglers returns fire, scoring a `[7, 8, 9]` on the Action Roll. Normally, Jax would take a hit, but he decides to Contest this roll by diving for cover. The GM says this requires a good helping of **Agility + Instinct**. Jax has Agility 3 and Instinct 2, so he gets to roll with 3d10 for his **Contest Roll**, scoring `[3, 8, 10]`. Jax's two Hits eliminate the two Hits from the smuggler's Action Roll, meaning the contest was successful and Jax dodged the bullet.
 
 ## Teamwork
 

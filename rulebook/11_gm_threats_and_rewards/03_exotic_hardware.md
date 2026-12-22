@@ -184,7 +184,7 @@ Commissioned by Lady Evelyn Qwei's executive bodyguards for tight elevator ambus
 * **Echo Profile:** **Accuracy (S/M/L/E):** `5 / 2 / - / -` · **RoF:** 2 · **Hands:** 1H · **Dmg Bonus:** +1 · **Load:** 1
 * **Gyro-Coupled Dual Wielding (Requires Dual Wielding Both):** When firing Whisper and Echo together, you combine their Damage Bonuses (**+2** total) and Rate of Fire (**RoF 4** total) as normal, plus gain two overrides:
   * **Superior Sight Sync:** Instead of using the worse Accuracy rating between the two pistols, you resolve attacks using the **higher Accuracy rating** at your target's range band (`5 / 4 / 2 / -`).
-  * **Point-Blank Tracking:** Attacks made while dual wielding Whisper and Echo ignore the **2-Downgrade penalty for Firing in Close Quarters Combat (CQC)**.
+  * **Point-Blank Tracking:** Attacks made while dual wielding Whisper and Echo ignore the **3-Downgrade penalty for Firing in Close Quarters Combat (CQC)**.
 
 ---
 

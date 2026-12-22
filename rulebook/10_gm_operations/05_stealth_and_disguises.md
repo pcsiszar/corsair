@@ -41,7 +41,7 @@ The operative rolls a number of dice equal to the **higher** Attribute in the pa
 * If at least one die shows **8 or higher (a Hit)**, the Action Roll **succeeds**. The operative moves cleanly without exposing their silhouette or generating alarming noise. They immediately advance to the Success Roll.
 
 #### Step 2: The Success Roll (Allocating Movement)
-The operative gathers dice equal to the **lower** Attribute in the pair from their successful roll. The highest die among these selected dice provides their base **Success Points (SP)**, which determine how many meters the character can traverse:
+The operative selects dice from their Action Roll pool equal to the **lower** Attribute in the pair (carrying over any upgraded dice) and **rolls them**. The highest die rolled provides their base **Success Points (SP)**, which determine how many meters the character can traverse:
 * **Half Speed (Cautious Creeping):** Costs **2 Success Points per meter** moved. An operative who rolls 6 Success Points can creep up to 3 meters into new cover; 8 Success Points yields 4 meters.
 * **Full Speed (Rushing):** If the operative declares they are moving at full speed (costing **1 Success Point per meter**, up to standard 4 meters per AP), the test suffers **2 Downgrades** to reflect the increased acoustic profile and exposed posture.
 
@@ -118,11 +118,11 @@ Sneaking through shadows is not the only path into a fortified installation. In 
 +----------------------------------------------------------------------------------------------------+
 |                                      DISGUISE SYSTEM OVERVIEW                                      |
 +---------------------+------------------------------------------------------------------------------+
-| 1. Preparation      | Simple Test (Knowledge + Finesse) during downtime or PtP planning.          |
+| 1. Preparation      | Simple Test (Disguise + Knowledge or Forgery + Finesse) in PtP/DtD.  |
 |    Crafting Test    | Generates a Sustained Blocker rating: every 2 Hits buys 1 Sustained Blocker. |
 +---------------------+------------------------------------------------------------------------------+
-| 2. Authentic Props  | Stolen genuine badges, security chits, or uniforms grant +1 free Blocker.    |
-|    & Tool Bonuses   | Specialized fabrication kits grant Upgrades (+d12) to the pre-crafting test. |
+| 2. Authentic Props  | Genuine badges, security chits, or uniforms grant +1 free Blocker.   |
+|    & Tool Bonuses   | Higher-tier kits (Infiltrator/Spy/Chameleon) raise the item Attribute.|
 +---------------------+------------------------------------------------------------------------------+
 | 3. MANTLE Frames    | HARD INVARIANT: MANTLE chassis CANNOT be disguised.                          |
 |    Are Incompatible | Must be smuggled in separately (freight crates, shafts) and donned inside.  |
@@ -140,11 +140,11 @@ Sneaking through shadows is not the only path into a fortified installation. In 
 
 ### Crafting a Disguise: The Preparation Test
 
-A disguise is assembled prior to infiltration during **Place to Place** preparation or **Day to Day** downtime. The operative makes a **Simple Test** combining technical forgery, garment tailoring, and credential spoofing using **Knowledge + Finesse**:
+A disguise is assembled prior to infiltration during **Place to Place** preparation or **Day to Day** downtime. Using an infiltration toolkit (*Infiltrator Kit*, *Spy Kit*, or *Chameleon Kit*), the operative makes a **Simple Test** combining garment tailoring and persona prep (**Disguise + Knowledge**) or technical credential spoofing (**Forgery + Finesse**):
 * **Purchasing Sustained Blockers (2 Hits per Blocker):** In strict accordance with the core rules for **Blocker Effects** and **Persistent Blocker Effects**, Blockers cost **2 Hits per set-aside Blocker Hit** and are never derived from Success Points. For every two Hits (dice showing 8+) scored on the crafting roll, the operative purchases **1 Sustained Blocker** for the disguise (e.g., 2 Hits = 1 Sustained Blocker, 4 Hits = 2 Sustained Blockers).
 * **Sustained Protection:** Mechanically, this functions as a **Persistent Blocker Effect**: security guards and automated terminals are merely observing, scanning, or inspecting credentials, so repeated routine scrutiny **does not wear down or degrade the disguise**. The disguise provides its full Blocker rating against every inspection test encountered.
-* **Authentic Credentials:** Stealing genuine security badges, biometric identity chits, or official uniforms grants **+1 free Sustained Blocker** directly added to the disguise's rating.
-* **Specialized Tools:** Using a dedicated *Disguise & Forgery Kit* or *Cyberdeck Credential Slicer* grants **Upgrades (+d12)** to the crafting test pool, maximizing the chance of rolling 8+ Hits.
+* **Authentic Credentials:** Acquiring genuine security badges, biometric identity chits, or official uniforms grants **+1 free Sustained Blocker** directly added to the disguise's rating.
+* **Specialized Tools & Skills:** Higher-grade toolkits (*Spy Kit* at Disguise 4 / Forgery 4, or *Chameleon Kit* at Disguise 6 / Forgery 6) expand the base dice pool via their Item Attribute, while relevant Skills or advance recon grant **Upgrades (+d12)** to maximize the chance of rolling 8+ Hits.
 
 ### The MANTLE Chassis Invariant
 

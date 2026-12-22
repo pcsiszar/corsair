@@ -4,7 +4,7 @@ Not every threat in the Sphere carries a banner, answers to a syndic, or negotia
 
 ---
 
-### 5. Fauna (Dangerous Wildlife)
+### 6. Fauna (Dangerous Wildlife)
 
 Across the colonized and frontier moons of the Sphere, native wildlife has evolved to survive scorching silica deserts, purple equatorial rainforests, crushing ocean trenches, and glacial tundra. Rather than tying each predator to a single world, these five Tier 1 to Tier 4 archetypes represent universal biological threat profiles. Reskin their appearance and movement to fit the current theater—a **Swarm Critter** might be a burrowing quartz-shelled arthropod on Suncatcher or a venomous cave-skitterer on Karmine, while an **Ambush Lurker** could be a sandstone-hided canyon reptile or a camouflaged reef cephalopod lurking under Pelagia's floating pontoons.
 
@@ -74,7 +74,7 @@ The undisputed sovereign of an untamed ecosystem, an Apex Behemoth is a colossal
 
 ---
 
-### 6. Precursors (Autonomous Vault Constructs)
+### 7. Precursors (Autonomous Vault Constructs)
 
 Hidden beneath planetary bedrock, inside hollowed moons like Hallow, and within crashed relics like the *Evergaol* lie the silent subterranean vaults of the Precursors. Built tens of thousands of years before Newcomer ships entered the Sphere, these seamless black-stone complexes are patrolled by autonomous machines that have maintained their defensive directives across millennia of isolation.
 

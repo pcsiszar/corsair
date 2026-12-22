@@ -97,11 +97,11 @@ Standard armor suits can be customized into mastercrafted protection systems thr
 ## Example: Armor and Protection in Action
 
 > ### Tactical Example: Weathering the Boarding Barrage
-> During a violent breach of a station cargo bay, Jax is caught in the open when a pirate gunner opens fire with a **Battle Rifle**.
+> During a violent breach of a station cargo bay, Jax is caught in the open when a pirate sharpshooter opens fire with a **Designated Marksman Rifle (DMR)**.
 > 
 > Jax is equipped with **Tactical Battleplate** (**Protection 5**, Load 4) and carries a **Riot Shield** (**+2 Protection Bonus**, Min STR 4, 1H, Load 2). Because Jax's armor is Tactical Battleplate, it carries no **Cumbersome** penalty, leaving his **Agility** rolls completely unhindered.
 > 
-> 1. **Incoming Attack:** The pirate gunner rolls an attack test and scores a Hit, spending 1 Hit on a **Crit Effect** (+2 damage bonus) alongside the Battle Rifle's flat +4 Damage Bonus, generating a devastating total of **14 points of physical damage**.
+> 1. **Incoming Attack:** The pirate sharpshooter lands their Action Roll, scores `8` base Success Points on their Success Roll, and spends 1 extra Hit on a **Crit Effect** (+2 Success Points, reaching the DMR's **RoF 1** limit) alongside the DMR's flat **+4 Damage Bonus**—generating a devastating total of **14 points of physical damage**.
 > 
 > 2. **Calculating Jax's Total Protection:**
 >    * Tactical Battleplate Base Protection: **5**

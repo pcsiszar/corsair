@@ -136,7 +136,7 @@ Each zone on the Dogfight Scale reflects how the two ships are lined up at close
 
 On their turn, a Pilot can fight for better position with a **Combat Maneuver** by making a Complex Test using **Maneuverability + Instinct**:
 1. **Action Roll:** Roll d10s equal to the higher Attribute. If at least one die shows `8+` (a Hit), the maneuver succeeds.
-2. **Success Roll:** Take dice from the successful roll equal to the lower Attribute. The highest single die among them gives your **Success Points**.
+2. **Success Roll:** Select dice from your Action Roll pool equal to the lower Attribute (carrying over upgraded dice first) and roll them. The highest single die rolled gives your **Success Points**.
 3. **Scale Shift:** Move the Dogfight Scale up or down by **1 position for every Success Point spent**.
 
 Just like on the Macro-Grid, spending **more than 6 Success Points** on dogfight maneuvering in a single turn inflicts **G-Strain** on the crew for every extra Success Point spent beyond 6.
@@ -236,10 +236,10 @@ With the missile cleared, the Corsairs press their opening.
   * **Action Roll:** Jax rolls `[11, 9, 8]` on the d12s and `[6]` on the d10—three Hits!
 * **Pirate Pilot (Reaction — 1 AP):** The pirate pilot spends 1 AP to contest with **Maneuverability (4)** (`4d10`), rolling `[8, 5, 3, 2]`. One Hit (`8`).
 * **Contest Resolution:** The pirate's Hit removes Jax's highest die (`11`), leaving `[9, 8, 6]`. Two Hits remain, so Jax's maneuver still succeeds!
-  * **Success Roll:** Jax takes 3 dice (matching lower attribute Instinct 3): `[9, 8, 6]`. The highest die is **9**. Jax spends 3 Success Points to climb from Position 6 to **Position 9 (Advantage: On their Tail!)**, taking zero G-Strain. *(Jax: 1 AP remaining, Pirate Pilot: 2 AP remaining)*
+  * **Success Roll:** Jax selects 3 dice from his Action Roll pool (matching lower attribute Instinct 3, carrying over all 3 upgraded `d12`s) and rolls `[9, 7, 4]`. The highest die is **9**. Jax spends 3 Success Points to climb from Position 6 to **Position 9 (Advantage: On their Tail!)**, taking zero G-Strain. *(Jax: 1 AP remaining, Pirate Pilot: 2 AP remaining)*
 * **Miller (1 AP):** From Position 9 (Advantage), Miller fires the **CQV "Solarflare" Laser Array** (Damage +2). At Advantage, the Solarflare has Accuracy 2, making this an Unguided Complex Test of **Finesse (3) + Accuracy (2)** (higher 3, lower 2) with **1 Upgrade** from the Gunner seat (`1d12 + 2d10`).
   * **Action Roll:** Miller rolls `[10]` on the d12 and `[8, 5]` on the d10s—two Hits! Pinned at Disadvantage (Position 2 from their side), the pirate pilot cannot contest with Evasive Maneuvers.
-  * **Success Roll:** Miller takes 2 dice (lower attribute Accuracy 2): `[10, 8]`, scoring **10 Success Points**.
+  * **Success Roll:** Miller selects 2 dice from his Action Roll pool (lower attribute Accuracy 2, carrying over the upgraded `d12` and `1d10`) and rolls `[10]` on the d12 and `[6]` on the d10, scoring **10 Success Points**.
   * **Damage & Hull Track:** Total Damage is `10 + 2 =` **12 damage**. The *Rusty Hook*'s **Armor 2** reduces that to **10 damage**, filling its **First Hull Track** (`10/10 Light Wounds`). The GM marks the pirate ship's **Systems** as **Impaired** (`1 Downgrade`) as warning klaxons wail across its smoky bridge! *(Miller: 1 AP remaining)*
 
 *Having spent 2 AP (Jax 1, Miller 1), control passes back to the GM.*

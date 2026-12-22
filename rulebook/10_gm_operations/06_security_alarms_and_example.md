@@ -178,7 +178,7 @@ Triggered when security confirms visual identification of the intruders, a sentr
 The following comprehensive narrative example demonstrates how all four pillars—stealth movement, disguise bluffing, sensory downgrades, and alert escalation—interact seamlessly at the table.
 
 > ### The Contract
-> Jax (Vanguard), Silas (Weaver), and Tessa (Pilot) have accepted a black-market freelance contract on the oceanic moon of Pelagia. Their objective is to infiltrate the **Nereus Deep-Sea Aquaculture Research Complex**, locate a secure genetics vault on Sub-Level 3, and extract an encrypted canister of Precursor-derived aquatic algae without triggering an automated facility purge.
+> Acting under a sealed **Sphere Research Center (SRC)** containment warrant on the oceanic moon of Pelagia, Jax (Vanguard), Silas (Weaver), and Tessa (Pilot) must infiltrate an off-books deep-reef aquaculture Annex operated by a rogue division of **Reefline Pharmaceuticals**. Their mandate is to reach the secure genetics vault on Sub-Level 3 and seize an illegal canister of Precursor-contaminated marine algae before the rogue directors can trigger an automated facility purge and destroy the evidence.
 >
 > The GM sets the scene in **Place-to-Place pacing** for the infiltration approach.
 
@@ -186,30 +186,30 @@ The following comprehensive narrative example demonstrates how all four pillars�
 
 ### Phase 1: Preparation & Disguise Crafting (Place to Place)
 
-The crew knows that walking into Nereus in full combat gear is suicide. During their 30-minute preparation round outside the sea-lock, the operatives coordinate their infiltration plan:
+The crew knows that kicking in the Reefline Annex sea-lock in full combat armor will immediately trigger the evidence purge. During their 30-minute preparation round outside the airlock, the operatives coordinate their undercover entry:
 
 ```
 +-----------------------------------------------------------------------------------------+
-|                                NEREUS INFILTRATION PREP                                 |
+|                              REEFLINE ANNEX INFILTRATION PREP                           |
 +-----------+--------+--------------------------------------------------------------------+
 | Character | AP Cost| Preparation Action                                                 |
 +-----------+--------+--------------------------------------------------------------------+
-| Silas     | 1 AP   | Knowledge + Finesse Simple Test: Crafts Maintenance Disguises      |
-|           | 1 AP   | Interfacing via Cyberdeck: Downloads internal plumbing blue-prints |
+| Silas     | 1 AP   | Disguise + Knowledge Simple Test: Crafts Maintenance Disguises     |
+|           | 1 AP   | Interfacing via Cyberdeck: Downloads internal plumbing blueprints  |
 |           | 1 AP   | Forfeited / Holds in reserve                                       |
 +-----------+--------+--------------------------------------------------------------------+
 | Jax       | 1 AP   | Dismounts Vanguard MANTLE; stows frame in hydraulic cargo crate    |
 |           | 1 AP   | Conceals heavy Boarding Axe inside maintenance toolbox (Load 2)    |
 |           | 1 AP   | Forfeited / Holds in reserve                                       |
 +-----------+--------+--------------------------------------------------------------------+
-| Tessa     | 1 AP   | Piloting test: Docks submersible cleanly into external waste chute |
-|           | 1 AP   | Arms concealed EMP Breaching Charge on primary power conduit       |
+| Tessa     | 1 AP   | Piloting test: Docks submersible cleanly into external service bay |
+|           | 1 AP   | Plants line-tap jammer on primary comms conduit                    |
 |           | 1 AP   | Forfeited / Holds in reserve                                       |
 +-----------+--------+--------------------------------------------------------------------+
 ```
 
-1. **Crafting the Cover (Silas):** Silas spends **1 AP** fabricating forged maintenance contractor credentials using his disguise kit and miniature thermal-printer. He makes a **Knowledge (4) + Finesse (3)** Simple Test. His specialized Disguise Kit grants **2 Upgrades**, stepping up two d10s to d12s. Rolling 2d10 and 2d12, Silas scores `[4, 8]` on the d10s and `[9, 11]` on the d12s—yielding **three Hits (`8`, `9`, and `11`)**! Following the core rule for Blocker Effects (**2 Hits per Blocker**), Silas spends 2 of his Hits to purchase **1 Sustained Blocker**.
-2. **Authentic Badges (Tessa):** Tessa spent downtime procuring an authentic sanitation foreman badge from a bribed dockhand, adding **+1 free Sustained Blocker** directly to the disguise! This establishes a base **Sustained Blocker Rating of 2**.
+1. **Crafting the Cover (Silas):** Silas spends **1 AP** assembling maintenance contractor uniforms and credentials using his **Spy Kit** (**Disguise 4**, **Forgery 4**). He makes a **Disguise (4) + Knowledge (4)** Simple Test, gaining **2 Upgrades** from his *Undercover 2* Skill (stepping up two d10s to d12s). Rolling 2d10 and 2d12, Silas scores `[4, 8]` on the d10s and `[9, 11]` on the d12s—yielding **three Hits (`8`, `9`, and `11`)**! Following the core rule for Blocker Effects (**2 Hits per Blocker**), Silas spends 2 of his Hits to purchase **1 Sustained Blocker**.
+2. **Authentic Badges (Tessa):** During prior legwork, Tessa impounded a genuine Reefline sanitation foreman badge from a detained courier, adding **+1 free Sustained Blocker** directly to the disguise! This establishes a base **Sustained Blocker Rating of 2**.
 3. **The MANTLE Hard Invariant & Concealed Gear (Jax):** Jax knows his heavy Vanguard MANTLE cannot be disguised. He spends **1 AP** uncoupling his cranial shunt and packing the powered frame into a heavy wheeled industrial tool container. Jax also packs his heavy Boarding Axe (**Load 2**) into the false bottom of the crate. Because Load 2 gear imposes **2 Downgrades** to concealment, Silas works carefully to reinforce the disguise's paperwork and credential seals so Jax's bulk does not arouse immediate suspicion.
 
 ---
@@ -227,7 +227,7 @@ At the security desk, a corporate guard scans their identity chits on a wall ter
 
 ### Phase 3: The Sensor-Laced Vault Hallway (Moment to Moment)
 
-Reaching Sub-Level 3, the crew steps out of the elevator into a gleaming white corridor leading to the genetics vault. The vault door is sealed behind **Passive Security (Lockdown 2)**. 
+Reaching Sub-Level 3, the crew steps out of the elevator into a gleaming white corridor leading to the genetics vault. The vault door is sealed behind **Passive Security (Lockdown 3)**. 
 
 Worse, the corridor is protected by **Sensory Equipment**:
 * A ceiling **Optical Camera** covers the central 8 meters (imposing **1 Downgrade**).
@@ -251,7 +251,7 @@ The GM calls for **Zooming In to Moment-to-Moment pacing**. The crew receives **
 1. **Direct Physical Tampering (Silas):** Silas spots the camera's external wiring conduit along the ceiling. Instead of hacking the camera remotely from the far elevator terminal (which would suffer both Downgrades), Silas creeps along the ceiling maintenance gantry directly above the camera. Reaching the unit directly, **he only suffers the single Downgrade from that camera**. Silas spends **1 AP** rolling **Knowledge (4) + Hacking (3)** with 1 Downgrade (3d10 and 1d8), scoring `[8, 10]`. Silas loops the video feed, completely neutralizing the camera's Downgrade for the room!
 2. **Cautious Creeping (Jax):** With the camera looped, Jax creeps along the wall shadows toward the vault door, facing only the acoustic sniffer's **1 Downgrade**. Jax spends **1 AP** making an **Agility (3) + Finesse (3)** Complex Test to creep forward at half speed (2 SP per meter). Rolling 2d10 and 1d8, Jax rolls `[8, 8]` on the d10s and a `6` on the d8!
    * *Action Roll:* The `8` is a Hit, completing the stealth move cleanly.
-   * *Success Roll:* Jax takes his lower attribute (3 dice): the highest die is `6`, yielding **6 Success Points**. At half speed (2 SP/meter), Jax creeps **3 meters forward** into the shadow of a coolant tank.
+   * *Success Roll:* Jax keeps all 3 dice for his lower attribute (`2d10` and `1d8`) and rolls them: `[6, 4]` on the d10s and `[3]` on the d8. The highest die is `6`, yielding **6 Success Points**. At half speed (2 SP/meter), Jax creeps **3 meters forward** into the shadow of a coolant tank.
    * *Banking:* Jax spends his second Hit (`8`) from the Action Roll on a **Downgrade Effect** (costing 1 Hit), imposing 1 Downgrade on any guard perception test searching his position!
 3. **The Botched Move (Jax):** Jax attempts to cross the final 3 meters to the vault console. He spends **1 AP** making a second **Agility + Finesse** Complex Test with 1 Downgrade. Jax rolls: `[3, 5, 7]`—**zero Hits!**
    * The Action Roll fails. Jax loses his spent 1 AP.
@@ -286,7 +286,7 @@ With the klaxons screaming, the GM announces that a heavily armed 4-man corporat
 
 The operatives must act decisively to crack the vault and break the lockdown:
 1. **Neutralizing the Witness (Jax):** Jax spends his final **1 AP**, surging from the coolant tank to strike the guard with a concussive melee blow, instantly incapacitating the sentry before he can take cover.
-2. **Cracking the Vault (Silas):** Silas sprints to the vault door. The door has **Lockdown 2** (requiring 3 Hits to open). Silas plugs his cyberdeck into the bypass port, spending **1 AP** to roll **Knowledge (4) + Hacking (3)**. Silas spends a banked **Gambit die**, rolling 5d10: `[4, 8, 9, 10]`—an incredible three Hits! All 3 Hits clear the door's Lockdown rating in a single burst, and the heavy titanium door hiss-swings open.
+2. **Cracking the Vault (Silas):** Silas sprints to the vault door. The door has **Lockdown 3** (requiring 3 Hits to clear). Silas plugs his cyberdeck into the bypass port, spending **1 AP** to roll **Knowledge (4) + Hacking (3)**. Silas spends a banked **Gambit die**, rolling 5d10: `[4, 8, 9, 10]`—an incredible three Hits! All 3 Hits clear the door's Lockdown 3 rating in a single burst, and the heavy titanium door hiss-swings open.
 3. **Grabbing the Prize & Hiding:** Tessa dashes into the vault, scoops the algae canister into her pack (1 AP), while Jax and Silas haul the unconscious guard inside and pull the vault door almost shut, slipping into the dark maintenance crawlspace beneath the floor plates.
 4. **The End of the Round:**
    * The world clock strikes the End of the Round. The elevator doors chime open, and four armored tactical guards pour into the hallway with assault carbines raised.

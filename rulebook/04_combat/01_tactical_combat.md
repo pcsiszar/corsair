@@ -1,179 +1,288 @@
 # Chapter 4: Tactical Combat
 
-In the world of Corsair, conflict is inevitable. Whether facing down a squad of corporate enforcers, battling a
-monstrous alien in the depths of a derelict ship, or engaging in a desperate dogfight in the void of space, combat is a
-thrilling and dangerous part of your adventures.
+In the world of Corsair, conflict is inevitable. Whether serving an arrest warrant on a squad of corporate enforcers, fending off territorial fauna inside a frontier ravine, or trading fire with syndicate smugglers across a cargo bay, combat is a fast and dangerous part of the job.
 
-When a conflict turns violent and every action matters, the game shifts into **Moment to Moment** pacing. The following
-rules govern combat encounters. While you can resolve combat using "theatre of the mind," using a grid-based battle
-map is highly recommended to add tactical depth and clarity to character and enemy positioning.
+When a confrontation turns violent and every second counts, play shifts into **Moment to Moment** pacing. While small skirmishes can be resolved in "theater of the mind," using a grid-based battle map is strongly recommended to keep positioning, range bands, cover, and close-quarters engagements clear at the table.
+
+---
+
+## Combat Rounds & Turn Flow
+
+Every combat encounter follows the core Moment-to-Moment action economy established in Chapter 1:
+
+* **Rounds & Action Points:** Each combat round represents roughly 10 to 15 seconds of frantic action. At the start of every round, all player characters and standard or elite adversaries refill to **3 Action Points (AP)** (Boss adversaries receive 6 to 8 AP as listed in their profiles). Every test—moving, attacking, contesting, or activating gear—costs **1 AP** unless noted otherwise.
+* **Alternating Turns (The 2-AP Swap):** Every round begins with the **Player Turn**. Players act in whatever order they choose, combining maneuvers and setting up tactical openings. Once the active side has spent **2 or more Action Points** and resolved their current action (including all participants of a **Teamwork** action), control passes to the opposing side for the **GM Turn**, alternating back and forth until every combatant has spent their AP or passed.
+* **Contests & Delayed Actions:** Any combatant in range and position can spend **1 AP** out of turn to **Contest** an incoming attack or movement roll, eliminating one of the attacker's highest dice per Hit (`8+`) rolled. Combatants can also spend **1 AP** on their turn to declare a **Delayed Action** with a clear trigger and timing (*Before* or *After* the trigger resolves), executing that action for **0 additional AP** when the trigger occurs later in the round.
+
+---
 
 ## Movement
 
-Navigating the battlefield is crucial for survival. Positioning can determine cover, line of sight, and your ability to
-engage or evade foes.
+Navigating the battlefield is crucial for survival. Smart positioning determines line of sight, cover angles, and your ability to close with or evade hostile fire.
 
-In combat, you can spend **1 Action Point** to move. When you move, you perform a Success Test, typically with Agility,
-then move a number of meters equal to the result, plus your base speed, by default, 4 meters.
+In combat, you can spend **1 Action Point** to move. When you move, you perform a **Success Test**—typically rolling your **Agility** attribute—and move a number of meters equal to your **base speed** (by default, **4 meters**) plus your **Success Points** (the highest single die value rolled on the test, plus any **Crit Effects** activated).
 
-The Success Test is typically made with your **Agility** attribute, representing your ability to run, climb, and vault
-across the terrain. The GM may call for a different attribute based on the situation (e.g., Strength for climbing a
-sheer cliff).
+While **Agility** governs standard sprinting, vaulting, and footwork, the Game Master may call for a different Attribute Pair when the terrain demands it (such as **Strength** to haul yourself up a sheer rock face) or when you activate specialized mobility gear (such as **Mobility + Agility** with a jetpack).
 
 ### Movement on a Grid
 
-For ease of play, it is recommended to use a grid with squares or hexes representing an **4 meter diameter circle**.
-When using a grid, your movement is calculated as follows:
+When playing on a tactical map, each square or hex represents a **4-meter diameter space**. Grid movement is calculated in two steps:
 
-* Your base speed of 4 meters translates to **1 space**.
-* Your Success Test adds additional movement. You divide the number of meters rolled on your test by four, rounding up
-  and move an additional number of spaces equal to the result.
+* Your default base speed of 4 meters translates to **1 space**.
+* Your Success Test adds extra distance: divide your **Success Points** (the extra meters rolled on the test) by four, rounding up, and move that many additional spaces.
 
-This means a single move action can cover a maximum of 16 meters (4 spaces). Since a player can spend multiple Action
-Points on movement, the potential distances can be significant.
-
-### Verticality
-
-Since the world is not a 2D plane, you can move up and down as well as left and right. When the situation introduces
-verticality, you can model this by adding more layers of flat horizontal grids on top of each other. These layers are
-separated by 2 meters, and moving up and down between layers is always considered difficult terrain, unless of course,
-you fall. When you fall, more than 2 meters, you take damage equal to three times the number of meters you fell, and the
-damage is not reduced by Protection. Stories in a building while not exactly 2 meters high, roughly correspond to
-layers.
-
-### Flying
-
-Flying is a type of movement that allows you to use your movement to move in the air, as if on solid ground.
-Ascending costs double; this means to ascend 2 meters, you need to use 4 meters of your movement. Moving downwards
-or horizontally while flying uses your movement as if you were on solid ground. You ignore Difficult Terrain while
-flying.
-
-During the turn you lose flight, you can remain in the space you occupy in the air until the end of the turn, and you
-fall to the ground at the end of the turn, taking falling damage if you fell more than 2 meters.
-
-### Contesting Movement
-
-Movement is not always unopposed. A character can attempt to block or trip a creature moving through a space they
-occupy. This is resolved by contesting the moving creature's movement Success Test.
-
-When a creature's movement path takes them through a space occupied by a hostile character, that character can choose to
-contest the movement. The contest follows the standard rules for Contesting a Test:
-
-1. **The Contester Narrates:** The contesting character describes how they are impeding the movement (e.g., tripping
-   them, grabbing them, blocking their path).
-2. **The GM Chooses an Attribute:** The GM selects a relevant Attribute for the contest, such as **Strength** to grab or
-   **Agility** to trip.
-3. **The Contest Roll:** The contester rolls a number of d10s equal to their chosen Attribute.
-4. **Eliminating Dice:** For each success (8+) on the contest roll, the contester eliminates one of the highest dice
-   from the moving creature's movement Success Test roll. If at the end of it the contested Success Test has no dice
-   with 8+, the contested creature is stuck in the same space as the contesting one.
-
-#### Contesting Movement Example
-
-**The Scenario:** Jax is attempting to run past a burly corporate enforcer to reach a control panel. Jax's player spends
-1 Action Point for a move action and makes an **Agility** Success Test to determine the total distance. Jax has an
-Agility of 4 and rolls `[9, 7, 5, 2]`. The highest die is a 9, so he can move his base 3 spaces + 2 extra spaces (from
-the 9, which is 8m, so 2 spaces), for a total of 5 spaces.
-
-The enforcer is standing in a space along Jax's path. As Jax enters the enforcer's space, the GM declares the enforcer
-will contest the movement.
-
-**1. The Contest Roll:** The enforcer has a **Strength** of 5. The GM narrates that the enforcer is attempting to grab
-Jax as he runs by. The enforcer rolls 5d10 for the contest.
-
-**2. The Result:** The enforcer's roll is `[10, 8, 6, 4, 1]`. Two successes (10 and 8).
-
-**3. Eliminating Dice:** The two successes eliminate the two highest dice from Jax's movement roll. Jax's roll was
-`[9, 7, 5, 2]`. The 9 and 7 are eliminated.
-
-**4. Final Outcome:** Jax's movement roll is now `[5, 2]`. The highest die is a 5. Since there are no dice with a result
-of 8 or higher, the contest is successful. Jax's movement ends immediately in the enforcer's space. He is stopped in his
-tracks, unable to reach the control panel this turn.
+With an un-upgraded `d10` pool, a single move action covers up to 14 meters (**4 spaces** on a grid), and even further when enhanced by **Upgrades**, **Crit Effects**, or mobility hardware. Because a character can spend multiple Action Points on movement during a round, an operative who commits to sprinting can cross wide hangars and open plazas rapidly.
 
 ### Difficult Terrain
 
-Not all battlefields are open fields. Movement can be hindered by obstacles, hazardous ground, or changes in
-elevation. This is represented by **Difficult Terrain**.
+Battlefields are rarely clean, flat parade grounds. Rubble, knee-deep mud, tangled undergrowth, low barricades, and elevation changes are treated as **Difficult Terrain**.
 
-When you move through difficult terrain, every 1 meter of progress costs you 2 meters of your speed.
+Moving through Difficult Terrain costs **2 meters of movement for every 1 meter of progress**. On a 4-meter grid, entering a space of Difficult Terrain—or crossing a difficult boundary between two clear spaces, such as vaulting a cargo barrier or clambering onto a raised platform—costs **8 meters (2 spaces)** of movement instead of 4 meters.
 
-On a grid, this means that moving into a space containing difficult terrain (such as mud, dense rubble, or thick
-vegetation) costs **8 meters** of your movement instead of the usual 4 meters. This rule also applies if the *boundary*
-between two otherwise clear spaces is difficult, such as when you are climbing up to a higher ledge or vaulting over a
-barricade.
+### Verticality & Falling
 
-## Space and Occupancy
+Firefights across multi-tier hangars, canyon scaffolding, and station concourses frequently move vertically as well as horizontally. You can model elevation on a battle map by stacking horizontal layers separated by **2 meters** (roughly half a building story per layer). Moving up or down between layers by climbing ladders, stairs, or ledges always counts as **Difficult Terrain**—unless you drop.
 
-In Corsair, combat is dynamic and often close-quartered. A single space on the battle map is not limited to one
-character. Understanding how multiple characters occupy and interact within a single space is key to tactical success.
+Whenever a character falls **more than 2 meters**, they suffer physical damage equal to **3 times the number of meters fallen**. Damage from falling comes from sudden deceleration against the deck and **is not reduced by Protection** from armor, shields, or cover.
 
-A single 4x4 meter space can comfortably house up to **4** standard-sized creatures.  Many actions, especially melee attacks and certain Teamwork maneuvers, will require you to be in the same space as your target or ally.
+### Flying
 
-### Outnumbering
+Certain MANTLE abilities, jetpacks, and winged fauna grant **Flight**, allowing a creature to move through the air using its movement pool while ignoring ground-based **Difficult Terrain**.
 
-Ganging up on a foe is a valid and effective tactic. When you and your allies outnumber your opponents within a single
-space, you gain a significant advantage in melee combat.
+* **Ascending & Descending:** Climbing against gravity costs **double movement** (ascending 2 meters consumes 4 meters of movement), whereas flying horizontally or descending costs normal movement (1 meter per meter).
+* **Losing Flight:** During the turn in which your flight effect ends, you remain aloft in your space until the end of that turn, at which point you drop to the surface below—suffering standard falling damage if you drop more than 2 meters (unless the ability or gear explicitly cushions your landing).
 
-You receive a number of **Upgrades** on your melee attack tests equal to the difference between the number of allied
-creatures and hostile creatures in that space. For example, if 3 allies are in a space with 1 enemy, all allies would
-receive 2 Upgrades (3 - 1 = 2) on their melee attacks against that enemy.
+### Contesting Movement
 
-### Melee
+Hostile combatants do not have to step aside and let an operative sprint past them. Whenever a creature's movement path enters or passes through a space occupied by a hostile combatant, that defender can spend **1 AP** to **Contest** the movement Success Test:
 
-You can attack a creature in the same space as you, or an adjacent space. Melee attacks must use any combination of two separate Physical Attributes. For example, Jax might combine **Strength + Agility** to drive a heavy blade through a pirate's defense, or pair **Agility + Finesse** when aiming a swift, precise knife strike at a weak point in armor. 
+1. **The Contester Narrates:** The defender describes how they physically impede the runner (body-checking them in a doorway, sweeping their legs, or grabbing their harness).
+2. **The GM Chooses an Attribute:** The GM calls for a relevant Simple Test, such as **Strength** to grab and hold or **Agility** to trip and cut off an angle.
+3. **Eliminating Dice:** Each Hit (`8+`) on the Contest Roll removes one of the highest dice from the runner's movement Success Test pool. If no `8+` dice remain in the movement roll after the contest, the runner's advance stalls immediately and their movement ends inside the contester's space.
 
-When you attack a creature in an adjacent space, you move into it, provided it holds less than 4 creatures. If it does, you simply perform the attack from your current space, but as if you, and all your allies in your space were in the space of the creature you attacked (for outnumbering purposes).
+> #### Example: Contesting Movement
+> Jax needs to sprint past a burly syndicate enforcer to reach an airlock control panel. Jax spends **1 AP** on a move action and rolls an **Agility (4)** Success Test: `[9, 7, 5, 2]`. His highest die is `9`, giving him his 4-meter base speed + 9 meters = 13 meters of movement—on a grid, **1 base space + 3 extra spaces** (`9 ÷ 4`, rounded up) for **4 spaces** total.
+>
+> As Jax enters the enforcer's space along his route, the GM spends **1 AP** for the enforcer (**Strength 5**) to lunge out and grab Jax's webbing. Rolling `5d10`, the enforcer gets `[10, 8, 6, 4, 1]`—two Hits (`10` and `8`), eliminating Jax's `9` and `7` and leaving `[5, 2]`. With zero `8+` dice left in his movement pool, Jax is stopped dead in the enforcer's space, locked in Close Quarters Combat short of the panel.
+
+---
+
+## Space, Occupancy & Creature Size
+
+A single 4-by-4-meter grid space is wide enough for dynamic close-quarters brawling rather than locking a single combatant into rigid isolation. Up to **4 standard-sized creatures** can occupy the same space at once, and many melee strikes and Teamwork maneuvers require sharing a space with your target or allies.
 
 ### Creature Size
 
-Not all beings are the same size as a typical humanoid. The capacity of a space is affected by the size of the
-creatures within it.
+Larger combatants and machines consume additional occupancy inside a 4-meter space:
 
-* **Large** creatures (like a hulking alien brute) take up the space of **2** standard creatures.
-* **Huge** creatures (like a small vehicle or monstrous beast) take up the space of **4** standard creatures.
+* **Standard:** Humanoid operatives, regular infantry, and pack predators count as **1** occupant.
+* **Large:** Hulking shock-troopers, heavy vault constructs, and armored megafauna count as **2** standard creatures.
+* **Huge:** Combat walkers, light vehicles, and apex behemoths count as **4** standard creatures (filling an entire 4-meter space on their own).
 
-Some truly massive creatures may be so large that they occupy multiple spaces at once. In these cases, different parts
-of the creature (like a giant limb or a tail) might extend into adjacent spaces, counting as a Large or Huge entity in
-each of those spaces for the purposes of capacity and targeting.
+Truly colossal entities may span multiple spaces simultaneously, with limbs, prows, or tails counting as Large or Huge occupants across several adjacent spaces for targeting and capacity.
 
 ### Entering Full Spaces & Climbing Larger Units
 
-When a creature attempts to move into a space that does not have enough remaining capacity to hold it, how it enters depends on its size relative to the occupants already there:
+When a combatant tries to move into a space that lacks enough open capacity to hold them, resolution depends on their relative size:
 
-* **Climb a Larger Unit:** If a creature in the space is at least **one size category larger** than you (such as a standard-sized Corsair moving into a **Large** or **Huge** enemy's space), you may spend **1 Hit** from your movement **Success Test** to climb directly onto it. While perched on top of the larger unit, you share its space without counting against the space's capacity and **move along with the larger unit** whenever it moves.
-* **Shove an Equal-Sized Unit:** Against an occupant of the **same size**, you must spend a **Hit** during your movement test to trigger a **Push Effect**, shoving them out of the space to make room. If you do not push them out, you cannot enter the full space.
-* **Automatically Shove Smaller Units:** If you are **larger** than the occupants (such as a **Huge** combat walker or apex behemoth moving into a space held by standard-sized infantry), you **automatically shove** the smaller creatures out of the space in the direction of your movement unless they stop you using **Contesting Movement**.
+* **Climb a Larger Unit:** If an occupant in the space is at least **one size category larger** than you (such as a Corsair rushing a **Large** or **Huge** adversary), you may spend **1 Hit** from your movement **Success Test** to clamber directly onto it. While perched on the larger unit, you share its space without counting against room capacity and **move along with it** whenever it repositions.
+* **Shove an Equal-Sized Unit:** Against an occupant of the **same size**, you must spend **1 Hit** from your movement test on a **Push Effect**, shoving them 4 meters (1 space) out of the space to clear room. Without pushing an occupant out, you cannot enter the full space.
+* **Automatically Shove Smaller Units:** If you are **larger** than the occupants (such as a **Huge** combat walker striding into standard infantry), you **automatically shove** smaller creatures out of the space along your direction of travel unless they stop you by **Contesting Movement**.
 
-**Terrain Collision:** Whenever a shoved or pushed creature cannot move in the direction it is pushed because solid terrain—such as a bulkhead, wall, or cliff face—blocks its path, it slams into the obstacle. If the push came from an attack, add a flat **+3 damage** per blocked 4-meter push directly to the attack's damage total (reduced by Protection once as part of the attack). If the push came from a non-damaging movement shove, the creature takes **damage equal to the Success Points of the movement test** (reduced by Protection as normal).
+**Terrain Collision:** Whenever a shoved or pushed creature cannot move into the destination space because solid terrain—such as a bulkhead, pillar, or cliff wall—blocks its path, it slams into the obstacle. If the push came from an attack, add a flat **+3 damage** per blocked 4-meter push directly to the attack's damage total (reduced by Protection once as part of the attack). If the push came from a non-damaging movement shove, the target suffers physical **damage equal to the Success Points of the movement test** (reduced by Protection as normal).
 
-## Close Quarters Combat (CQC)
+---
 
-Combat in Corsair often gets personal. When you are in the same space as a hostile creature, you are considered to be in
-**Close Quarters Combat (CQC)**. This state has significant implications for ranged weaponry.
+## Melee Combat
 
-* **Firing in CQC:** If you attempt to fire a ranged weapon while you are in CQC (i.e., there is an enemy in your
-  space), you suffer **2 Downgrades** to your attack test.
+Close-quarters fighting in *Corsair* is fast, brutal, and decisive. Spending **1 AP** lets you make a melee attack against a hostile target in **your own space** or an **adjacent space**, resolved as a **Complex Test**:
 
-* **Firing into CQC:** If you are outside of a melee but fire into a space where allies and enemies are engaged in CQC,
-  you suffer **1 Downgrades** to your attack test. The chaotic swirl of melee combat makes it hard to get a clean shot
-  without hitting a friend.
+* **Stepping into the Fray:** When you make a melee attack against a target in an adjacent space, you automatically step into their space as part of the strike, provided their space holds fewer than 4 standard occupants. If the target's space is already full, you deliver the strike across the boundary from your current space—counting yourself and all allies in your space as if you were inside the target's space for **Outnumbering**.
+* **Outnumbering:** Ganging up on an isolated foe grants a decisive edge. Whenever your side outnumbers hostile occupants within a space, you and your allies gain **Upgrades** on melee attack tests equal to the difference between allied and hostile creatures there (for example, 3 Corsairs sharing a space with 1 syndicate bruiser each gain `3 - 1 =` **2 Upgrades** on melee attacks).
 
-## Cover
+### Melee Attribute Pairs & Damage Types
 
-Taking cover is a fundamental tactic for surviving a firefight. Many objects and environmental features can provide
-cover, offering protection from incoming attacks. When a character is in a space that contains a source of cover (like a
-large crate, a sturdy pillar, or a low wall), they can use it to gain a bonus to their Protection. This bonus stacks
-with Protection from armor and provides a flat reduction to incoming damage. This bonus only applies against attacks
-originating from *outside* of the character's current space.
+Every melee attack pairs **two separate Physical Attributes** chosen from **Strength**, **Agility**, and **Finesse** (you cannot pair the same Physical Attribute with itself on a standard melee strike). While you are always free to narrate any physical combination that fits the fiction, melee weapons are engineered around three **Damage Types**, each tied to a **Favored Attribute Pair**:
 
-There are three levels of cover:
+* **Piercing (Agility + Finesse):** Swift, pinpoint thrusts into armor seams, joints, and visor gaps.
+* **Slashing (Agility + Strength):** Wide, sweeping cleaves combining footwork momentum with heavy cutting power.
+* **Striking (Strength + Finesse):** Controlled, bone-cracking blunt impacts driven by leverage and placement.
 
-* **Light Cover:** (+1 Protection) A small object that offers partial concealment, like a thin pipe or a small barrel.
-* **Medium Cover:** (+2 Protection) A solid object that can hide a significant portion of your body, like a large
-  engine block or a thick metal bulkhead.
-* **Heavy Cover:** (+3 Protection) A large, highly durable object that can almost completely conceal you, like a
-  fortified bunker wall or the corner of a building.
+**Favored Pair Damage Bonus:** Whenever you attack using your weapon's **Favored Attribute Pair**, you add a bonus to your damage equal to the **lower Attribute** in that pair, stacked directly on top of your **Success Points**, any **Crit Effects**, and the weapon's flat **Damage Bonus**. Unarmed strikes work the same way with `+0` flat weapon Damage Bonus unless enhanced by Traits (such as *Striker*) or MANTLE hardware.
 
-### Destroying Cover
+### Dual Wielding Melee Weapons
 
-Cover can be destroyed. Light, Medium, and Heavy Cover have 12, 24, and 36 health segments and an innate Protection of 4, 8, and 12 respectively when directly targeted. Attacking cover is a Success Test instead of a Complex one. For every 12 damage the cover takes, its provided Protection benefit is reduced by 1. Specialized breaching charges, anti-materiel weapons, and demolition explosives specifically ignore cover's innate Protection.
+An operative holding a **one-handed (`1H`)** melee weapon in each hand—meeting each weapon's **Minimum Strength** score individually—combines the offensive pressure of both blades or clubs:
+
+* **Combined Damage Bonus:** Add the flat **Damage Bonus** of both wielded `1H` weapons together on every melee attack.
+* **Leading Weapon:** Declare which of your two weapons is leading the strike to set the attack's **Damage Type** (*Piercing*, *Slashing*, or *Striking*) and its corresponding **Favored Attribute Pair** (adding the lower Attribute to damage as normal when attacking with that favored pair).
+
+---
+
+## Ranged Combat
+
+From compact polymer holdout pistols to magnetic-assisted anti-materiel rifles, ranged combat is governed by distance, burst control, and line of fire. Firing a ranged weapon costs **1 AP** and is resolved as a **Complex Test** pairing your character's **Finesse** with the weapon's **Accuracy** at your target's distance (**Accuracy + Finesse**):
+
+1. **Check Range Band & Accuracy:** Measure the distance to your target to find the firearm's **Accuracy** rating at that Range Band.
+2. **Action Roll:** Roll dice equal to the **higher** of your **Finesse** or the weapon's **Accuracy** (applying situational Upgrades and Downgrades). At least one Hit (`8+`) lands the shot, while extra Hits can fuel Action Effects such as **Chain** or **Upgrade**.
+3. **Success Roll:** Select dice from your Action Roll pool equal to the **lower** Attribute (carrying over upgraded `d12`s first) and **roll them**. Your highest rolled die sets your base **Success Points**, plus any **Crit Effects** (`+2 SP` per Hit) and the weapon's flat **Damage Bonus**.
+
+### Range Bands
+
+Every firearm lists an **Accuracy Array** of four numbers (*Short / Medium / Long / Extreme*) corresponding to the four tactical Range Bands:
+
+| Range Band | Grid Spaces | Distance | Typical Engagement Zone |
+| :--- | :---: | :---: | :--- |
+| **Short Range (S)** | `0–5 spaces` | `0–20 m` | Tight ship corridors, airlocks, small rooms, and point-blank breaches. |
+| **Medium Range (M)** | `6–12 spaces` | `24–48 m` | Cargo bays, hangar decks, streets, and station concourses. |
+| **Long Range (L)** | `13–20 spaces` | `52–80 m` | Exterior hull gantries, transit tunnels, and open plazas. |
+| **Extreme Range (E)** | `20+ spaces` | `80+ m` | Canyon rims, badlands approaches, and high-perch overwatch. |
+
+A dash (`-`) in a firearm's Accuracy array indicates the weapon's spread or projectile drop renders it unable to effectively attack targets at that Range Band. (An Accuracy of `0` can still be fired if your **Finesse** scores a Hit on the Action Roll, though `0` kept dice on the Success Roll means you would need to spend a **Gambit** die during the Success Roll to generate Success Points beyond the weapon's flat Damage Bonus.)
+
+### Rate of Fire (RoF)
+
+A firearm's **Rate of Fire (RoF)** measures its cyclic speed, recoil recovery, and burst volume. Mechanically, **RoF sets the strict upper limit on the combined number of Crit Effects and Chain Effects** you can activate on a single ranged attack:
+
+* **Single-Shot Heavy Hitters (`RoF 0`):** Heavy revolvers, pump trench shotguns, battle rifles, and bolt sniper rifles rely on high flat Damage Bonuses rather than rapid bursts; they **cannot** activate RoF-based **Crit Effects** or **Chain Effects**.
+* **Semi-Auto & Burst Platforms (`RoF 1–2`):** Service pistols, DMRs, combat shotguns, SMGs, and assault rifles allow **1 to 2** combined Crits or Chains per attack.
+* **Automatic Suppression & Rotary (`RoF 3–4`):** Tactical SMGs, squad automatic weapons, heavy machine guns, and rotary autocannons allow up to **3 to 4** combined Crits or Chains, letting gunners either focus devastating bursts onto a hard target or sweep multiple enemies across the same Range Band.
+
+*(Remember that when using a **Chain Effect** with a firearm, every chained secondary target must be within the **same Range Band** as the primary target.)*
+
+### Close Quarters Combat (CQC)
+
+Whenever you share a 4-meter space with at least one active hostile creature, you are locked in **Close Quarters Combat (CQC)**, making long guns awkward to bring to bear and turning outside gunfire into a hazard for allies:
+
+* **Firing in CQC (`3 Downgrades`):** Making a ranged attack while an active enemy occupies your space suffers **3 Downgrades**.
+* **Firing into CQC (`2 Downgrades`):** Firing from outside into a space where allies and enemies are engaged together in CQC suffers **2 Downgrades**.
+
+### Dual Wielding Firearms
+
+An operative holding a **one-handed (`1H`)** sidearm in each hand can unleash a hail of close-range fire at the cost of sight alignment:
+
+* **Combined Firepower:** Add both the flat **Damage Bonus** and the **Rate of Fire (RoF)** of the two `1H` firearms together for the attack.
+* **Worse Accuracy:** Resolve the attack test using the **lower (worse) Accuracy** rating between the two wielded sidearms at your target's Range Band.
+
+---
+
+## Area Attacks & Explosives
+
+Explosive ordnance, chemical dispersal canisters, Boss shockwaves, and wide-arc MANTLE abilities hit whole spaces rather than single combatants.
+
+* **Targeting & Shared Roll (`1 AP`):** Hand-thrown grenades target any space within **Short Range (`0–5 spaces`)**, while dedicated shoulder or tube launchers extend delivery out to **Medium**, **Long**, or **Extreme Range**. Instead of rolling a Complex Test, an Area Attack resolves with a **single shared Success Test**—rolling a pure **Ordnance (X)** dice pool for explosives (without pairing a character Attribute) or the specified MANTLE/NPC Attribute—applied against every creature inside the blast radius or target spaces.
+* **Blast & Crit Scaling:** Extra Hits (`8+`) rolled on an Area Attack's Success Test can be sacrificed for **Crit Effects** (`+2` damage per Hit by default). High-explosive munitions with the **Blast (X)** property replace that bonus, adding **`+X` damage per Hit spent** instead of `+2`.
+* **Contesting Area Attacks:** Every creature caught in the affected area may individually spend **1 AP** to **Contest** the roll (such as rolling **Agility** to dive behind a bulkhead or **Strength** to brace against a concussive blast). Your Contest Hits eliminate the highest dice from **your own personal copy** of the attacker's roll rather than removing dice for everyone else. If your Contest eliminates every `8+` die from your personal copy, you take **0 damage** and ignore any secondary rider (such as a Push or Stun); otherwise, you take damage from the highest remaining die on your copy, and only un-eliminated Hits on your copy can fuel **Crit** or **Blast** bonuses against you.
+* **Source Interception:** Dedicated area-defense hardware that intercepts a projectile mid-flight—such as an **APS Beacon** rolling its free **Intercept** reaction—is the sole exception: its Contest Hits remove dice from the **shared pool for everyone** in the blast zone, destroying the munition outright if all `8+` dice are eliminated.
+
+---
+
+## Cover, Protection & Battlefield Triage
+
+Surviving a firefight in the Sphere means putting solid steel between yourself and incoming slugs, managing your armor layers, and getting downed crewmates back on their boots before a wound turns fatal.
+
+### Cover & Destroying Cover
+
+Crates, structural pillars, engine blocks, and bulkhead corners provide **Cover** to combatants occupying their space. Cover grants a flat bonus to **Protection** that stacks directly with worn armor and held shields, applying **only against attacks originating from outside the defender's space**:
+
+* **Light Cover (`+1 Protection`):** Partial barriers such as thin pipes, light barrels, or console desks (`12 HP`, Innate Protection `4`).
+* **Medium Cover (`+2 Protection`):** Solid barriers such as heavy freight crates, industrial machinery, or thick railings (`24 HP`, Innate Protection `8`).
+* **Heavy Cover (`+3 Protection`):** Fortified bunker walls, structural hull ribs, or armored blast shields (`36 HP`, Innate Protection `12`).
+
+**Destroying Cover:** Cover can be chewed apart by concentrated fire. Directly targeting cover resolves as a **Success Test** rather than a Complex Test, subtracting the cover's **Innate Protection** (`4`, `8`, or `12`). For every **12 damage** the cover suffers, its Protection bonus drops by **1** until demolished. Specialized breaching charges, demolition explosives, and anti-materiel weapons completely ignore cover's Innate Protection.
+
+### Protection Stacking & Marking Damage
+
+Whenever an attack lands, combine your worn **Armor Protection**, held **Shield bonus**, and applicable **Cover bonus** (plus any situational armor property such as **Blast-Dampened** `+2` against Area Attacks) into a single flat **Protection** total and subtract it from the incoming physical damage:
+
+* **Non-Player Characters:** Standard, Elite, and Boss adversaries subtract their Protection and deduct remaining damage directly from their flat **Health (HP)** pool, dropping at `0 HP`.
+* **Player Characters:** Operatives mark remaining physical damage onto their three sequential **Physical Condition Tracks** (`4 + Endurance` segments each, detailed in Chapter 2). Filling a Track with **Light Wounds** marks one Physical Attribute as **Impaired** (`1 Downgrade`); overflow damage on a filled Track converts Light Wounds into **Aggravated Wounds**, and filling a Track entirely with Aggravated Wounds leaves that Attribute **Crippled** (`2 Downgrades`).
+
+### Downed Operatives & Mid-Fight Triage
+
+If all three of an operative's Physical Condition Tracks fill with any mix of Light and Aggravated Wounds, they collapse **Unconscious** and cannot act. If every segment across all three Physical Tracks fills completely with **Aggravated Wounds**, the operative **Dies**.
+
+In the middle of Moment-to-Moment combat, an ally in the same or an adjacent space can get a fallen comrade back into the fight by spending **1 AP** on battlefield triage—such as applying a **Field Medi-Kit** or **Trauma Rig** (**Medicine + Knowledge** Success Test) or activating restorative MANTLE abilities (like a Hazard's *Bio-Gel*, a Weaver's *Heal*, a Conduit's *Restoration* package, or a Pilot's *First Aid* and *Trauma Protocol*). Clearing even **1 segment** from a downed operative's Physical Condition immediately restores consciousness so they can act again on their turn.
+
+---
+
+## Combat Walkthrough: The Dockside Warrant Breach
+
+To see how movement, range bands, favored melee pairs, squad volleys, ordnance blasts, and CQC penalties lock together in live play, follow this breach inside Bay 14 of **Port Zenith**, where **Jax**, **Tessa**, and **Silas** execute an ICC seizure warrant against an **Iron Fang** smuggling crew loading illegal coilgun parts.
+
+### The Combatants
+
+* **The Corsairs (3 AP each per round, acting first):**
+  * **Jax (Frontline Breacher):** Strength 4, Agility 3, Finesse 4. Wears an **Armored Jacket** (`Protection 3`) and carries a **Riot Shield** (`+2 Protection`, total **Protection 5**), a **Boarding Axe** (*Slashing: Agility + Strength*, `+2 Dmg Bonus`), and a **Heavy Revolver** (`Acc 3/2/1/-`, `RoF 0`, `+2 Dmg Bonus`).
+  * **Tessa (Assault Support):** Agility 4, Finesse 4, Instinct 3. Wears **Light Combat Armor** (`Protection 4`) behind a low loader (**Light Cover `+1`**, total **Protection 5**), armed with an **Assault Carbine** (`Acc 3/3/2/1`, `RoF 2`, `+2 Dmg Bonus`), a **Tactical Grenade Rig**, and a **Grenade Launcher Rig** (*Delivery: Medium Range*).
+  * **Silas (Overwatch Marksman):** Finesse 5, Instinct 4, Agility 3. Positioned on an elevated catwalk `14 spaces (56m — Long Range)` back with a **Designated Marksman Rifle (DMR)** (`Acc 1/3/5/3`, `RoF 1`, `+4 Dmg Bonus`).
+* **The Smugglers (GM):**
+  * **Underworld Bruiser (Elite, Tier 2):** `Phys 3 | Ment 3`, `20 HP`, `3 AP`, `Protection 2`, armed with a **Trench Shotgun** (`Acc 4/2/-/-`, `DMG +1`) and **Boarding Axe** (`Melee DMG +2`), standing `3 spaces (12m — Short Range)` ahead of Jax behind cargo crates (**Medium Cover `+2`**).
+  * **Underworld Enforcer Squad (3 Standard Tier 2 Members sharing 1 space):** `Phys 3 | Ment 3`, `12 HP` each, `3 AP` each, `Protection 1`, `Compact SMGs` (`Acc 4/3/1/-`, `DMG +1`), hunkered behind freight containers (**Medium Cover `+2`**, total **Protection 3** vs outside fire) `7 spaces (28m — Medium Range)` from Tessa.
+
+---
+
+### Round 1 — Player Turn 1 (2 AP Spent: Closing & Melee Cleave)
+
+* **Jax (1 AP — Move):** Jax sprints out to pin the Bruiser before he can flank Tessa. Rolling an **Agility (3)** Movement Success Test (`3d10`), Jax gets `[9, 6, 3]`. His highest die is `9`, granting `4m base + 9m = 13 meters`—on the 4m grid, **1 base space + 3 extra spaces** (`9 ÷ 4`, rounded up) = **4 spaces** available. Jax advances `2 spaces (8m)` to the space adjacent to the Bruiser. *(Jax: 2 AP remaining)*
+* **Jax (1 AP — Melee Attack):** Jax swings his **Boarding Axe** using its favored Slashing pair (**Agility 3 + Strength 4**), automatically stepping into the Bruiser's space (entering **CQC** and bypassing the Bruiser's Medium Cover, which only blocks attacks from *outside* the space).
+  * **Action Roll:** Rolling higher Attribute **Strength 4** (`4d10`), Jax gets `[9, 8, 5, 3]`—two Hits!
+  * **Bruiser (Reaction — 1 AP Parry Contest):** The Bruiser spends `1 AP` to parry with **Phys 3** (`3d10`), rolling `[8, 5, 2]`. One Hit (`8`) removes Jax's `9`, leaving `[8, 5, 3]`. One Hit still stands—Jax's axe breaks past the guard! *(Bruiser: 2 AP remaining)*
+  * **Success Roll:** Jax keeps `3` dice from his Action Roll pool (lower Attribute **Agility 3**) and rolls `[8, 6, 4]`, scoring **8 Success Points**.
+  * **Damage:** `8 SP` + `3` (Favored Pair bonus: lower Attribute Agility 3) + `2` (Boarding Axe Dmg Bonus) = **13 damage**. The Bruiser's **Protection 2** reduces this to **11 net damage**, dropping him to `9/20 HP`! *(Jax: 1 AP remaining)*
+
+*Having spent 2 AP (Jax 2), control swaps to the GM.*
+
+---
+
+### Round 1 — GM Turn 1 (3 AP Squad Action: Coordinated SMG Volley)
+
+* **Enforcer Squad (1 AP × 3 members = 3 AP total):** Seeing Jax tied up, all three Enforcers fire a **Teamwork Volley** at Tessa from Medium Range (`7 spaces`, where their SMGs have `Acc 3`, rolling `3d10` each):
+  * **Enforcer A** rolls `[9, 8, 2]` (two Hits); **Enforcer B** rolls `[6, 5, 3]` (zero Hits); **Enforcer C** rolls `[8, 4, 1]` (one Hit).
+  * **Teamwork Swap:** Enforcer A swaps their extra `8` to Enforcer B for `6`, giving all three shooters a Hit (`[9, 6, 2]`, `[8, 5, 3]`, `[8, 4, 1]`).
+  * **Tessa (Reaction — 1 AP Evasion Contest):** Benefiting from **Defender's Advantage**, Tessa rolls **Agility 4** (`4d10`) *after* their swap: `[10, 8, 6, 3]`—two Hits! She targets Enforcer A's `9` and Enforcer B's `8`, knocking *both* shooters down to zero `8+` dice so neither can advance to a Success Roll! *(Tessa: 2 AP remaining)*
+  * **Enforcer C Success Roll:** Only Enforcer C keeps and rolls `3d10`, getting `[7, 5, 2]` for `7 SP + 1 DMG Bonus =` **8 damage**. Tessa's **Protection 5** (`4` Armor + `1` Light Cover) absorbs 5, leaving her with just **3 Light Wounds** on Physical Track I.
+
+*Because the 3-member squad spent 3 AP collectively (exceeding the 2-AP turn threshold), the GM Turn ends immediately and control returns to the players.*
+
+---
+
+### Round 1 — Player Turn 2 (2 AP Spent: Frag Launch & Marksman Kill)
+
+* **Tessa (1 AP — Area Attack Ordnance):** Loading a **Frag Munition** (`Ordnance 4, Blast 3, 8m Radius`) into her **Grenade Launcher Rig** (*Delivery: Medium Range*), Tessa fires directly into the Enforcer Squad's container nest `7 spaces` away. She rolls a single shared **Ordnance (4) Success Test** (`4d10`): `[10, 9, 8, 4]`—three Hits!
+  * **Individual AoE Contests (`1 AP` each):** All three Enforcers spend `1 AP` to dive for cover (`3d10` **Phys 3**) against *their own personal copy* of `[10, 9, 8, 4]`:
+    * **Enforcer A** rolls `[9, 8, 8]`—three Hits! All three `8+` dice are wiped from A's copy, so Enforcer A dives behind a steel bulkhead for **0 damage**.
+    * **Enforcer B** rolls `[8, 4, 2]`—one Hit, removing `10` from B's copy and leaving `[9, 8, 4]`. Highest die `9` + one **Blast 3** Hit (`+3`) = `12 damage`; minus **Protection 3** (`1` Armor + `2` Medium Cover) = **9 net damage** (`3/12 HP` left).
+    * **Enforcer C** rolls `[6, 5, 1]`—zero Hits! Highest die `10` + two **Blast 3** Hits (`+6`) = `16 damage`; minus **Protection 3** = **13 net damage**, dropping Enforcer C (`0/12 HP`) outright! *(Tessa: 1 AP remaining)*
+* **Silas (1 AP — Ranged Attack):** From `14 spaces` (**Long Range**), Silas lines up his **DMR** (`Acc 5` at Long Range, `RoF 1`, `+4 Dmg Bonus`) on the staggered **Enforcer B** (`3/12 HP`).
+  * **Action Roll:** Pairing **Finesse 5 + Accuracy 5** (`5d10`), Silas rolls `[9, 8, 6, 5, 2]`—two Hits! He spends his extra `8` Hit on an **Upgrade Effect**, stepping one kept die up to a `d12`.
+  * **Success Roll:** Keeping all `5` dice (`1d12 + 4d10`), Silas rolls `[11]` on the `d12` and `[8, 6, 4, 3]` on the `d10`s. Highest die `11` + one **Crit Effect** (`+2 SP`, hitting the DMR's `RoF 1` cap) + `+4` DMR Bonus = **17 damage** (`14 net damage` after Protection 3), taking Enforcer B out cleanly! With only **1 surviving member** left, the Enforcer Squad immediately **disbands**. *(Silas: 2 AP remaining)*
+
+*Having spent 2 AP (Tessa 1, Silas 1), control passes to the GM.*
+
+---
+
+### Round 1 — GM Turn 2 (2 AP Spent: Point-Blank CQC Desperation)
+
+* **Underworld Bruiser (1 AP — Melee Strike):** Trapped in **CQC** with Jax at `9/20 HP`, the Bruiser swings back (`3d10`), rolling `[8, 6, 4]`—one Hit.
+* **Jax (Reaction — 1 AP Parry Contest):** Jax spends his last `1 AP` to block with **Strength 4** (`4d10`): `[9, 5, 4, 2]`, knocking out the Bruiser's `8` on his Riot Shield! *(Jax: 0 AP remaining)*
+* **Underworld Bruiser (1 AP — Firing in CQC):** Out of melee openings, the Bruiser tries to hip-fire his **Trench Shotgun** (`Acc 4` at Short Range) point-blank while still in **CQC**—incurring **3 Downgrades** (`1d10 + 3d8`)! He rolls `[6]` on the `d10` and `[7, 5, 3]` on the `d8`s: zero Hits as Jax's shield knocks the muzzle skyward.
+
+With two smugglers down, Silas covering the deck from high overwatch, and Tessa still holding 1 AP with her carbine leveled, the battered Bruiser and the lone surviving Enforcer drop their weapons onto the deck plates and surrender to the warrant.
+
+---
+
+## Summary: Tactical Combat Reference
+
+| Combat Action / State | Cost / Modifier | Resolution & Key Rules |
+| --- | --- | --- |
+| **Move** | `1 AP` (Success Test) | `Base Speed (4m / 1 space) + Success Points` (`ceil(SP / 4)` extra spaces on 4m grid). |
+| **Difficult Terrain / Climb** | `2m` per `1m` (`2 spaces`) | Applies to rubble, mud, barriers, and `2m` vertical layer climbs. Falling `>2m` deals `3 × m` unmitigated dmg. |
+| **Space Occupancy** | Max `4` standard / space | **Large** = `2`; **Huge** = `4`. Spend `1 Hit` on move to climb larger unit or shove equal-sized unit (`+3` dmg if blocked on attack). |
+| **Melee Attack** | `1 AP` (Complex Test) | Two separate Physical Attributes vs same/adjacent space. **Outnumbering** grants `Allies − Enemies` **Upgrades**. |
+| **Favored Melee Pair** | `+Lower Attribute` Dmg | **Piercing:** `AGI + FIN` · **Slashing:** `AGI + STR` · **Striking:** `STR + FIN`. Dual `1H` adds both flat Dmg Bonuses. |
+| **Ranged Attack** | `1 AP` (Complex Test) | **Accuracy + Finesse** at target Range Band (**S:** `0–5` · **M:** `6–12` · **L:** `13–20` · **E:** `20+` spaces). |
+| **Rate of Fire (RoF)** | Caps `Crit + Chain` | Combined Crits + Chains cannot exceed **RoF** (`RoF 0` = none). Dual `1H` adds Dmg & RoF, uses worse Accuracy. |
+| **Close Quarters (CQC)** | `3` or `2 Downgrades` | Enemy in your space = CQC. **Firing in CQC:** `3 Downgrades`. **Firing into CQC:** `2 Downgrades`. |
+| **Area Attack / Ordnance** | `1 AP` (Success Test) | Shared roll vs all in zone (**Blast X** = `+X` dmg/Hit). Targets Contest vs **personal copy**; **APS** contests shared pool. |
+| **Cover & Protection** | `+1 / +2 / +3` Prot | Light (`12 HP`), Med (`24 HP`), Heavy (`36 HP`) vs outside fire; stacks with Armor + Shield. Triage (`1 AP`) revives unconscious PCs. |

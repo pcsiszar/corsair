@@ -51,8 +51,8 @@ Used when an action requires determining both **if it succeeds** and **how well 
 1. **Action Roll**: Roll d10s equal to the **higher** Attribute in the pair.
    * If the highest die is **7 or lower**, the action **fails**.
    * If at least one die is **8 or higher**, the action **succeeds**, and you proceed to the Success Roll.
-2. **Success Roll**: Take a number of dice from the successful roll equal to the **lower** Attribute in the pair.
-   * The highest single die value among these selected dice represents your **Success Points**.
+2. **Success Roll**: Select a number of dice from your Action Roll pool equal to the **lower** Attribute in the pair (allowing you to carry over upgraded `d12`s and leave behind downgraded `d8`s whenever possible) and **roll them**.
+   * The highest single die value rolled among these selected dice represents your **Success Points**.
 
 ---
 
@@ -60,8 +60,9 @@ Used when an action requires determining both **if it succeeds** and **how well 
 
 Used when an action is **guaranteed to succeed**, but the **degree or quality of success** varies based on available time or effort.
 
-* **Dice Pool**: Roll d10s equal to the **higher** Attribute in the pair.
+* **Dice Pool**: Roll d10s equal to the **higher** Attribute in the pair (never the lower—including Short/Long Rest `Endurance + Willpower` tests).
 * **Resolution**: The highest single die value in the pool becomes your **Success Points** measuring how effectively the action was performed.
+* **Tactical Movement**: Spending `1 AP` to move uses a Movement Success Test (typically `Agility`), moving **Base Speed (default 4 meters / 1 space) + Success Points** (on a 4m grid, `1 space + ceil(Success Points / 4)` spaces).
 
 ---
 
