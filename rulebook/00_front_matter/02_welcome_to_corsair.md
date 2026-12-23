@@ -74,13 +74,17 @@ The tactical systems, armaments, voidcraft, and operational downtime that keep C
 
 ### Part IV: Worlds of the Sphere (The Setting & Lore)
 The celestial gazetteer, faction dossiers, and public history of the setting.
-* **Chapter 8 — Planetary Gazetteer:** Macro-engineering of the Sphere, Landfall, the Fume Cluster, the X'ara Cluster, and the lawless Wanabo Frontier.
-* **Chapter 9 — Factions & History:** Dossiers on the Flotilla, Sovereign Colonies, Megacorporations, Civilian Institutions, Underworld Syndicates, Alien Powers, and the 518 AA Timeline.
+* **Chapter 8 — The Sphere:** Macro-engineering of the Sphere, orbital corridors, Landfall and the Fume Cluster, the X'ara Cluster, and the lawless Wanabo Frontier.
+* **Chapter 9 — Factions of the Sphere:** Dossiers on the Flotilla, Sovereign Colonies, Megacorporations, Civilian Institutions, the Corsair Organization, Underworld Syndicates, Alien Powers, and the 518 AA Timeline.
 * **Interlude:** *Space Tourism*
 
 ### Part V: Running the Game & Classified Vault (The GM Section)
 Procedures, campaign structures, threat rosters, high-tier prototypes, and cosmic secrets for the Game Master.
-* **Chapter 10 — GM Operations & Subsystems:** Tracks, Time Management, Social Interactions, Stealth & Infiltration, Investigation & Exploration, and Chases & Pursuits.
-* **Chapter 11 — Adversaries, Contracts & Exotic Hardware:** NPC Creation Guidelines, the Bestiary, Exotic Hardware prototypes and Precursor relics, the procedural Mission Generator, and Open Play Contracts.
+* **Chapter 10 — Running the Game:** Tracks, Time Management, Social Interactions, Stealth & Infiltration, Investigation & Exploration, Chases & Pursuits, and NPC Guidelines.
+* **Chapter 11 — Adversaries, Contracts & Exotic Hardware:** The Bestiary, Adversary Voidcraft, Exotic Hardware prototypes and Precursor relics, and the procedural Mission Generator.
 * **Chapter 12 — The Forbidden Archives:** Strictly confidential Game Master dossier revealing the unredacted cosmic origins of the Sphere, the true history behind the Precursor ruins, and the hidden agendas moving beneath 518 AA.
+
+### Back Matter
+Quick-lookup reference material for play at the table.
+* **Appendix A — Glossary:** Alphabetical reference of mechanical rules terminology and public setting vocabulary across the Sphere.
 

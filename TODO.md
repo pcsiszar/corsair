@@ -24,11 +24,11 @@ This document tracks upcoming design tasks, mechanical alignments, lore expansio
 - [x] **Adversary Voidcraft Section:** Add an enemy/faction starships section to the Bestiary covering non-Newcomer voidcraft (e.g., Scav raider/boarding craft, Orkish ram-prow ships, Ancestral Void-Cutters, autonomous Precursor defense craft).
 - [x] **Private Military / Corporate Security & Rogue Corsairs:** Add Bestiary entries for corporate/private security strike teams and elite Rogue Corsair operatives capable of fielding MANTLE abilities against the players.
 - [x] **Revisit Existing Bestiary:** Audit current adversary stat blocks for balance, properties, and tactical variety.
-- [ ] **Expand Exotic Hardware (Later Pass):** Fill out remaining Exotic Hardware archetypes and higher-tier relics in `11_gm_threats_and_rewards/03_exotic_hardware.md`.
+- [x] **Expand Exotic Hardware (Later Pass):** Fill out remaining Exotic Hardware archetypes and higher-tier relics in `11_gm_threats_and_rewards/03_exotic_hardware.md`.
 
 ## 5. Starting Adventure, Sheets & Back Matter
 - [ ] **Create a Starting Adventure:** Author a ready-to-run introductory Corsair contract demonstrating all three pacing scopes, Keys/Veils/Shrouds, security alarms, and tactical combat.
-- [ ] **Expand Printable Reference Sheets (`sheets/`):** Add missing table reference sheets (such as a Starship / Bridge Actions & Space Combat sheet and a Core Rules / Tactical Combat quick-reference sheet) and sync existing sheets after rule alignments.
-- [ ] **Add a Glossary:** Author a back-matter Glossary of mechanical and setting terms for quick lookup at the table.
+- [x] **Expand Printable Reference Sheets (`sheets/`):** Add missing table reference sheets (such as a Starship / Bridge Actions & Space Combat sheet and a Core Rules / Tactical Combat quick-reference sheet) and sync existing sheets after rule alignments.
+- [x] **Add a Glossary:** Author a back-matter Glossary of mechanical and setting terms for quick lookup at the table.
 - [ ] **Interlude Short Stories:** Review and polish the existing four interludes (`rulebook/interludes/`); only add more if natural/inspired rather than forcing filler stories between every chapter.
-- [ ] **Fix ToC:** Update and fix the Table of Contents for publication.
+- [ ] **Update Affinity ToC & Page Numbers (Post-Layout):** Regenerate the Table of Contents in `00_Front_Matter.afpub` / `Corsair_Core_Rulebook.afbook` once the Starting Adventure, Glossary, and remaining chapter layouts are finalized.

@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corsair — Core Rules & Tactical Combat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&family=Barlow:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+    <style>
+/* ======================================================  TOKENS  */
+:root {
+    --black: #080a0c;
+    --dark: #10131a;
+    --mid: #181c24;
+    --surface: #1d2130;
+    --border: #2a3040;
+    --border-light: #3a4256;
+    --accent: #c8a84b;
+    --accent-dim: #7a6428;
+    --accent-glow: rgba(200, 168, 75, 0.15);
+    --red: #a02828;
+    --red-dim: #5c1616;
+    --cyan: #29b6f6;
+    --green: #4caf50;
+    --text: #ccc7ba;
+    --text-dim: #6a6458;
+    --text-muted: #3e3c36;
+    --stripe: rgba(200, 168, 75, 0.03);
+
+    --font-title: 'Barlow Condensed', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+    --font-mono: 'Share Tech Mono', monospace;
+}
+
+/* ======================================================  RESET  */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 8pt;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--black);
+    color: var(--text);
+    line-height: 1.25;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+/* ======================================================  PRINT STYLES  */
+@page {
+    size: A4 portrait;
+    margin: 3.5mm;
+}
+
+@media print {
+    body {
+        background: #ffffff !important;
+    }
+
+    :root {
+        --black: #ffffff;
+        --dark: #ffffff;
+        --mid: #ffffff;
+        --surface: #ffffff;
+        --border: #888888;
+        --border-light: #cccccc;
+        --accent: #000000;
+        --accent-dim: #333333;
+        --accent-glow: transparent;
+        --red: #8b1a1a;
+        --red-dim: #555555;
+        --text: #000000;
+        --text-dim: #333333;
+        --text-muted: #666666;
+        --stripe: transparent;
+    }
+
+    .page {
+        background: #ffffff !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: none !important;
+    }
+
+    .page::before {
+        display: none !important;
+    }
+
+    .mh-logo {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border: 1px solid #000000 !important;
+        clip-path: none !important;
+        padding-right: 4mm !important;
+        min-width: unset !important;
+    }
+
+    .mh-logo svg {
+        fill: #000000 !important;
+    }
+
+    .card-hd {
+        border-bottom-width: 1px !important;
+    }
+
+    .card-hd svg {
+        fill: #000000 !important;
+    }
+
+    .id-field,
+    .attr-block,
+    .xc-block,
+    .rank-box,
+    .attr-box,
+    .condition-circle,
+    .g-slot,
+    .pip,
+    .pip-box,
+    .d10-footprint,
+    .trait-status .ub {
+        background: #ffffff !important;
+        border-color: #000000 !important;
+        color: #000000 !important;
+    }
+
+    .skill-table th,
+    .eq-table th,
+    .data-table th {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border-bottom: 1px solid #000000 !important;
+    }
+
+    .skill-section-hd td {
+        background: #f0f0f0 !important;
+        color: #000000 !important;
+        border-color: #000000 !important;
+    }
+
+    .fl,
+    .note-line {
+        border-bottom-color: #888888 !important;
+    }
+
+    .badge, .tag {
+        border: 1px solid #000000 !important;
+        color: #000000 !important;
+        background: #ffffff !important;
+    }
+}
+
+/* ======================================================  PAGE CONTAINER  */
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    max-height: 297mm;
+    margin: 0 auto;
+    padding: 3.5mm 4.5mm;
+    background: var(--dark);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hard sci-fi subtle grid background overlay */
+.page::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(200, 168, 75, 0.016) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200, 168, 75, 0.016) 1px, transparent 1px);
+    background-size: 18px 18px;
+    pointer-events: none;
+}
+
+/* ======================================================  MASTHEAD  */
+.masthead {
+    display: flex;
+    align-items: stretch;
+    margin-bottom: 2.5mm;
+    border: 1px solid var(--accent-dim);
+    background: var(--mid);
+    flex-shrink: 0;
+}
+
+.mh-logo {
+    background: var(--accent);
+    color: var(--black);
+    padding: 2mm 3.5mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 0 100%);
+    padding-right: 10mm;
+    min-width: 18mm;
+    flex-shrink: 0;
+}
+
+.mh-logo svg {
+    width: 18px;
+    height: 18px;
+    fill: var(--black);
+}
+
+.mh-logo .logo-text {
+    font-family: var(--font-title);
+    font-weight: 900;
+    font-size: 5.5pt;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    margin-top: 1px;
+}
+
+.mh-title {
+    padding: 2mm 3.5mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mh-title h1 {
+    font-family: var(--font-title);
+    font-weight: 900;
+    font-size: 14pt;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    line-height: 1;
+}
+
+.mh-title .sub {
+    font-family: var(--font-title);
+    font-weight: 300;
+    font-size: 6.8pt;
+    letter-spacing: 0.25em;
+    color: var(--text-dim);
+    text-transform: uppercase;
+    margin-top: 1px;
+}
+
+.mh-meta {
+    border-left: 1px solid var(--border);
+    padding: 2mm 3.5mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 50mm;
+}
+
+.mh-meta label {
+    font-family: var(--font-title);
+    font-size: 5.5pt;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-dim);
+    margin-bottom: 0.5mm;
+}
+
+.fl {
+    border-bottom: 1px solid var(--border);
+    min-height: 4.5mm;
+}
+
+/* ======================================================  LAYOUT GRIDS  */
+.grid-main {
+    display: grid;
+    gap: 2mm;
+    flex: 1;
+    align-items: start;
+}
+
+.grid-1col { grid-template-columns: 1fr; }
+.grid-2col { grid-template-columns: 1fr 1fr; }
+.grid-3col { grid-template-columns: 1fr 1fr 1fr; }
+.grid-split-left { grid-template-columns: 65mm 1fr; }
+.grid-split-right { grid-template-columns: 1fr 65mm; }
+.grid-split-equal { grid-template-columns: 1fr 1fr; }
+
+/* ======================================================  CARDS  */
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    margin-bottom: 2mm;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:last-child {
+    margin-bottom: 0;
+}
+
+.card-hd {
+    background: var(--mid);
+    border-bottom: 1.5px solid var(--accent-dim);
+    padding: 1.2mm 2.2mm;
+    display: flex;
+    align-items: center;
+    gap: 1.5mm;
+    flex-shrink: 0;
+}
+
+.card-hd svg {
+    width: 11px;
+    height: 11px;
+    fill: var(--accent);
+    flex-shrink: 0;
+}
+
+.card-hd h2 {
+    font-family: var(--font-title);
+    font-size: 8pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    flex: 1;
+    line-height: 1;
+}
+
+.card-body {
+    padding: 2mm;
+    flex: 1;
+}
+
+.card-body.no-pad {
+    padding: 0;
+}
+
+/* ======================================================  ATTRIBUTES & STATS  */
+.attr-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5mm;
+}
+
+.attr-block {
+    background: var(--mid);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 1.5mm;
+    padding: 1mm 1.5mm;
+}
+
+.attr-box {
+    width: 7mm;
+    height: 7mm;
+    border: 1.5px solid var(--accent-dim);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-title);
+    font-size: 11pt;
+    font-weight: 900;
+    color: var(--accent);
+    flex-shrink: 0;
+    background: var(--surface);
+}
+
+.attr-meta {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.attr-name {
+    font-family: var(--font-title);
+    font-size: 7pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text);
+    line-height: 1;
+}
+
+.attr-code {
+    font-family: var(--font-mono);
+    font-size: 5.5pt;
+    color: var(--text-dim);
+    margin-top: 1px;
+}
+
+/* ======================================================  PIPS & TRACKERS  */
+.pip-row {
+    display: flex;
+    gap: 2px;
+    align-items: center;
+}
+
+.pip {
+    width: 7px;
+    height: 12px;
+    border: 1px solid var(--accent-dim);
+    background: var(--mid);
+}
+
+.pip.filled {
+    background: var(--accent);
+}
+
+.condition-circle {
+    width: 6mm;
+    height: 6mm;
+    border: 1px solid var(--border-light);
+    border-radius: 50%;
+    background: var(--mid);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ======================================================  TABLES  */
+.skill-table, .data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.skill-table th, .data-table th {
+    font-family: var(--font-title);
+    font-size: 6.5pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-dim);
+    text-align: left;
+    padding: 1.2mm 2mm;
+    border-bottom: 1px solid var(--accent-dim);
+    background: var(--mid);
+}
+
+.skill-table td, .data-table td {
+    border-bottom: 1px solid var(--border);
+    padding: 1.5mm 2mm;
+    vertical-align: top;
+    font-size: 7.2pt;
+}
+
+.skill-table tr:nth-child(even) td,
+.data-table tr:nth-child(even) td {
+    background: var(--stripe);
+}
+
+.skill-section-hd td {
+    font-family: var(--font-title);
+    font-size: 6.5pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--mid) !important;
+    border-top: 1px solid var(--accent-dim);
+    border-bottom: 1px solid var(--accent-dim);
+    padding: 0.8mm 2mm !important;
+    line-height: 1;
+}
+
+/* ======================================================  RULES TEXT & CALLOUTS  */
+.rules-text {
+    font-family: var(--font-body);
+    font-size: 7.4pt;
+    color: var(--text);
+    line-height: 1.3;
+}
+
+.rules-text p {
+    margin-bottom: 1mm;
+}
+
+.rules-text p:last-child {
+    margin-bottom: 0;
+}
+
+.rules-text strong {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.rule-box {
+    background: var(--mid);
+    border-left: 2px solid var(--accent);
+    padding: 1.2mm 2mm;
+    margin-bottom: 1.5mm;
+    font-size: 7.2pt;
+}
+
+.badge, .tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 5.5pt;
+    padding: 0.5px 3px;
+    border: 1px solid var(--border-light);
+    color: var(--text-dim);
+    text-transform: uppercase;
+    background: var(--mid);
+}
+
+.badge.accent {
+    border-color: var(--accent-dim);
+    color: var(--accent);
+}
+
+.badge.red {
+    border-color: var(--red-dim);
+    color: var(--red);
+}
+
+/* ======================================================  PAGE FOOTER  */
+.page-foot {
+    font-family: var(--font-title);
+    font-size: 6pt;
+    letter-spacing: 0.3em;
+    color: var(--text-muted);
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: auto;
+    padding-top: 2mm;
+    flex-shrink: 0;
+}
+
+.compact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.2mm;
+    align-items: start;
+}
+
+.compact-card {
+    margin-bottom: 2mm;
+}
+
+.compact-card:last-child {
+    margin-bottom: 0;
+}
+
+.compact-card .card-hd {
+    padding: 1mm 2mm;
+}
+
+.compact-card .card-hd h2 {
+    font-size: 7.8pt;
+}
+
+.compact-card .card-body {
+    padding: 1.4mm 2mm;
+}
+
+.compact-card .skill-table th,
+.compact-card .data-table th {
+    font-size: 5.8pt;
+    padding: 0.8mm 1.5mm;
+}
+
+.compact-card .skill-table td,
+.compact-card .data-table td {
+    font-size: 6.45pt;
+    padding: 0.95mm 1.5mm;
+    line-height: 1.22;
+}
+
+.compact-card .rules-text {
+    font-size: 6.5pt;
+    line-height: 1.24;
+}
+
+.compact-card .rules-text p {
+    margin-bottom: 0.8mm;
+}
+
+.compact-card .rule-box {
+    font-size: 6.3pt;
+    padding: 0.9mm 1.5mm;
+    margin-bottom: 1mm;
+}
+
+.mono-tag {
+    font-family: var(--font-mono);
+    font-size: 5.5pt;
+    color: var(--text-dim);
+}
+
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- MASTHEAD -->
+        <div class="masthead" style="margin-bottom: 2mm;">
+            <div class="mh-logo">
+                <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /><circle cx="12" cy="12" r="1.5" /></svg>
+                <span class="logo-text">Corsair</span>
+            </div>
+            <div class="mh-title">
+                <h1>Core Rules &amp; Tactical Combat</h1>
+                <div class="sub">Tests, Dice Modifiers, Pacing, Action Economy &amp; Ground Combat</div>
+            </div>
+            <div class="mh-meta">
+                <label>Rules Reference</label>
+                <div class="mono-tag" style="color: var(--accent); margin-top: 0.5mm;">Chapters 1 &amp; 4</div>
+            </div>
+        </div>
+
+        <!-- TWO-COLUMN BODY -->
+        <div class="compact-grid" style="flex: 1;">
+            <!-- COLUMN 1: CORE MECHANICS -->
+            <div>
+                <!-- ATTRIBUTES & TESTS -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        <h2>Attributes &amp; The Three Tests</h2>
+                    </div>
+                    <div class="card-body rules-text" style="padding-bottom: 1mm;">
+                        <p><strong>Core Attributes (1–10):</strong> <em>Physical:</em> Strength, Agility, Finesse. <em>Mental:</em> Knowledge, Presence, Instinct. <em>Derived:</em> <strong>Endurance</strong> (2nd-highest Phys), <strong>Willpower</strong> (2nd-highest Ment).</p>
+                        <p><strong>Attribute Pairs:</strong> Combine the two most relevant Attributes based on narration. Naming one Attribute doubles it (e.g., pure Strength = Strength + Strength). A <strong>Hit</strong> is any die showing <strong>8 or higher</strong>.</p>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 24%;">Test Type</th>
+                                <th style="width: 24%;">Base Pool</th>
+                                <th>Resolution</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Simple Test</strong></td>
+                                <td>Higher Attr (<code>d10</code>s)</td>
+                                <td>Binary: at least one <strong>8+ Hit</strong> succeeds; otherwise fails.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Success Test</strong></td>
+                                <td>Higher Attr (<code>d10</code>s)</td>
+                                <td>Auto-succeeds; highest single die = <strong>Success Points (SP)</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Complex Test</strong></td>
+                                <td>Action: Higher<br/>Success: Lower</td>
+                                <td><strong>1. Action Roll:</strong> Need ≥1 Hit (8+).<br/><strong>2. Success Roll:</strong> Keep dice from Action pool = lower Attr (carry over <code>d12</code>s first) &amp; <strong>re-roll</strong>; highest die = <strong>SP</strong>.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- UPGRADES, DOWNGRADES & GAMBIT -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L4 12h5v8h6v-8h5z"/></svg>
+                        <h2>Upgrades, Downgrades &amp; Gambit</h2>
+                    </div>
+                    <div class="card-body no-pad">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 25%;">Modifier</th>
+                                    <th>Mechanic (Cap: 6 Net)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Upgrade</strong></td>
+                                    <td>Step one <code>d10</code> → <code>d12</code>. Once all are <code>d12</code>, each extra Upgrade adds <strong>+1d10</strong>.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Downgrade</strong></td>
+                                    <td>Step one <code>d10</code> → <code>d8</code>. Once all are <code>d8</code>, each extra removes <code>1d8</code>. <strong>Floor:</strong> roll <code>2d8</code>, keep lower. Cancels Upgrades 1-for-1.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Earning Gambit</strong><br/><span class="mono-tag">Start: 0 · Cap: 4</span></td>
+                                    <td>After rolling, bank any die showing its <strong>maximum face value</strong> (<code>10</code> on <code>d10</code>, <code>12</code> on <code>d12</code>), removing it from that test.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Spending Gambit</strong></td>
+                                    <td>Add a banked die anytime (before/after roll) and roll it; immune to Upgrades/Downgrades. Complex Tests can carry Gambit into Success Roll (still capped at lower Attr dice).</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="rule-box" style="margin: 1mm 1.5mm;">
+                            <strong>Golden Rule of Gambit:</strong> You may either <em>spend</em> or <em>gain</em> Gambit on a test, <strong>never both</strong>.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SCENE PACING & ACTION ECONOMY -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 11h-5V7h2v4h3z"/></svg>
+                        <h2>Scene Pacing &amp; Action Economy</h2>
+                    </div>
+                    <div class="card-body no-pad">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 28%;">Scope</th>
+                                    <th style="width: 18%;">Round</th>
+                                    <th>Typical Use (3 AP / Round)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Day to Day</strong></td>
+                                    <td>Full day</td>
+                                    <td>Interplanetary travel, repairs, downtime.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Place to Place</strong></td>
+                                    <td>Min–hours</td>
+                                    <td>Stations, exploration, investigation, manhunts.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Moment to Moment</strong></td>
+                                    <td>~10–15 sec</td>
+                                    <td>Combat, chases, tense standoffs.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="card-body rules-text" style="padding: 1.1mm 1.8mm;">
+                            <p><strong>Alternating Turns:</strong> Players always act <strong>first</strong> in any order. Turn swaps after the active side spends <strong>2+ AP</strong> and finishes its last action (including a full Teamwork roll).</p>
+                            <p><strong>Delayed Action (1 AP setup):</strong> Declare <em>Trigger</em>, <em>Planned Action</em> (≤1 AP), and <em>Timing</em> (<strong>Before</strong> / Interrupt or <strong>After</strong> / Response). Triggers for <strong>0 AP</strong> (not counted against turn limit). Lost if you act first or round ends.</p>
+                            <p><strong>Zooming:</strong> <em>In</em> refills narrow AP to <strong>3</strong> and keeps broad Effects. <em>Out</em> resumes remaining broader AP and drops narrow Effects.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTESTS & TEAMWORK -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3z"/></svg>
+                        <h2>Contests &amp; Teamwork</h2>
+                    </div>
+                    <div class="card-body rules-text">
+                        <p><strong>Contest (1 AP):</strong> Defender rolls a Simple Test to interfere (must share immediate space/proximity to target). Each <strong>8+ Hit</strong> removes the <strong>highest die</strong> from the contested roll. Removing all <code>8+</code> dice resists the test (0 SP on Success Tests).</p>
+                        <p><strong>Teamwork (1 AP each):</strong> Close proximity, shared target/goal, feasible cooperation. Each rolls their own relevant Attribute Pair simultaneously, then participants may <strong>freely swap any dice</strong> between pools (both Action and Success Rolls).</p>
+                        <p><strong>Defender's Advantage:</strong> When contesting Teamwork, the defender rolls <em>after</em> the team commits its swap and chooses which attacker pools lose their highest dice. Attacker pools stripped of all <code>8+</code> dice cannot advance to the Success Roll.</p>
+                        <p><strong>Delayed Teamwork:</strong> Share space, spend 1 AP each, agree on exact Trigger, Target &amp; Timing; roll &amp; swap for 0 AP when triggered.</p>
+                    </div>
+                </div>
+
+                <!-- QUICK EFFECTS REMINDER -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6 4.4 2.3 7.2L12 16.6 5.7 21l2.3-7.2-6-4.4h7.6z"/></svg>
+                        <h2>Tactical Effects (Quick Key)</h2>
+                    </div>
+                    <div class="card-body no-pad">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 22%;">Effect</th>
+                                    <th style="width: 20%;">Stage / Cost</th>
+                                    <th>Result (See Effects Sheet for full rules)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Chain</strong></td>
+                                    <td>Action · 1 Hit</td>
+                                    <td>+1 target (same range band for firearms; Chain + Crit ≤ RoF).</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Upgrade/Down</strong></td>
+                                    <td>Action · 1 Hit</td>
+                                    <td>Step die up/down on related test (or own Success Roll).</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Blocker</strong></td>
+                                    <td>Action · 2 Hits</td>
+                                    <td>Set aside 1 Hit to cancel enemy's highest die. <em>Sustained</em> resets.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Crit</strong></td>
+                                    <td>Success · 1 Hit</td>
+                                    <td><strong>+2 SP</strong> to highest remaining die (Blast X = +X dmg).</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Push</strong></td>
+                                    <td>Success · 1 Hit</td>
+                                    <td>Knock back 4m (needs STR/power). Blocked = <strong>+3 dmg</strong> on attack.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLUMN 2: TACTICAL COMBAT (CHAPTER 4) -->
+            <div>
+                <!-- MOVEMENT & TERRAIN -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M13.5 5.5c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM9.8 8.9L7 23h2.1l1.8-8 2.1 2v6h2v-7.5l-2.1-2 .6-3C14.8 12 16.8 13 19 13v-2c-1.9 0-3.5-1-4.3-2.4l-1-1.6c-.4-.6-1-1-1.7-1L6 8.3V13h2V9.6l1.8-.7z"/></svg>
+                        <h2>Movement, Terrain &amp; Verticality</h2>
+                    </div>
+                    <div class="card-body rules-text">
+                        <p><strong>Move (1 AP, Success Test):</strong> Usually roll <strong>Agility</strong> (or Mobility + AGI with jetpack). Move <strong>Base Speed (4m / 1 space) + Success Points</strong>. On a 4m grid: <code>1 + ceil(SP ÷ 4)</code> spaces.</p>
+                        <p><strong>Difficult Terrain &amp; Layers:</strong> Costs <strong>2m per 1m</strong> (<strong>8m / 2 spaces</strong> on grid). Vertical layers are <strong>2m</strong> apart; climbing ladders/ledges is Difficult Terrain.</p>
+                        <p><strong>Falling (&gt;2m):</strong> Deals <strong>3 × meters fallen</strong> physical damage (ignores Protection).</p>
+                        <p><strong>Flight:</strong> Ignores ground Difficult Terrain. Ascending costs <strong>2× movement</strong> (2m up = 4m); horizontal/down costs 1×. Drop safely at end of turn if flight cushions landing, else fall.</p>
+                        <p><strong>Contesting Movement (1 AP):</strong> Defender in a traversed space rolls Simple Test (e.g., STR/AGI). Zero remaining <code>8+</code> dice halts mover inside defender's space.</p>
+                    </div>
+                </div>
+
+                <!-- OCCUPANCY & SIZE -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+                        <h2>Space Occupancy &amp; Creature Size</h2>
+                    </div>
+                    <div class="card-body rules-text">
+                        <p><strong>4m Space Capacity:</strong> Max <strong>4 Standard</strong> occupants per space. <strong>Large</strong> = 2 occupants. <strong>Huge</strong> = 4 occupants (fills whole space).</p>
+                        <p><strong>Entering Full Space:</strong> <em>Larger unit</em> → spend 1 Hit to <strong>climb onto it</strong> (moves with it). <em>Equal size</em> → spend 1 Hit on <strong>Push</strong> (shove 4m out). <em>Smaller units</em> → larger unit <strong>auto-shoves</strong> unless contested.</p>
+                        <p><strong>Terrain Collision:</strong> Blocked attack Push adds <strong>+3 dmg</strong> per blocked 4m push (reduced by Protection once). Non-damaging movement shove deals <strong>SP dmg</strong>.</p>
+                    </div>
+                </div>
+
+                <!-- MELEE COMBAT -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M14.5 17.5L3 6V3h3l11.5 11.5-3 3zm7-11.5L20 4.5l-4 4 1.5 1.5 4-4z"/></svg>
+                        <h2>Melee Combat (1 AP · Complex Test)</h2>
+                    </div>
+                    <div class="card-body rules-text">
+                        <p><strong>Reach &amp; Stepping In:</strong> Attack same or adjacent space (auto-step into adjacent if room). Pair <strong>two separate Physical Attributes</strong>. If target space is full, strike across boundary and count allies for Outnumbering.</p>
+                        <p><strong>Outnumbering:</strong> If your side outnumbers foes in the space, gain Upgrades equal to <code>Allies − Enemies</code> on melee attacks.</p>
+                        <p><strong>Favored Pairs (+Lower Attribute to Damage):</strong></p>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 33%;">Piercing</th>
+                                <th style="width: 33%;">Slashing</th>
+                                <th>Striking</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>AGI + FIN</strong></td>
+                                <td><strong>AGI + STR</strong></td>
+                                <td><strong>STR + FIN</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="card-body rules-text" style="padding-top: 1mm;">
+                        <p><strong>Dual Wielding (1H):</strong> Meet Min STR for both. Add <strong>flat Dmg Bonus of both</strong> weapons; pick leading weapon for Damage Type &amp; Favored Pair.</p>
+                        <p><strong>Total Dmg:</strong> <code>SP + Crits (+2) + Favored Bonus + Weapon Dmg − Protection</code>.</p>
+                    </div>
+                </div>
+
+                <!-- RANGED COMBAT -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3v3m0 12v3m-9-9h3m12 0h3"/></svg>
+                        <h2>Ranged Combat (1 AP · Complex Test)</h2>
+                    </div>
+                    <div class="card-body rules-text" style="padding-bottom: 1mm;">
+                        <p><strong>Attack Pair:</strong> <strong>Accuracy (at Range Band) + Finesse</strong>. A dash (<code>-</code>) cannot fire at that band. <code>Acc 0</code> can hit via Finesse, needs Gambit on Success Roll for SP.</p>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Band</th>
+                                <th>Spaces</th>
+                                <th>Meters</th>
+                                <th>Typical Zone</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Short (S)</strong></td><td>0–5</td><td>0–20m</td><td>Corridors, rooms, breaches</td></tr>
+                            <tr><td><strong>Medium (M)</strong></td><td>6–12</td><td>24–48m</td><td>Hangars, bays, streets</td></tr>
+                            <tr><td><strong>Long (L)</strong></td><td>13–20</td><td>52–80m</td><td>Gantries, tunnels, plazas</td></tr>
+                            <tr><td><strong>Extreme (E)</strong></td><td>20+</td><td>80+m</td><td>Canyons, overwatch</td></tr>
+                        </tbody>
+                    </table>
+                    <div class="card-body rules-text" style="padding-top: 1mm;">
+                        <p><strong>Rate of Fire (RoF):</strong> Hard cap on combined <strong>Crit + Chain Effects</strong> per attack (<code>RoF 0</code> = none). Chained targets must be in the <strong>same Range Band</strong>.</p>
+                        <p><strong>Close Quarters Combat (CQC):</strong> Sharing space with active enemy. Firing <strong>in CQC: 3 Downgrades</strong>. Firing <strong>into CQC: 2 Downgrades</strong>.</p>
+                        <p><strong>Dual Wielding (1H):</strong> Add both <strong>Dmg Bonuses &amp; RoF</strong>; use <strong>worse Accuracy</strong>.</p>
+                    </div>
+                </div>
+
+                <!-- AREA ATTACKS & ORDNANCE -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M12 2L2 20h20L12 2zm1 14h-2v-2h2v2zm0-4h-2V8h2v4z"/></svg>
+                        <h2>Area Attacks &amp; Ordnance (1 AP)</h2>
+                    </div>
+                    <div class="card-body rules-text">
+                        <p><strong>Shared Roll:</strong> Hand-thrown grenades target <strong>Short Range (0–5 spaces)</strong>; launchers extend to M/L/E. Roll one shared <strong>Success Test</strong> (pure <strong>Ordnance</strong> for explosives) against all targets in area.</p>
+                        <p><strong>Blast (X):</strong> Replaces Crit bonus with <strong>+X dmg per Hit spent</strong> (instead of +2).</p>
+                        <p><strong>Contesting AoE (1 AP):</strong> Each target contests against their <strong>own personal copy</strong> of the attacker's roll. Clearing all <code>8+</code> dice = <strong>0 dmg</strong> and no secondary rider. Exception: <strong>APS Beacon</strong> contests the <em>shared pool</em> for everyone.</p>
+                    </div>
+                </div>
+
+                <!-- COVER, PROTECTION & TRIAGE -->
+                <div class="card compact-card">
+                    <div class="card-hd">
+                        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4z"/></svg>
+                        <h2>Cover, Protection &amp; Battlefield Triage</h2>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Cover</th>
+                                <th>Prot Bonus</th>
+                                <th>HP</th>
+                                <th>Innate Prot</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Light</strong></td><td><strong>+1</strong> (outside fire)</td><td>12 HP</td><td>4</td></tr>
+                            <tr><td><strong>Medium</strong></td><td><strong>+2</strong> (outside fire)</td><td>24 HP</td><td>8</td></tr>
+                            <tr><td><strong>Heavy</strong></td><td><strong>+3</strong> (outside fire)</td><td>36 HP</td><td>12</td></tr>
+                        </tbody>
+                    </table>
+                    <div class="card-body rules-text" style="padding-top: 1mm;">
+                        <p><strong>Destroying Cover:</strong> Direct attack is a <strong>Success Test</strong> vs Innate Prot (ignored by demolition/anti-materiel weapons). Every <strong>12 dmg</strong> drops Protection bonus by <strong>1</strong>.</p>
+                        <p><strong>Stacking Protection:</strong> <code>Armor + Shield + Cover</code> (+ Blast-Dampened <code>+2</code> vs AoE). Subtract once from incoming physical damage. NPCs drop at <code>0 HP</code>.</p>
+                        <p><strong>PC Condition Tracks:</strong> 3 sequential tracks of <code>4 + END</code> (Phys) / <code>4 + WIL</code> (Ment). Filling a track = <strong>Impaired</strong> (1 Downgrade); overflow converts Light → Aggravated; full Aggravated = <strong>Crippled</strong> (2 Downgrades). All 3 full = <strong>Unconscious</strong>; all 3 full Aggravated = <strong>Dead</strong>.</p>
+                        <p><strong>Mid-Fight Triage (1 AP):</strong> Same/adjacent space; heal ≥1 segment (e.g., Medi-Kit <strong>Medicine + KNW</strong> Success Test or MANTLE heal) to restore consciousness.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PAGE FOOTER -->
+        <div class="page-foot">
+            Corsair RPG · Core Rules &amp; Tactical Combat Quick Reference · A4 System Document
+        </div>
+    </div>
+</body>
+</html>

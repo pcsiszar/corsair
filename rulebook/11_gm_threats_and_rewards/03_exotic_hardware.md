@@ -44,25 +44,33 @@ The catalog below presents curated Exotic Hardware in strict ascending order of 
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **Reefline Pharmaceuticals "Hydra" Bio-Harness** | 1 | Tactical Gear | 1 | 20,000 | Renal-shunt enzyme harness that completely prevents all **Volatile** self-damage from stimulants. |
 | **Ker'Satz Korp Portable Sonar** | 1 | Tactical Gear | 2 | 22,000 | Active acoustic-seismic pulse revealing all creatures within 40 meters, even through walls. |
+| **Reefline Pharmaceuticals "Lazarus" Autoinjector Rig** | 1 | Medical Gear | 2 | 23,000 | Arterial trauma rig auto-triggering (`0 AP`) on unconsciousness to heal via `Medicine 4`, or manual `1 AP` Greater Healing. |
 | **Vandal's Workshop Powerweapons** | 1 | Heavy Melee (2H) | 5 | 24,000 | Motorized two-handed Piercing, Slashing, or Striking weapons whose **Crit Effects** grant +3 SP per Hit. |
 | **Chidori-Qwei Combatwear "Ghostweave" Suit** | 1 | Light Armor | 2 | 25,000 | Electrochromic light-bending suit granting Protection 3 and **3 Upgrades** on all Stealth tests. |
+| **Caldera Foundry "Bulwark" Reactive Shield** | 1 | Shield (1H) | 4 | 25,000 | Ceramic pavise (`+3 Prot`) with 3 ERA tiles detonating (`0 AP`) for `+4 Prot` and a free `4m` Push on melee attackers. |
 | **Ker'Satz Korp "Gavel"** | 1 | Handgun (1H) | 2 | 26,000 | Magnetic-boosted heavy revolver that inflicts **1 free Push Effect** (4m) on every hit. |
 | **Redfeather Aerospace "Peregrine" Thruster Harness** | 1 | Mobility Gear | 2 | 27,000 | Reaction-jet harness allowing a **0 AP** 4-meter dodge hop out of incoming Area Attacks once per round. |
 | **Panthera Arms "Fang & Claw"** | 1 | Matched Melee (1H/1H) | 2 | 28,000 | Twin daggers that double combined Damage Bonus when leading with Fang, or grant a free **Chain Effect** with Claw. |
+| **Meridian Relay "Glass-Key" Optical Splicer** | 1 | Cyberdeck (Gear) | 2 | 29,000 | Cryo-cooled deck (`Interfacing 5, Hacking 5`) stripping 2 Lockdown per Hit and preventing one failed-hack alarm per scene. |
 | **Caldera Foundry "Rattlesnake"** | 1 | Submachine Gun (2H) | 3 | 30,000 | Rail-assisted SMG that escalates its Damage Bonus by +1 for every **Crit Effect** landed on the same target. |
 | **Meridian Relay "Blackout" Jammer Pack** | 2 | Tactical Gear | 3 | 40,000 | Broadband transceiver creating a 20-meter deadzone disabling hostile drones, remotes, comms, and active sensors. |
 | **Ker'Satz Korp Mirage Suite** | 2 | Tactical Gear | 2 | 42,000 | Shoulder-mounted light-field projector creating one lifelike visual replica up to 20 meters away. |
 | **Chidori-Qwei Combatwear "Whisper & Echo"** | 2 | Matched Handguns (1H/1H) | 2 | 44,000 | Gyro-linked pistols that use their **higher** Accuracy when dual wielded and ignore Firing in CQC penalties. |
+| **Chidori-Qwei Combatwear "Polite Company" Vocal & Micro-Read Suite** | 2 | Social / Infiltration | 1 | 45,000 | Throat modulator & visor granting `+2 Upgrades` on Probing (revealing Determination & Patience) and `+1` Sustained Disguise Blocker. |
 | **Caldera Foundry "Anvil"** | 2 | Heavy Support (2H) | 5 | 48,000 | Mobile LMG that anchors into a stationary, high-damage HMG for 1 AP and packs back up as a free action. |
 | **Caldera Foundry "Furnace"** | 2 | Shotgun (2H) | 4 | 50,000 | Double-choke shotgun toggling freely between a high-impact single slug and a single-space flechette Area Attack. |
 | **Panthera Arms "Panther"** | 2 | Assault Rifle (2H) | 4 | 52,000 | Configurable combat rifle switching freely between Close, Medium, and Long-Range ballistic profiles. |
 | **Chidori-Qwei Combatwear "Ray of Dawn"** | 2 | Sniper Rifle (2H) | 4 | 62,000 | Precision rifle firing fin-guided smart darts that curve around obstacles to ignore Cover bonuses. |
 | **Vandal's Workshop Striker Suit** | 2 | Medium Armor | 5 | 68,000 | Hardened combat armor with integrated Piercing, Slashing, and Striking weapons sharing a uniform +3 Damage Bonus. |
 | **Girdle of Still Mass** | 3 | Precursor Relic (Gear) | 1 | 120,000 | Dark-matter inertial sink negating fall/collision damage and reducing one physical hit per round by **Endurance**. |
+| **Globe of Tranquility** | 3 | Precursor Relic (Gear) | 2 | 130,000 | Dark-matter damper (`Tranquility 5`) contesting targeted or Area Attacks for yourself and allies in your space (up to 2/round). |
 | **Null-Edge** | 3 | Precursor Relic (1H Melee) | 2 | 140,000 | Dark-glass blade whose attacks completely ignore Armor Protection whenever a **Crit Effect** is activated. |
+| **Loom-Glass Carbine** | 3 | Precursor Relic (2H Ranged) | 3 | 165,000 | Thermal-shear carbine with **Unlimited RoF** whose subsequent **Crit Effects** on the same roll escalate (`+2`, `+3`, `+4` SP...). |
 | **Needle of the Horizon** | 3 | Precursor Relic (Gear) | 1 | 180,000 | Gravitational pinch rod pulling the bearer 12 meters instantaneously across open space for 1 AP. |
+| **Mantle of the Quiet Mirror** | 3 | Precursor Relic (Armor) | 3 | 210,000 | Dark-glass carapace (`Prot 5, Hardened`) granting a free (`0 AP`) Contest Roll using its Protection value against targeted ranged attacks. |
 | **The Pale Stride** | 4 | Unique Wonder (Gear) | 2 | Priceless | Converts the wearer into non-baryonic mass during movement to walk straight through solid walls and bulkheads. |
 | **The Threshold Stone** | 4 | Unique Wonder (Gear) | 2 | Priceless | Relocates the bearer up to 16 meters instantaneously as a dark-matter wavepacket, bypassing walls and line of sight. |
+| **The Folded Anchor** | 4 | Unique Wonder (Gear) | 3 | Priceless | Micro-gravity sphere pulling creatures within 12m by 4m per Hit toward an epicenter, dealing 3 damage per Hit inside it. |
 
 ---
 
@@ -87,6 +95,17 @@ Originally engineered by Ker'Satz Korp for hull-breach rescue teams hunting surv
 
 ---
 
+### Reefline Pharmaceuticals "Lazarus" Autoinjector Rig
+**Tier 1 (Mil-Spec Skunkworks)** · **Medical Gear** · **Load:** 2 · **Cost:** 23,000 CR
+
+Designed for solo frontier couriers and deep-trench riggers who could not rely on a medic reaching them before blood loss finished the job, the Lazarus Rig is a compact chest harness wired directly into the wearer's carotid pulse sensor and collarbone veins. Two pressurized vials hold synthetic hemoglobin, marine clotting polymers, and a solid-state cardiac defibrillator capacitor calibrated to fire the exact millisecond systolic pressure flatlines.
+
+* **Capacity:** **Capacity 2, Refillable** (automatically refills to 2 charges at a starship, clinic, or supply depot during Place-to-Place or Day-to-Day pacing).
+* **Automatic Revival:** Once per encounter, the instant you would drop **Unconscious** from filling all three Physical Condition Tracks, the rig automatically expends **1 Charge** as a **free reaction (0 AP)** and rolls a pure **Medicine 4** (`4d10`) Success Test, healing **1 Light Wound per Success Point** (`1/1`) and pulling you back into the fight. *(Does not prevent death if all three Physical Tracks fill completely with Aggravated Wounds.)*
+* **Manual Trauma Injection:** You or an ally in your space may spend **1 AP** and **1 Charge** to apply the rig manually as a **Greater Physical Healing (1/1)** medical kit using **Medicine 4 + Knowledge** (clearing Aggravated Wounds at 2 SP per segment).
+
+---
+
 ### Vandal's Workshop Powerweapons (Power-Pike, Power-Cleaver, Power-Maul)
 **Tier 1 (Mil-Spec Skunkworks)** · **Heavy Melee Weapon (2H)** · **Min STR:** 5 · **Dmg Bonus:** +4 · **Load:** 5 · **Cost:** 24,000 CR (each)
 
@@ -107,6 +126,16 @@ Vandal's Workshop has never met an industrial demolition tool it did not try to 
 Tailored in Cloudspire's high-altitude garment labs for reconnaissance agents who dislike clanking down station hallways like a dropped toolbox, the Ghostweave Suit layers flexible aramid ballistic panels beneath an outer skin of active electrochromic micro-tiles and sound-deadening joint gaskets. Micro-cameras along the collar continuously sample ambient lighting and bulkhead colors, shifting the suit's surface pattern in real time to break up the wearer's human outline in dim corridors and cluttered cargo bays.
 
 * **Adaptive Camouflage:** Wearing the Ghostweave Suit grants **3 Upgrades** on all **Stealth** tests. (This benefit already incorporates full acoustic dampening and does not stack with the standard **Muffled** property.)
+
+---
+
+### Caldera Foundry "Bulwark" Reactive Shield
+**Tier 1 (Mil-Spec Skunkworks)** · **Shield (1H)** · **Min STR:** 5 · **Load:** 4 · **Cost:** 25,000 CR
+
+Caldera Foundry engineers took a standard heavy ceramic-titanium assault pavise and asked a straightforward question: if armored tanks survive railgun hits by bolting explosive-reactive blocks onto their hulls, why shouldn't a boarding breacher carry three of them on one arm? The Bulwark's outer face carries three replaceable directional counter-blast tiles packed with low-brisance propellant behind hardened steel flyer plates. Triggered on impact, a tile blows outward away from the bearer, blunting incoming slugs and hurling close-quarters attackers backward across the deck.
+
+* **Profile:** **Protection Bonus:** `+3` · **Min STR:** 5 · **Hands:** 1H · **Load:** 4 · **Capacity 3, Refillable** (replaces spent tiles automatically at a starship or armory during Place-to-Place or Day-to-Day pacing).
+* **Reactive Counter-Blast:** Once per round, when you are hit by a melee strike, ranged projectile, or explosive Area Attack, you may detonate **1 tile (1 Charge)** as a **free reaction (0 AP)** to gain **+4 additional Protection** against that single hit (for `+7` total from the shield on that impact). If the triggering attack was a melee strike from an adjacent or same-space attacker, the outward blast also automatically triggers a **Push Effect**, knocking that attacker backward **4 meters (1 space)** without a roll.
 
 ---
 
@@ -140,6 +169,17 @@ Designed for close-protection specialists who operate in narrow station corridor
 * **Synchronized Twin-Strike (Requires Dual Wielding Both):** Both weapons must be held simultaneously to activate their exotic functions:
   * **Fang Lead:** When you make a melee attack designating **Fang** as your primary weapon, you double the combined flat Damage Bonus of both daggers (**+6** instead of +3).
   * **Claw Lead:** When you make a melee attack designating **Claw** as your primary weapon, you automatically gain **1 free Chain Effect** on a successful **Action Roll**, allowing you to strike one additional eligible target in melee range without spending an Action Roll **Hit**.
+
+---
+
+### Meridian Relay "Glass-Key" Optical Splicer
+**Tier 1 (Mil-Spec Skunkworks)** · **Cyberdeck (Tactical Gear)** · **Load:** 2 · **Cost:** 29,000 CR
+
+Officially cataloged as an "optical line-diagnostic analyzer" for emergency relay maintenance, the Glass-Key is a sleek, cryo-cooled intrusion deck built around high-frequency laser fiber couplers and a replaceable liquid-nitrogen micro-cartridge. By driving its decryption processors far past commercial thermal limits for bursts of three to five seconds, the deck tears through multi-layered corporate firewalls before automated watchdogs can finish logging the handshake.
+
+* **Profile:** **Interfacing 5, Hacking 5** · **Load:** 2.
+* **Cryo-Burst Decryption:** Whenever you score **Hits (`8+`)** on a **Hacking + Knowledge** test to bypass **Lockdown** on an electronic **Shroud** or disable **Sensory Equipment**, each Hit strips **2 points of Lockdown** instead of 1.
+* **Clean Abort:** Once per scene, when you fail a **Hacking** test (`0 Hits`), the deck automatically floods the junction with spoofed diagnostic noise and severs the link cleanly—preventing the failed attempt from triggering a silent alarm, countermeasure, or **Activating Actor** (your spent 1 AP is still lost as normal).
 
 ---
 
@@ -185,6 +225,16 @@ Commissioned by Lady Evelyn Qwei's executive bodyguards for tight elevator ambus
 * **Gyro-Coupled Dual Wielding (Requires Dual Wielding Both):** When firing Whisper and Echo together, you combine their Damage Bonuses (**+2** total) and Rate of Fire (**RoF 4** total) as normal, plus gain two overrides:
   * **Superior Sight Sync:** Instead of using the worse Accuracy rating between the two pistols, you resolve attacks using the **higher Accuracy rating** at your target's range band (`5 / 4 / 2 / -`).
   * **Point-Blank Tracking:** Attacks made while dual wielding Whisper and Echo ignore the **3-Downgrade penalty for Firing in Close Quarters Combat (CQC)**.
+
+---
+
+### Chidori-Qwei Combatwear "Polite Company" Vocal & Micro-Read Suite
+**Tier 2 (Classified Prototype)** · **Social / Infiltration Gear** · **Load:** 1 · **Cost:** 45,000 CR
+
+Commissioned for Cloudspire corporate negotiators who preferred knowing whether their counterparty was bluffing before the tea went cold, the Polite Company suite pairs an ultra-thin sub-dermal throat resonator with contact-lens optical sensors. The lenses track pupil dilation, carotid pulse flush, and micro-expressions across a conference table, while the throat transducer reproduces any previously recorded voice cadence with startling accuracy.
+
+* **Biometric Read:** You gain **+2 Upgrades** on all **Probing and Observation** tests during **Social Interactions**. Scoring even a single **Hit (`8+`)** immediately reveals the target's exact remaining **Determination** and **Patience**, along with their primary immediate fear or lever.
+* **Vocal Mimicry:** After recording at least ten seconds of a target's voice, wearing the resonator grants **+1 free Sustained Blocker** to any **Disguise** you wear whenever speaking with security personnel, passing voice-authenticated checkpoints, or impersonating that official over comms.
 
 ---
 
@@ -259,6 +309,17 @@ Fashioned from flexible, interlocking segments of dull silver-gray Precursor gla
 
 ---
 
+### Globe of Tranquility
+**Tier 3 (Precursor Relic)** · **Tactical Gear** · **Load:** 2 · **Cost:** 130,000 CR
+
+A smooth, palm-sized sphere of pale smoked Precursor glass suspended inside a simple titanium cradle, the Globe of Tranquility feels oddly heavy when shaken—as if filled with still, cold water that refuses to slosh. When triggered, its dark-matter lattice briefly couples the air and momentum inside a four-meter pocket to the Sphere's ambient halo, turning incoming rifle fire, shrapnel, and swinging blades sluggish and off-course as they cross the threshold.
+
+* **Relic Stat:** **Tranquility 5** (`5d10` Contest pool).
+* **Shared Aegis (Max 2 per Round):** Up to **twice per round**, when you or any ally occupying **your current space** is targeted by a melee attack, ranged attack, or **Area of Effect (AoE) attack**, you may spend **1 AP** to **Contest** that attack using the Globe's **Tranquility 5** rating.
+* **Protecting the Space:** Against a targeted attack on you or an ally in your space, each **Hit (`8+`)** you roll removes one of the attacker's highest dice as normal. Against an **Area Attack**, your single **Tranquility 5** Contest Roll applies to **your own copy and to every ally sharing your space**, eliminating the highest dice from each occupant's copy simultaneously.
+
+---
+
 ### Null-Edge
 **Tier 3 (Precursor Relic)** · **Melee Weapon (1H)** · **Load:** 2 · **Cost:** 140,000 CR
 
@@ -269,6 +330,16 @@ A slender, single-edged blade of seamless obsidian-black Precursor crystal with 
 
 ---
 
+### Loom-Glass Carbine
+**Tier 3 (Precursor Relic)** · **Ranged Weapon (2H)** · **Load:** 3 · **Cost:** 165,000 CR
+
+Salvaged from deep Precursor vault armories and fitted with improvised Newcomer shoulder stocks and iron sights, the Loom-Glass Carbine is a matte-black, seamless glass-alloy rifle with a slotted prism barrel. When fed standard high-energy capacitor cells and triggered, its internal lattice catalyzes ambient dark matter to stitch successive thermal-shear pulses along the exact ionized track of the previous pulse—making every consecutive critical strike on a single trigger pull bite exponentially deeper into the same impact point.
+
+* **Profile:** **Accuracy (S/M/L/E):** `3 / 4 / 4 / 2` · **RoF:** **Unlimited** · **Hands:** 2H · **Dmg Bonus:** +4
+* **Escalating Resonance:** The Loom-Glass Carbine has **Unlimited Rate of Fire**, allowing you to spend as many **Hits (`8+`)** as you roll on **Crit Effects** or **Chain Effects**. Whenever you activate multiple **Crit Effects** on the **same Success Roll**, each subsequent Crit Effect grants **+1 additional Success Point** over the previous one: the 1st Crit adds **+2 SP**, the 2nd adds **+3 SP**, the 3rd adds **+4 SP**, the 4th adds **+5 SP**, and so on. *(Against **Hardened** armor, reduce each Crit Effect's bonus by 1 as normal.)*
+
+---
+
 ### Needle of the Horizon
 **Tier 3 (Precursor Relic)** · **Tactical Gear** · **Load:** 1 · **Cost:** 180,000 CR
 
@@ -276,6 +347,16 @@ Shaped like a smooth, six-inch stylus of dark iridescent mineral worn strapped a
 
 * **Gravitational Blink:** Spend **1 AP** to instantaneously relocate yourself and your carried equipment to any visible, unobstructed space within **12 meters (3 spaces)**. No test is required.
 * **Trajectory Rules:** This relocation ignores difficult terrain, elevation gaps, chasms, and **Contesting Movement**. However, because you remain ordinary physical matter throughout the pull, an unobstructed straight line of travel must exist between your starting space and destination—you cannot pass through solid walls, closed doors, or sealed glass.
+
+---
+
+### Mantle of the Quiet Mirror
+**Tier 3 (Precursor Relic)** · **Light Armor** · **Protection:** 5 · **Load:** 3 · **Properties:** Hardened · **Cost:** 210,000 CR
+
+Woven from thousands of overlapping, wafer-thin scales of dark reflective Precursor glass that hang with the quiet drape of heavy silk, the Mantle of the Quiet Mirror carries no rigid joints or encumbrance. When a high-velocity slug or focused laser approaches the wearer, localized micro-shears in the dark-matter lattice ripple across the cloak's surface, nudging incoming trajectories a fraction of a degree off center before they ever touch the plates underneath.
+
+* **Profile:** **Protection:** 5 · **Load:** 3 · **Properties:** **Hardened** *(no Cumbersome penalty)*.
+* **Mirror Deflection:** Whenever you are targeted by a **ranged attack** (such as a firearm, laser, or single-target ranged ability), the Mantle grants you a **free Contest Roll (0 AP)** using the armor's **Protection value (`5d10`)**. Each **Hit (`8+`)** removes one of the attacker's highest dice as normal. *(Does not apply to melee attacks or Area Attacks.)*
 
 ---
 
@@ -296,3 +377,15 @@ Resembling an unassuming polyhedron of cold, starless glass heavy enough to dent
 
 * **Through-Wall Transit:** Spend **1 AP** to vanish and instantaneously re-condense in any open space within **16 meters (4 spaces)** in any direction—**even through solid walls, floors, and sealed bulkheads**, with no line of sight required.
 * **Failsafe Shunt:** If you blindly target a destination space that is completely filled with solid matter (such as solid bedrock), the lattice aborts re-condensation at the obstruction and safely deposits you in the nearest unobstructed space along your transit line (or back in your starting space if none exists).
+
+---
+
+### The Folded Anchor
+**Tier 4 (Unique Wonder)** · **Tactical Gear** · **Load:** 3 · **Cost:** Priceless
+
+Recovered from the shattered keel of a Precursor dreadnought, The Folded Anchor is a dense, matte-obsidian sphere the size of a clenched fist, banded with hair-thin recessed grooves that frost over with atmospheric condensation whenever it is powered. When activated, the sphere briefly pinches the surrounding dark-matter halo around a chosen point, creating a violent, two-second artificial gravity well that drags everything nearby straight into the center and crushes anything caught at the focal point.
+
+* **Gravitational Pull (1 AP):** Spend **1 AP** to designate an epicenter space within **Medium Range (`6–12 spaces`)** and roll a **6d10** test (`Gravity 6`). Every creature within a **12-meter radius (3 spaces)** of the epicenter is affected:
+  * **Drag:** Each **Hit (`8+`)** rolled drags every creature in the 12-meter radius **4 meters (1 space)** directly toward the epicenter.
+  * **Epicenter Crush:** Any creature occupying the epicenter (whether starting there or dragged into it by earlier Hits) suffers **3 damage per Hit** (reduced by Protection as normal).
+* **Contesting:** Affected creatures may spend **1 AP** to **Contest** their own personal copy of the roll (typically with **Strength** or **Agility**) to reduce or eliminate incoming Hits before distance and damage are calculated.

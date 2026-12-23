@@ -237,3 +237,15 @@ sequence:
       - "12_forbidden_archives/03_shepherd_and_covenant.md"
       - "12_forbidden_archives/04_running_the_archives.md"
 
+  # =========================================================================
+  # BACK MATTER & APPENDICES
+  # =========================================================================
+  - id: "13_appendix"
+    part: "Back Matter"
+    type: "appendix"
+    title: "Glossary"
+    afpub: "affinity/chapters/13_Appendix_Glossary.afpub"
+    layout: "two_column"
+    files:
+      - "13_appendix/01_glossary.md"
+
