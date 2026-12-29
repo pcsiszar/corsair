@@ -32,3 +32,14 @@ This document tracks upcoming design tasks, mechanical alignments, lore expansio
 - [x] **Add a Glossary:** Author a back-matter Glossary of mechanical and setting terms for quick lookup at the table.
 - [ ] **Interlude Short Stories:** Review and polish the existing four interludes (`rulebook/interludes/`); only add more if natural/inspired rather than forcing filler stories between every chapter.
 - [ ] **Update Affinity ToC & Page Numbers (Post-Layout):** Regenerate the Table of Contents in `00_Front_Matter.afpub` / `Corsair_Core_Rulebook.afbook` once the Starting Adventure, Glossary, and remaining chapter layouts are finalized.
+
+## 6. Book Artwork & Visual Assets
+- [x] **Front & Back Cover Redesign:** Replace the current front cover with an abstract, minimalist design featuring the Corsair Emblem, title, and minimalist artwork (shadows, astrocharts/orbital geometry). Create a matching minimalist back cover.
+- [ ] **Full-Page Blank Verso Artwork:** Create full-page standalone artwork pieces to fill otherwise blank verso (left-hand) pages in the print layout so chapter breaks and spreads always have intentional visual impact.
+- [ ] **In-Chapter Illustrations:** Produce and place inline/text-wrapped illustrations across their relevant chapters, anchored close to the text referencing them:
+  - Races / Ancestries
+  - Classes (remaining classes beyond Conduit, Hazard, Pilot)
+  - Equipment & Exotic Hardware
+  - Starships
+  - Locations (Gazetteer)
+  - NPCs & Adversaries

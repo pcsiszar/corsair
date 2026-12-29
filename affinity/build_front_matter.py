@@ -60,7 +60,7 @@ def stage_assets() -> dict:
     if ch00.exists():
         shutil.copy2(ch00, ch_dest / "chapter_00.png")
 
-    cover_src = REPO_ROOT / "assets" / "images" / "covers" / "cover_var_4f_mantle_crew.jpg"
+    cover_src = REPO_ROOT / "assets" / "images" / "covers" / "cover_front_eclipse_minimal.jpg"
     if cover_src.exists():
         shutil.copy2(cover_src, DESKTOP_ASSETS / "cover_active.jpg")
 
@@ -589,65 +589,41 @@ function decorateSingleVersoSpread(sp, versoPageNum, pageTitle) {
 }
 
 // ============================================================================
-// SPREAD 0 (PAGE 1): COVER PAGE — SPECIMEN L EDITION
+// SPREAD 0 (PAGE 1): COVER PAGE — MINIMALIST ECLIPSE EDITION
 // ============================================================================
 {
     const sp = spreads[0];
     doc.currentSpread = sp;
 
+    // Full-bleed minimalist Eclipse & Astrochart background plate
     addCoverImage(sp, 0, 0, PW, PH, bmCover);
 
-    // Subtle top & bottom dark gradient/trim accents
-    addRect(sp, 0, 0, PW, 14, colCobalt);
-    addRect(sp, 0, 14, PW, 6, colOrange);
-    addRect(sp, 0, PH - 20, PW, 6, colOrange);
-    addRect(sp, 0, PH - 14, PW, 14, colCobalt);
-
-    // Top Title Hull Plate (raised cleanly into upper sky so both moons have full clearance)
-    const topX = 140, topY = 105, topW = 2200, topH = 278;
-    const topPlate = addRect(sp, topX, topY, topW, topH, colHullGlass);
-    applyDropShadow(topPlate, RGBA8(0, 0, 0), 0.55, 36.0, 16.0, -0.85);
-    addRect(sp, topX, topY, 18, topH, colOrange);
-    addRect(sp, topX, topY, topW, 4, colCobalt);
-    addRect(sp, topX, topY + topH - 6, topW, 6, colOrange);
-
-    const cStarH = 192;
+    // Corsair Emblem centered precisely on the astrochart crosshair axis
+    const cStarH = 1120;
     const cStarW = Math.round(cStarH * (bmStar.width / bmStar.height));
-    const cStarNode = addImage(sp, topX + 54, topY + Math.round((topH - cStarH) / 2), cStarW, cStarH, bmStar);
-    applyDropShadow(cStarNode, RGBA8(0, 0, 0), 0.50, 16.0, 6.0, -0.85);
+    const cStarX = Math.round((PW - cStarW) / 2);
+    const cStarY = Math.round(1140 - cStarH / 2);
+    const cStarNode = addImage(sp, cStarX, cStarY, cStarW, cStarH, bmStar);
+    applyDropShadow(cStarNode, RGBA8(0, 0, 0), 0.72, 44.0, 14.0, -0.85);
 
-    addRect(sp, topX + 82 + cStarW, topY + 46, 3.0, topH - 92, colCerulean);
-
+    // Minimalist Hero Title directly beneath the Emblem
     const sbTitle = StoryBuilder.create(); sbTitle.setToFrameTextDefaultStyle(doc.dpi, doc.format);
-    sbTitle.setGlyphAtts(mkG(fontHeroBold, 136, colWhite, 0.05));
-    sbTitle.setParagraphAtts(mkP(0, 10, 1.0));
+    sbTitle.setGlyphAtts(mkG(fontHeroBold, 196, colWhite, 0.14));
+    sbTitle.setParagraphAtts(mkP(0, 0, 1.0, ParagraphAlignXType.Centre));
     sbTitle.addText('CORSAIR');
-    sbTitle.addParagraphBreak();
-    sbTitle.setGlyphAtts(mkG(fontDisplaySemi, 27, colSkyBright, 0.07));
-    sbTitle.setParagraphAtts(mkP(0, 0, 1.15));
-    sbTitle.addText('A TABLETOP ROLEPLAYING GAME OF FRONTIER ADVENTURE & VOID SURVIVAL');
-    addFrame(sp, topX + 118 + cStarW, topY + 40, topW - (148 + cStarW), 215, sbTitle, 'Cover_Title');
+    const titleNode = addFrame(sp, 140, 1835, PW - 280, 260, sbTitle, 'Cover_Title');
+    applyDropShadow(titleNode, RGBA8(0, 0, 0), 0.65, 28.0, 10.0, -0.85);
 
-    // Bottom Core Rulebook Plate (compact on lower-left, completely clear of the Naga's knee and clawed foot)
-    const botX = 120, botY = 3195, botW = 810, botH = 175;
-    const botPlate = addRect(sp, botX, botY, botW, botH, colHullGlass);
-    applyDropShadow(botPlate, RGBA8(0, 0, 0), 0.55, 32.0, 14.0, -0.85);
-    addRect(sp, botX, botY, 14, botH, colOrange);
-    addRect(sp, botX, botY + botH - 5, botW, 5, colCobalt);
-
-    const sbBotL = StoryBuilder.create(); sbBotL.setToFrameTextDefaultStyle(doc.dpi, doc.format);
-    sbBotL.setGlyphAtts(mkG(fontHeroBold, 36, colOrange, 0.04));
-    sbBotL.setParagraphAtts(mkP(0, 6, 1.05));
-    sbBotL.addText('CORE RULEBOOK');
-    sbBotL.addParagraphBreak();
-    sbBotL.setGlyphAtts(mkG(fontDisplaySemi, 22, colWhite, 0.04));
-    sbBotL.setParagraphAtts(mkP(0, 4, 1.15));
-    sbBotL.addText('AUTHOR & LEAD DESIGNER: PÉTER CSISZÁR');
-    sbBotL.addParagraphBreak();
-    sbBotL.setGlyphAtts(mkG(fontDisplaySemi, 20, colSkyBright, 0.06));
-    sbBotL.setParagraphAtts(mkP(0, 0, 1.15));
-    sbBotL.addText('VERSION ' + BUNDLE.version);
-    addFrame(sp, botX + 40, botY + 26, botW - 60, 138, sbBotL, 'Cover_BotLeft');
+    // Clean Bottom Rulebook Label in deep eclipse shadow
+    const sbBot = StoryBuilder.create(); sbBot.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    sbBot.setGlyphAtts(mkG(fontDisplaySemi, 52, colWhite, 0.22));
+    sbBot.setParagraphAtts(mkP(0, 24, 1.1, ParagraphAlignXType.Centre));
+    sbBot.addText('CORE RULEBOOK');
+    sbBot.addParagraphBreak();
+    sbBot.setGlyphAtts(mkG(fontDisplaySemi, 26, RGBA8(168, 192, 220), 0.18));
+    sbBot.setParagraphAtts(mkP(0, 0, 1.1, ParagraphAlignXType.Centre));
+    sbBot.addText('PÉTER CSISZÁR');
+    addFrame(sp, 240, 3125, PW - 480, 190, sbBot, 'Cover_Bot');
 }
 
 // ============================================================================

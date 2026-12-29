@@ -59,6 +59,7 @@ ID_TO_SCRIPT = {
     "11_gm_threats_and_rewards": "build_chapter_11_specimen_l.js",
     "12_forbidden_archives": "build_chapter_12_specimen_l.js",
     "13_appendix": "build_chapter_13_specimen_l.js",
+    "99_back_cover": "build_back_cover_specimen_l.js",
 }
 
 
@@ -223,7 +224,13 @@ def merge_rulebook_pdfs(
 
         # Insert blank verso spacer if this chapter begins on an odd Recto folio
         # and the merged PDF currently has an odd number of pages (i.e. next page would be even/verso).
-        if add_blank_versos and etype != "front_matter" and start_folio is not None:
+        if add_blank_versos and etype == "back_cover":
+            # Back Cover must land on an even (verso) final page
+            if len(writer.pages) % 2 == 0:
+                mb = reader.pages[0].mediabox
+                writer.add_blank_page(width=float(mb.width), height=float(mb.height))
+                blank_pages_added += 1
+        elif add_blank_versos and etype != "front_matter" and start_folio is not None:
             while (len(writer.pages) + 1) < start_folio:
                 # Match A4 dimensions from first page of this chapter
                 mb = reader.pages[0].mediabox
@@ -250,6 +257,10 @@ def merge_rulebook_pdfs(
             part_title = e.get("part", "Back Matter")
             current_part_key = part_title
             label = f"Appendix: {e['title']}"
+        elif etype == "back_cover":
+            part_title = "Back Matter"
+            current_part_key = part_title
+            label = "Back Cover"
         else:
             part_title = current_part_key
             label = e["title"]
@@ -299,6 +310,15 @@ def main():
     args = ap.parse_args()
 
     entries = parse_manifest(REPO_ROOT / "rulebook" / "book_manifest.yaml")
+    back_cover_afpub = REPO_ROOT / "affinity" / "chapters" / "99_Back_Cover.afpub"
+    if back_cover_afpub.exists():
+        entries.append({
+            "id": "99_back_cover",
+            "type": "back_cover",
+            "title": "Back Cover",
+            "part": "Back Matter",
+            "afpub": "affinity/chapters/99_Back_Cover.afpub",
+        })
     chapter_pdfs: dict[str, Path] = {}
     to_export: list[tuple[dict, Path, Path, int | None]] = []
 

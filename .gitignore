@@ -44,3 +44,5 @@ __pycache__/
 
 ### Affinity Publisher ###
 *.afpub~lock~
+affinity/previews/
+affinity/pdfs/
