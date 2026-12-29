@@ -156,9 +156,38 @@ def build_manifest_toc() -> list:
     groups = []
     # Group by part (with Front Matter first, and Interludes attached to preceding Part)
     current_group = None
-    # Assign logical starting folio numbers based on estimated word-count page spans (starts at p. 1 after Front Matter, or Front Matter p. ii..9, Chapter 1 at p. 10)
-    # Wait: let's compute clean, deterministic sequential page numbers based on estimated_2col_pages!
-    ast_dir = DESKTOP_ASSETS / "ast"
+    # Map manifest entry IDs to their built Affinity Specimen L JS scripts to harvest exact START_FOLIOs!
+    scripts_dir = REPO_ROOT / "affinity" / "designs" / "scripts"
+    id_to_script = {
+        "01_core_mechanics": "build_chapter_01_specimen_l.js",
+        "interlude_01_municipal_roadblock": "build_interlude_01_specimen_l.js",
+        "02_characters": "build_chapter_02_specimen_l.js",
+        "03_classes": "build_chapter_03_specimen_l.js",
+        "interlude_02_post_war": "build_interlude_02_specimen_l.js",
+        "04_combat": "build_chapter_04_specimen_l.js",
+        "05_armory": "build_chapter_05_specimen_l.js",
+        "06_starships": "build_chapter_06_specimen_l.js",
+        "07_downtime": "build_chapter_07_specimen_l.js",
+        "interlude_03_great_tithe": "build_interlude_03_specimen_l.js",
+        "08_gazetteer": "build_chapter_08_specimen_l.js",
+        "09_factions_and_history": "build_chapter_09_specimen_l.js",
+        "interlude_04_space_tourism": "build_interlude_04_specimen_l.js",
+        "10_gm_operations": "build_chapter_10_specimen_l.js",
+        "11_gm_threats_and_rewards": "build_chapter_11_specimen_l.js",
+        "12_forbidden_archives": "build_chapter_12_specimen_l.js",
+        "13_appendix": "build_chapter_13_specimen_l.js",
+    }
+
+    def get_exact_folio(entry_id: str, fallback: int) -> int:
+        sname = id_to_script.get(entry_id)
+        if sname:
+            sp = scripts_dir / sname
+            if sp.exists():
+                m = re.search(r"START_FOLIO\s*=\s*(\d+)", sp.read_text(encoding="utf-8"))
+                if m:
+                    return int(m.group(1))
+        return fallback
+
     page_cursor = 9  # Pages 1-8 are Front Matter (Chapter 1 opens on Page 9 Recto)
     for e in entries:
         etype = e.get("type", "chapter")
@@ -174,7 +203,7 @@ def build_manifest_toc() -> list:
             })
             continue
 
-        # Estimate page count from word count of files in this entry
+        actual_folio = get_exact_folio(e["id"], page_cursor)
         words = 0
         for rf in e.get("files", []):
             txt = (REPO_ROOT / "rulebook" / rf).read_text(encoding="utf-8")
@@ -189,13 +218,13 @@ def build_manifest_toc() -> list:
             ch_num = e.get("chapter_number", "")
             current_group["items"].append({
                 "label": f"Chapter {ch_num}: {e['title']}",
-                "page": str(page_cursor),
+                "page": str(actual_folio),
             })
         elif etype == "interlude":
             if current_group is not None:
                 current_group["items"].append({
                     "label": f"Interlude — {e['title']}",
-                    "page": str(page_cursor),
+                    "page": str(actual_folio),
                 })
         elif etype == "appendix":
             part_name = e.get("part", "Back Matter")
@@ -204,9 +233,9 @@ def build_manifest_toc() -> list:
                 groups.append(current_group)
             current_group["items"].append({
                 "label": f"Appendix: {e['title']}",
-                "page": str(page_cursor),
+                "page": str(actual_folio),
             })
-        page_cursor += pages
+        page_cursor = actual_folio + pages
 
     return groups
 
