@@ -1647,7 +1647,7 @@ def run_affinity_mcp(js_code: str, render_previews: bool = True) -> dict:
     return {"used_pages": used_pages, "overflows": overflows, "output": output}
 
 
-PAGE_COUNT_DEFAULT = 17
+PAGE_COUNT_DEFAULT = 16
 
 
 def build_js(page_count: int, save_name: str) -> str:
@@ -1663,7 +1663,7 @@ def main():
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage-only", action="store_true", help="Stage assets and write JS script without opening a second SSE socket.")
-    ap.add_argument("--pages", type=int, default=14, help="Exact page count for Chapter 2 (14 pages: folios 23..36).")
+    ap.add_argument("--pages", type=int, default=16, help="Exact page count for Chapter 2 (16 pages: folios 23..38).")
     args = ap.parse_args()
 
     stage_assets()

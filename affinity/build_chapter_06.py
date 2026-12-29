@@ -1683,7 +1683,7 @@ PAGE_COUNT_DEFAULT = 18
 def build_js(page_count: int, save_name: str) -> str:
     return (
         JS_TEMPLATE
-        .replace("__START_FOLIO__", "97")
+        .replace("__START_FOLIO__", "101")
         .replace("__PAGE_COUNT__", str(page_count))
         .replace("__SAVE_NAME__", save_name)
     )
@@ -1693,7 +1693,7 @@ def main():
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage-only", action="store_true", help="Stage assets and write JS script without running Affinity MCP.")
-    ap.add_argument("--pages", type=int, default=PAGE_COUNT_DEFAULT, help="Page count for Chapter 6 (starts at folio 97).")
+    ap.add_argument("--pages", type=int, default=PAGE_COUNT_DEFAULT, help="Page count for Chapter 6 (starts at folio 101).")
     ap.add_argument("--no-previews", action="store_true", help="Run layout pass without rendering spread previews (for exact page sizing).")
     args = ap.parse_args()
 

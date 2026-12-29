@@ -22,7 +22,7 @@ const { LTRB } = require('/documentproperties.js');
 const { File } = require('/fs.js');
 
 const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_generated_assets/ast/07_downtime.json').toString());
-const START_FOLIO = 115;
+const START_FOLIO = 119;
 const PAGE_COUNT = 6;
 
 // Note: Do not call d.close() on previously open documents, as Affinity's GUI can block on a close/save prompt.
@@ -1589,6 +1589,6 @@ for (const tf of trackedFrames) {
 console.log('TOTAL_OVERFLOWS=' + overflowCount);
 
 console.log('SESSION_UUID=' + doc.sessionUuid);
-const savePath = Application.userDesktopPath + '/07_Downtime_1797419120466.afpub';
+const savePath = Application.userDesktopPath + '/07_Downtime_1798443908542.afpub';
 doc.saveAs(savePath);
 console.log('SAVED=' + savePath);

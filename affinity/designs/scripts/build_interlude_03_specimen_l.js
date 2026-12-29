@@ -26,7 +26,7 @@ const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_gene
 const INTERLUDE_ROMAN = 'INTERLUDE III';
 const INTERLUDE_TITLE = 'The Mathematics of the Great Tithe';
 const RUNNING_TITLE   = 'Interlude — ' + INTERLUDE_TITLE;
-const START_FOLIO = 131;
+const START_FOLIO = 125;
 const PAGE_COUNT = 4;
 
 // Note: Do not call d.close() on previously open documents, as Affinity's GUI can block on a close/save prompt.
@@ -381,6 +381,6 @@ console.log('FINAL_FRAME_OVERFLOW=' + lastOv);
 console.log('TOTAL_OVERFLOWS=' + overflowCount);
 
 console.log('SESSION_UUID=' + doc.sessionUuid);
-const savePath = Application.userDesktopPath + '/07b_Interlude_Great_Tithe_1797409615006.afpub';
+const savePath = Application.userDesktopPath + '/07b_Interlude_Great_Tithe_1798445299579.afpub';
 doc.saveAs(savePath);
 console.log('SAVED=' + savePath);

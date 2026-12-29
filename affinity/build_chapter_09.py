@@ -1,0 +1,1167 @@
+#!/usr/bin/env python3
+"""
+Builds `affinity/chapters/09_Factions.afpub` in the locked-in Specimen L
+("Corsair Hull & Datapad") house style via Affinity Publisher MCP.
+"""
+
+import base64
+import json
+import os
+import queue
+import re
+import shutil
+import subprocess
+import sys
+import threading
+import time
+import urllib.request
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+DESKTOP = Path(os.environ["USERPROFILE"]) / "Desktop"
+DESKTOP_ASSETS = DESKTOP / "corsair_generated_assets"
+JS_OUT_PATH = REPO_ROOT / "affinity" / "designs" / "scripts" / "build_chapter_09_specimen_l.js"
+CHAPTERS_DIR = REPO_ROOT / "affinity" / "chapters"
+PREVIEWS_DIR = REPO_ROOT / "affinity" / "previews"
+
+
+def stage_assets() -> dict:
+    DESKTOP_ASSETS.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [sys.executable, str(REPO_ROOT / "affinity" / "pipeline" / "md_to_ast.py"), "--chapter", "09_factions_and_history"],
+        check=True,
+    )
+
+    bg_src = REPO_ROOT / "assets" / "images" / "backgrounds" / "bg_sphere.jfif"
+    bg_dst = DESKTOP_ASSETS / "bg_sphere.jpg"
+    if bg_src.exists() and not bg_dst.exists():
+        shutil.copy2(bg_src, bg_dst)
+
+    hw_dir = REPO_ROOT / "assets" / "images" / "hardware"
+    for fname in [
+        "banner_spaceship_hull.png",
+        "icon_corsair_star.png",
+        "panel_hull_breach_callout.png",
+        "panel_rugged_datapad.png",
+        "panel_bulkhead_gm.png",
+    ]:
+        src = hw_dir / fname
+        if src.exists():
+            shutil.copy2(src, DESKTOP_ASSETS / fname)
+
+    ch_dest = DESKTOP_ASSETS / "chapters"
+    ch_dest.mkdir(parents=True, exist_ok=True)
+    ch09 = hw_dir / "chapters" / "chapter_09.png"
+    if ch09.exists():
+        shutil.copy2(ch09, ch_dest / "chapter_09.png")
+
+    ast_path = DESKTOP_ASSETS / "ast" / "09_factions_and_history.json"
+    return json.loads(ast_path.read_text(encoding="utf-8"))
+
+
+JS_TEMPLATE = r"""// ============================================================================
+// CORSAIR CORE RULEBOOK — CHAPTER 09: FACTIONS OF THE SPHERE (SPECIMEN L)
+// Auto-generated from compiled AST (`09_factions_and_history.json`) — 100% Verbatim
+// ============================================================================
+
+const { Application } = require('/application.js');
+const { Document, NewDocumentOptions, RasterFormat, ColourSpaceType } = require('/document.js');
+const { FontFamily } = require('/fonts.js');
+const { GlyphAtts } = require('/glyphatts.js');
+const { ParagraphAtts, ParagraphAlignXType } = require('/paragraphatts.js');
+const { StoryBuilder } = require('/storybuilder.js');
+const { Bitmap } = require('/rasterobject.js');
+const { Rectangle, Transform } = require('/geometry.js');
+const { Shape, ShapeType, ShapeCornerType } = require('/shapes.js');
+const { ShapeNodeDefinition, FrameTextNodeDefinition, ImageNodeDefinition } = require('/nodes.js');
+const { RGBA8, Gradient, ColourStop } = require('/colours.js');
+const { FillDescriptor, GradientFill, GradientFillType, BlendMode } = require('/fills.js');
+const { OuterShadowLayerEffect } = require('/layereffects.js');
+const { Selection } = require('/selections.js');
+const { DocumentCommand } = require('/commands.js');
+const { LTRB } = require('/documentproperties.js');
+const { File } = require('/fs.js');
+
+const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_generated_assets/ast/09_factions_and_history.json').toString());
+const START_FOLIO = __START_FOLIO__;
+const PAGE_COUNT = __PAGE_COUNT__;
+
+// Note: Do not call d.close() on previously open documents, as Affinity's GUI can block on a close/save prompt.
+
+// 1. Load Specimen L Assets
+const assetsDir    = Application.userDesktopPath + '/corsair_generated_assets';
+const bmBgSphere   = Bitmap.loadFromFile(assetsDir + '/bg_sphere.jpg');
+const bmStar       = Bitmap.loadFromFile(assetsDir + '/icon_corsair_star.png');
+const bmChapter09  = Bitmap.loadFromFile(assetsDir + '/chapters/chapter_09.png');
+const bmBannerHull = Bitmap.loadFromFile(assetsDir + '/banner_spaceship_hull.png');
+
+// 2. Resolve Specimen L Fonts
+function resolveFontByName(familyName, preferBold = true) {
+    const fam = FontFamily.all.find(f => f.name === familyName);
+    if (!fam) return null;
+    const cands = [];
+    for (let i = 0; i < 16; i++) {
+        try {
+            const f = fam.getFont(i);
+            if (!f) break;
+            const ps = (f.postscriptName || String(f) || '').toLowerCase();
+            cands.push({ f, ps, weight: Number(f.weight || 0) });
+        } catch (e) { break; }
+    }
+    if (!cands.length) return null;
+    if (preferBold) {
+        return (cands.find(c => c.ps.includes('bold') && !c.ps.includes('semi'))
+            || cands.find(c => c.weight >= 700)
+            || cands[cands.length - 1]).f;
+    }
+    return (cands.find(c => c.ps.includes('semibold') || c.ps.includes('semi'))
+        || cands.find(c => c.weight === 600)
+        || cands[0]).f;
+}
+
+const fontHeroBold    = resolveFontByName('Goldman', true);
+const fontDisplayBold = resolveFontByName('Chakra Petch', true);
+const fontDisplaySemi = resolveFontByName('Chakra Petch', false) || fontDisplayBold;
+
+const bahnFam     = FontFamily.all.find(f => f.name === 'Bahnschrift');
+const corbelFam   = FontFamily.all.find(f => f.name === 'Corbel');
+const consolasFam = FontFamily.all.find(f => f.name === 'Consolas');
+
+const fontBody     = bahnFam     ? bahnFam.getFont(8)     : null;
+const fontBodySemi = bahnFam     ? bahnFam.getFont(11)    : null;
+const fontBodyBold = bahnFam     ? bahnFam.getFont(14)    : null;
+const fontBodyItal = corbelFam   ? corbelFam.getFont(3)   : null;
+const fontMono     = consolasFam ? consolasFam.getFont(0) : null;
+const fontMonoBold = consolasFam ? consolasFam.getFont(2) : null;
+
+// 3. Specimen L Palette Tokens
+const colSphereVeil = RGBA8(242, 247, 253, 145);
+const colWhite      = RGBA8(255, 255, 255);
+const colCardGlass  = RGBA8(255, 255, 255, 232);
+const colIceTint    = RGBA8(228, 238, 249, 236);
+const colHull       = RGBA8(11, 25, 46);
+const colBodyInk    = RGBA8(23, 37, 59);
+const colCobalt     = RGBA8(0, 91, 181);
+const colCerulean   = RGBA8(2, 132, 199);
+const colSkyBright  = RGBA8(56, 189, 248);
+const colOrange     = RGBA8(242, 92, 5);
+const colOrangeDeep = RGBA8(198, 65, 0);
+const colSlate      = RGBA8(84, 102, 128);
+const colBorder     = RGBA8(178, 198, 222);
+
+// 4. Create Facing-Pages A4 Document (Starts on Recto Folio 145)
+const opts = NewDocumentOptions.createDefault();
+opts.width = 210; opts.height = 297; opts.dpi = 300;
+opts.colourSpace = ColourSpaceType.RGB; opts.format = RasterFormat.RGBA8;
+opts.isFacing = true; opts.isMultiPage = true; opts.pageCount = PAGE_COUNT;
+opts.createMaster = false; opts.marginsEnabled = true;
+opts.margins = new LTRB(16, 13.5, 16, 15);
+
+const doc = Document.createFromOptions(opts);
+const spreads = Array.from(doc.spreads);
+console.log('SPREAD_COUNT=' + spreads.length);
+
+let activeSp = null;
+function setSpread(sp) {
+    if (activeSp !== sp) {
+        doc.currentSpread = sp;
+        activeSp = sp;
+    }
+}
+
+const PW        = 2480.31;
+const PH        = 3507.87;
+const M_OUTER   = 160.0;
+const M_GUTTER  = 190.0;
+const COL_W     = 1030.0;
+const COL_GAP   = 70.0;
+const CONTENT_W = COL_W * 2 + COL_GAP; // 2130.0
+const COL_TOP_Y = 176.0;
+const COL_BOT_Y = 3290.0;
+
+const trackedFrames = [];
+
+// 5. Drawing Primitives
+function toFillDesc(f) {
+    if (!f) return null;
+    return f instanceof FillDescriptor ? f : FillDescriptor.createSolid(f);
+}
+
+function makeLinearGrad(x, y, w, h, c1, c2) {
+    const grad = Gradient.create([new ColourStop(c1, 0.0), new ColourStop(c2, 1.0)]);
+    const gFill = GradientFill.create(grad, GradientFillType.Linear);
+    return FillDescriptor.create(gFill, true, Transform.createScale(w, h).translate(x, y), BlendMode.Normal, false);
+}
+
+function applyDropShadow(node, col = colHull, opacity = 0.20, radius = 20.0, offset = 10.0, angle = -0.85) {
+    const sh = OuterShadowLayerEffect.create();
+    sh.enabled = true; sh.colour = col; sh.opacity = opacity;
+    sh.radius = radius; sh.offset = offset; sh.angle = angle;
+    doc.executeCommand(DocumentCommand.createSetOuterShadowLayerEffect(Selection.create(doc, [node]), sh, 0));
+}
+
+function addImage(sp, x, y, w, h, bm) {
+    const imgDef = ImageNodeDefinition.create(RasterFormat.RGBA8);
+    imgDef.bitmap = bm;
+    imgDef.transform = Transform.createScale(w / bm.width, h / bm.height).translate(x, y);
+    doc.addNode(imgDef, sp);
+    return sp.lastChild;
+}
+
+function addCoverImage(sp, boxX, boxY, boxW, boxH, bm) {
+    const scale = Math.max(boxW / bm.width, boxH / bm.height);
+    const w = bm.width * scale, h = bm.height * scale;
+    return addImage(sp, boxX + (boxW - w) / 2, boxY + (boxH - h) / 2, w, h, bm);
+}
+
+function addRect(sp, x, y, w, h, fillOrDesc, strokeCol = null, strokeW = 0) {
+    const s = Shape.create(ShapeType.Rectangle);
+    s.topLeft.cornerType = ShapeCornerType.None;
+    s.topRight.cornerType = ShapeCornerType.None;
+    s.bottomLeft.cornerType = ShapeCornerType.None;
+    s.bottomRight.cornerType = ShapeCornerType.None;
+    const stroke = strokeCol ? FillDescriptor.createSolid(strokeCol) : null;
+    doc.addNode(ShapeNodeDefinition.create(s, new Rectangle(x, y, w, h), toFillDesc(fillOrDesc), stroke, strokeCol ? strokeW : null, null), sp);
+    return sp.lastChild;
+}
+
+function addChamferRect(sp, x, y, w, h, fillOrDesc, cutTR = 11) {
+    const s = Shape.create(ShapeType.Rectangle);
+    s.useSingleRadius = false;
+    s.setAbsoluteSizes(true, w, h);
+    s.topLeft.cornerType = ShapeCornerType.None;
+    s.bottomLeft.cornerType = ShapeCornerType.None;
+    s.bottomRight.cornerType = ShapeCornerType.None;
+    s.topRight.cornerType = ShapeCornerType.Straight;
+    s.topRight.setRadius(cutTR, w, h);
+    doc.addNode(ShapeNodeDefinition.create(s, new Rectangle(x, y, w, h), toFillDesc(fillOrDesc), null, null, null), sp);
+    return sp.lastChild;
+}
+
+function addFrame(sp, x, y, w, h, sb, label) {
+    doc.addNode(FrameTextNodeDefinition.createFromStoryBuilder({ x, y, width: w, height: h }, sb), sp);
+    const node = sp.lastChild;
+    if (label) trackedFrames.push({ label, node });
+    return node;
+}
+
+function mkG(font, size, col, charSpacing = 0) {
+    const g = GlyphAtts.create();
+    if (font) g.font = font;
+    g.height = size;
+    if (charSpacing) g.characterSpacing = charSpacing;
+    g.brushFill = FillDescriptor.createSolid(col);
+    return g;
+}
+
+function mkP(spaceBefore, spaceAfter, relLead, align = ParagraphAlignXType.Left) {
+    const p = ParagraphAtts.create();
+    p.spaceBefore = spaceBefore; p.spaceAfter = spaceAfter;
+    p.relativeLeading = relLead; p.isSumBeforeAndAfterSpace = true;
+    p.alignXType = align;
+    return p;
+}
+
+function goldmanCenterY(boxY, visH, fontSize) {
+    return boxY + Math.round(visH / 2 - fontSize * 0.24);
+}
+
+function estimateLines(text, charsPerLine = 55) {
+    if (!text) return 1;
+    const words = text.split(/\s+/);
+    let lines = 1, lineLen = 0;
+    for (const w of words) {
+        if (lineLen > 0 && lineLen + 1 + w.length > charsPerLine) {
+            lines++;
+            lineLen = w.length;
+        } else {
+            lineLen += (lineLen > 0 ? 1 : 0) + w.length;
+        }
+    }
+    return lines;
+}
+
+function cleanHeadingTitle(rawTitle) {
+    return (rawTitle || '').replace(/\*/g, '').trim().toUpperCase();
+}
+
+// H2 Banner: Navy -> Cobalt gradient with Blaze-Orange bottom rule.
+function measureH2Banner(rawTitle, w = COL_W, baseFontSize = 34) {
+    const title = cleanHeadingTitle(rawTitle);
+    const availW = w - 44;
+    const estSingleW = title.length * baseFontSize * 0.80;
+    if (estSingleW <= availW) {
+        return { h: 76, fontSize: baseFontSize, multiLine: false };
+    }
+    const shrunk = Math.floor(baseFontSize * (availW / estSingleW));
+    if (shrunk >= 22) {
+        return { h: 76, fontSize: shrunk, multiLine: false };
+    }
+    const fs2 = 26;
+    const cpl = Math.floor(availW / (fs2 * 0.80));
+    const lines = Math.max(2, estimateLines(title, cpl));
+    const h = Math.ceil(lines * (fs2 * 1.32) + 32);
+    return { h, fontSize: fs2, multiLine: true };
+}
+
+function addH2Banner(sp, x, y, w, rawTitle, label) {
+    const title = cleanHeadingTitle(rawTitle);
+    const m = measureH2Banner(rawTitle, w, 34);
+    const ruleH = 4.0;
+    const bar = addRect(sp, x, y, w, m.h, makeLinearGrad(x, y, w, m.h, colHull, colCobalt));
+    applyDropShadow(bar, colHull, 0.18, 16.0, 8.0, -0.85);
+    addRect(sp, x, y + m.h - ruleH, w, ruleH, colOrange);
+
+    const availW = w - 44;
+    const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    sb.setGlyphAtts(mkG(fontHeroBold, m.fontSize, colWhite, 0.015));
+    sb.setParagraphAtts(mkP(0, 0, m.multiLine ? 1.18 : 1.05));
+    sb.addText(title);
+    if (m.multiLine) {
+        addFrame(sp, x + 22, y + 14, availW, m.h - ruleH - 16, sb, label);
+    } else {
+        addFrame(sp, x + 22, goldmanCenterY(y, m.h - ruleH, m.fontSize), availW, Math.ceil(m.fontSize * 1.45), sb, label);
+    }
+    return m.h;
+}
+
+// H3 Banner: Blaze-Orange -> Deep-Blaze gradient with Hull bottom rule.
+function measureH3Banner(rawTitle, w = COL_W, baseFontSize = 26) {
+    const title = cleanHeadingTitle(rawTitle);
+    const availW = w - 36;
+    const estSingleW = title.length * baseFontSize * 0.82;
+    if (estSingleW <= availW) {
+        return { h: 58, fontSize: baseFontSize, multiLine: false };
+    }
+    const shrunk = Math.floor(baseFontSize * (availW / estSingleW));
+    if (shrunk >= 21.5) {
+        return { h: 58, fontSize: shrunk, multiLine: false };
+    }
+    const fs2 = 22.5;
+    const cpl = Math.floor(availW / (fs2 * 0.82));
+    const lines = Math.max(2, estimateLines(title, cpl));
+    const h = Math.ceil(lines * (fs2 * 1.32) + 26);
+    return { h, fontSize: fs2, multiLine: true };
+}
+
+function addH3BlazeBanner(sp, x, y, w, rawTitle, label) {
+    const title = cleanHeadingTitle(rawTitle);
+    const m = measureH3Banner(rawTitle, w, 26);
+    const ruleH = 3.5;
+    const bar = addRect(sp, x, y, w, m.h, makeLinearGrad(x, y, w, m.h, colOrange, colOrangeDeep));
+    applyDropShadow(bar, colHull, 0.14, 12.0, 6.0, -0.85);
+    addRect(sp, x, y + m.h - ruleH, w, ruleH, colHull);
+
+    const availW = w - 36;
+    const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    sb.setGlyphAtts(mkG(fontHeroBold, m.fontSize, colWhite, 0.015));
+    sb.setParagraphAtts(mkP(0, 0, m.multiLine ? 1.18 : 1.05));
+    sb.addText(title);
+    if (m.multiLine) {
+        addFrame(sp, x + 18, y + 12, availW, m.h - ruleH - 14, sb, label);
+    } else {
+        addFrame(sp, x + 18, goldmanCenterY(y, m.h - ruleH, m.fontSize), availW, Math.ceil(m.fontSize * 1.45), sb, label);
+    }
+    return m.h;
+}
+
+// H4 Tag: Chamfered Deep-Blaze -> Orange tag (used for timeline dates & minor subheads).
+function measureH4Tag(rawTitle, maxW = COL_W, baseFontSize = 21.5) {
+    const title = cleanHeadingTitle(rawTitle);
+    const estSingleW = Math.ceil(title.length * baseFontSize * 0.82 + 48);
+    if (estSingleW <= maxW) {
+        return { h: 46, tagW: Math.max(460, estSingleW), fontSize: baseFontSize, multiLine: false };
+    }
+    const availW = maxW - 36;
+    const shrunk = Math.floor(baseFontSize * (availW / (title.length * baseFontSize * 0.82)));
+    if (shrunk >= 19.5) {
+        return { h: 46, tagW: maxW, fontSize: shrunk, multiLine: false };
+    }
+    const fs2 = 20.0;
+    const cpl = Math.floor(availW / (fs2 * 0.82));
+    const lines = Math.max(2, estimateLines(title, cpl));
+    const h = Math.ceil(lines * (fs2 * 1.32) + 22);
+    return { h, tagW: maxW, fontSize: fs2, multiLine: true };
+}
+
+function addH4BlazeTag(sp, x, y, rawTitle, label, maxW = COL_W) {
+    const title = cleanHeadingTitle(rawTitle);
+    const m = measureH4Tag(rawTitle, maxW, 21.5);
+    const ruleH = 2.5;
+    const grad = makeLinearGrad(x, y, m.tagW, m.h, colOrangeDeep, colOrange);
+    const tag = addChamferRect(sp, x, y, m.tagW, m.h, grad, 11);
+    applyDropShadow(tag, colHull, 0.12, 8.0, 4.0, -0.85);
+    addRect(sp, x, y + m.h - ruleH, m.tagW, ruleH, colHull);
+
+    const availW = m.tagW - 36;
+    const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    sb.setGlyphAtts(mkG(fontHeroBold, m.fontSize, colWhite, 0.02));
+    sb.setParagraphAtts(mkP(0, 0, m.multiLine ? 1.16 : 1.05));
+    sb.addText(title);
+    if (m.multiLine) {
+        addFrame(sp, x + 16, y + 10, availW, m.h - ruleH - 12, sb, label);
+    } else {
+        addFrame(sp, x + 16, goldmanCenterY(y, m.h - ruleH, m.fontSize), availW, Math.ceil(m.fontSize * 1.45), sb, label);
+    }
+    return m.h;
+}
+
+// H5 Subhead: Crisp inline Cobalt Goldman Bold subhead with Blaze-Orange left bar & border rule.
+function addH5Subhead(sp, x, y, w, rawTitle, label) {
+    const title = cleanHeadingTitle(rawTitle);
+    const h = 42;
+    const fontSize = 21.5;
+    const availW = w - 24;
+    let fs = fontSize;
+    if (title.length * fs * 0.80 > availW) {
+        fs = Math.max(16.5, Math.floor(fontSize * (availW / (title.length * fs * 0.80))));
+    }
+    addRect(sp, x, y + 4, 7, h - 10, colOrange);
+    addRect(sp, x + 7, y + h - 2.0, w - 7, 2.0, colBorder);
+    const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    sb.setGlyphAtts(mkG(fontHeroBold, fs, colCobalt, 0.02));
+    sb.setParagraphAtts(mkP(0, 0, 1.05));
+    sb.addText(title);
+    addFrame(sp, x + 18, goldmanCenterY(y, h - 4, fs), availW, Math.ceil(fs * 1.45), sb, label);
+    return h;
+}
+
+function cleanLatexText(s) {
+    return (s || '')
+        .replace(/\$\s*([^$]+?)\s*\$/g, (_, inner) => inner.replace(/\\text\{([^}]*)\}/g, '$1').replace(/\\/g, '').trim())
+        .replace(/\\text\{([^}]*)\}/g, '$1');
+}
+
+const BODY_STYLES = {
+    regular:    mkG(fontBody, 33.5, colBodyInk),
+    bold:       mkG(fontBodyBold, 33.5, colHull),
+    italic:     mkG(fontBodyItal, 34.5, colBodyInk),
+    boldItalic: mkG(fontBodyBold, 33.5, colCobalt),
+    mono:       mkG(fontMonoBold, 29.5, colOrangeDeep),
+};
+
+function appendRuns(sb, runs, styles) {
+    for (const r of runs) {
+        const st = r.style || 'regular';
+        if (st === 'bold') sb.setGlyphAtts(styles.bold);
+        else if (st === 'italic') sb.setGlyphAtts(styles.italic);
+        else if (st === 'bold_italic') sb.setGlyphAtts(styles.boldItalic);
+        else if (st === 'mono') sb.setGlyphAtts(styles.mono);
+        else sb.setGlyphAtts(styles.regular);
+        sb.addText(cleanLatexText(r.text));
+    }
+}
+
+function decoratePageChrome(sp, pageOriginX, isVerso, folioNum, rightTitle) {
+    addCoverImage(sp, pageOriginX, 0, PW, PH, bmBgSphere);
+    addRect(sp, pageOriginX, 0, PW, PH, colSphereVeil);
+    addRect(sp, pageOriginX, 0, PW, 10, colCobalt);
+    addRect(sp, pageOriginX, 10, PW, 5, colOrange);
+    addRect(sp, pageOriginX, PH - 15, PW, 5, colOrange);
+    addRect(sp, pageOriginX, PH - 10, PW, 10, colCobalt);
+
+    const contentX = pageOriginX + (isVerso ? M_OUTER : M_GUTTER);
+
+    if (isVerso) {
+        const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sb.setGlyphAtts(mkG(fontDisplaySemi, 23, colCobalt, 0.05));
+        sb.addText('CORSAIR ROLEPLAYING GAME');
+        addFrame(sp, contentX, 82, 1000, 36, sb, `P${folioNum}_Head`);
+        addRect(sp, contentX, 130, CONTENT_W, 2.0, colBorder);
+        addRect(sp, contentX, 129, 180, 4.0, colOrange);
+    } else {
+        const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sb.setGlyphAtts(mkG(fontDisplaySemi, 23, colOrangeDeep, 0.05));
+        sb.setParagraphAtts(mkP(0, 0, 1.2, ParagraphAlignXType.Right));
+        sb.addText(rightTitle.toUpperCase());
+        addFrame(sp, contentX + CONTENT_W - 1350, 82, 1350, 36, sb, `P${folioNum}_Head`);
+        addRect(sp, contentX, 130, CONTENT_W, 2.0, colBorder);
+        addRect(sp, contentX + CONTENT_W - 180, 129, 180, 4.0, colOrange);
+    }
+
+    addRect(sp, contentX, 3330, CONTENT_W, 2.0, colBorder);
+    const fStarH = 44;
+    const fStarW = Math.round(fStarH * (bmStar.width / bmStar.height));
+
+    if (isVerso) {
+        const sbNum = StoryBuilder.create(); sbNum.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sbNum.setGlyphAtts(mkG(fontHeroBold, 31, colOrange, 0.05));
+        sbNum.addText(String(folioNum).padStart(2, '0'));
+        addFrame(sp, contentX, 3346, 160, 44, sbNum, `P${folioNum}_Folio`);
+
+        const sbT = StoryBuilder.create(); sbT.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sbT.setGlyphAtts(mkG(fontDisplaySemi, 23, colCobalt, 0.05));
+        sbT.setParagraphAtts(mkP(0, 0, 1.2, ParagraphAlignXType.Right));
+        sbT.addText('CORSAIR ROLEPLAYING GAME');
+        addFrame(sp, contentX + CONTENT_W - 950 - fStarW - 16, 3350, 950, 36, sbT, `P${folioNum}_Foot`);
+        addImage(sp, contentX + CONTENT_W - fStarW, 3342, fStarW, fStarH, bmStar);
+    } else {
+        addImage(sp, contentX, 3342, fStarW, fStarH, bmStar);
+        const sbT = StoryBuilder.create(); sbT.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sbT.setGlyphAtts(mkG(fontDisplaySemi, 23, colCobalt, 0.05));
+        sbT.addText(rightTitle.toUpperCase());
+        addFrame(sp, contentX + fStarW + 16, 3350, 1250, 36, sbT, `P${folioNum}_Foot`);
+
+        const sbNum = StoryBuilder.create(); sbNum.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sbNum.setGlyphAtts(mkG(fontHeroBold, 31, colOrange, 0.05));
+        sbNum.setParagraphAtts(mkP(0, 0, 1.2, ParagraphAlignXType.Right));
+        sbNum.addText(String(folioNum).padStart(2, '0'));
+        addFrame(sp, contentX + CONTENT_W - 160, 3346, 160, 44, sbNum, `P${folioNum}_Folio`);
+    }
+}
+
+// 6. Build Ordered Columns Across All Pages
+const CHAPTER_HEAD_TITLE = 'Chapter 9: Factions of the Sphere';
+const COLUMNS = [];
+let pNum = 0;
+for (let sIdx = 0; sIdx < spreads.length; sIdx++) {
+    const sp = spreads[sIdx];
+    setSpread(sp);
+    if (sIdx === 0) {
+        pNum++;
+        const folio = START_FOLIO + pNum - 1;
+        decoratePageChrome(sp, 0, false, folio, CHAPTER_HEAD_TITLE);
+        const cx = M_GUTTER;
+        COLUMNS.push({ sp, page: folio, pageIdx: pNum, col: 1, x: cx, pageX: cx, topY: 418, botY: COL_BOT_Y });
+        COLUMNS.push({ sp, page: folio, pageIdx: pNum, col: 2, x: cx + COL_W + COL_GAP, pageX: cx, topY: 418, botY: COL_BOT_Y });
+    } else {
+        if (pNum < PAGE_COUNT) {
+            pNum++;
+            const folio = START_FOLIO + pNum - 1;
+            decoratePageChrome(sp, 0, true, folio, CHAPTER_HEAD_TITLE);
+            COLUMNS.push({ sp, page: folio, pageIdx: pNum, col: 1, x: M_OUTER, pageX: M_OUTER, topY: COL_TOP_Y, botY: COL_BOT_Y });
+            COLUMNS.push({ sp, page: folio, pageIdx: pNum, col: 2, x: M_OUTER + COL_W + COL_GAP, pageX: M_OUTER, topY: COL_TOP_Y, botY: COL_BOT_Y });
+        }
+        if (pNum < PAGE_COUNT) {
+            pNum++;
+            const folio = START_FOLIO + pNum - 1;
+            decoratePageChrome(sp, PW, false, folio, CHAPTER_HEAD_TITLE);
+            const rx = PW + M_GUTTER;
+            COLUMNS.push({ sp, page: folio, pageIdx: pNum, col: 1, x: rx, pageX: rx, topY: COL_TOP_Y, botY: COL_BOT_Y });
+            COLUMNS.push({ sp, page: folio, pageIdx: pNum, col: 2, x: rx + COL_W + COL_GAP, pageX: rx, topY: COL_TOP_Y, botY: COL_BOT_Y });
+        }
+    }
+}
+
+// --- PAGE 1 HERO H1 CHAPTER 09 OPENER BANNER ---
+{
+    const sp = spreads[0];
+    setSpread(sp);
+    const bx = M_GUTTER, banY = 156, banH = 228;
+    const bNode = addImage(sp, bx, banY, CONTENT_W, banH, bmBannerHull);
+    applyDropShadow(bNode, colHull, 0.26, 28.0, 14.0, -0.85);
+
+    const starH = 164;
+    const starW = Math.round(starH * (bmStar.width / bmStar.height));
+    const starNode = addImage(sp, bx + 74, banY + Math.round((banH - starH) / 2), starW, starH, bmStar);
+    applyDropShadow(starNode, RGBA8(0, 0, 0), 0.40, 12.0, 5.0, -0.85);
+
+    const numH = 128;
+    const numW = Math.round(numH * (bmChapter09.width / bmChapter09.height));
+    const numX = bx + 102 + starW;
+    const numNode = addImage(sp, numX, banY + Math.round((banH - numH) / 2), numW, numH, bmChapter09);
+    applyDropShadow(numNode, RGBA8(0, 0, 0), 0.45, 10.0, 4.0, -0.85);
+
+    addRect(sp, numX + numW + 26, banY + 50, 2.5, 128, colCerulean);
+
+    const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    sb.setGlyphAtts(mkG(fontHeroBold, 56, colWhite, 0.02));
+    sb.setParagraphAtts(mkP(0, 10, 1.05));
+    sb.addText('FACTIONS OF THE SPHERE');
+    sb.addParagraphBreak();
+    sb.setGlyphAtts(mkG(fontDisplaySemi, 22.5, colSkyBright, 0.05));
+    sb.setParagraphAtts(mkP(0, 0, 1.15));
+    sb.addText('FLOTILLA, COLONIES, MEGACORPS, INSTITUTIONS, CORSAIRS, UNDERWORLD & ALIENS');
+    addFrame(sp, numX + numW + 58, banY + 66, CONTENT_W - (numX + numW + 58 - bx) - 70, 138, sb, 'Ch09_H1_Title');
+}
+
+// 7. Column Flow State Machine
+let colIdx = 0;
+let curY = COLUMNS[0].topY;
+let frameSeq = 0;
+let overflowColsWarned = false;
+const pageCol1EndY = {};
+
+function curCol() { return COLUMNS[colIdx]; }
+
+function nextCol() {
+    const c = curCol();
+    if (c.col === 1) pageCol1EndY[c.page] = curY;
+    if (colIdx < COLUMNS.length - 1) {
+        colIdx++;
+        curY = COLUMNS[colIdx].topY;
+        setSpread(COLUMNS[colIdx].sp);
+    } else if (!overflowColsWarned) {
+        overflowColsWarned = true;
+        console.log('WARN: Reached end of allocated columns!');
+    }
+}
+
+function ensureSpace(neededH) {
+    if (curY + neededH > curCol().botY && curY > curCol().topY + 10) {
+        nextCol();
+    }
+}
+
+// Native Specimen L 1-Column Flotilla Command Org Chart (`02_the_flotilla.md`)
+function renderFlotillaOrgChart() {
+    const boxH = 750;
+    if (curY > curCol().topY + 12) curY += 8;
+    ensureSpace(boxH + 20);
+    const c = curCol();
+    setSpread(c.sp);
+
+    const x = c.x;
+    const y = curY;
+    const w = COL_W;
+
+    // Outer glass schematic card
+    const bg = addRect(c.sp, x, y, w, boxH, colCardGlass, colCobalt, 2.0);
+    applyDropShadow(bg, colHull, 0.16, 18.0, 8.0, -0.85);
+    addRect(c.sp, x, y, w, 6.0, colOrange);
+
+    const midX = x + w / 2;
+
+    // Helper for centered top command boxes
+    function drawCommandNode(nx, ny, nw, nh, title, subtitle, isTop) {
+        const fill = makeLinearGrad(nx, ny, nw, nh, colHull, colCobalt);
+        const node = addRect(c.sp, nx, ny, nw, nh, fill);
+        applyDropShadow(node, colHull, 0.15, 10.0, 5.0, -0.85);
+        addRect(c.sp, nx, ny + nh - 3.5, nw, 3.5, isTop ? colOrange : colSkyBright);
+
+        const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sb.setGlyphAtts(mkG(fontHeroBold, 23, colWhite, 0.02));
+        sb.setParagraphAtts(mkP(0, 4, 1.08, ParagraphAlignXType.Centre));
+        sb.addText(title);
+        sb.addParagraphBreak();
+        sb.setGlyphAtts(mkG(fontDisplaySemi, 18.5, colSkyBright, 0.03));
+        sb.setParagraphAtts(mkP(0, 0, 1.1, ParagraphAlignXType.Centre));
+        sb.addText(subtitle);
+        addFrame(c.sp, nx + 14, ny + 14, nw - 28, nh - 20, sb, `OrgNode_${++frameSeq}`);
+    }
+
+    const topW = 680, topH = 88;
+    const b1Y = y + 28;
+    drawCommandNode(midX - topW / 2, b1Y, topW, topH, 'THE COLONIAL FORUM', '(Colonial Delegates & Purse Strings)', true);
+
+    // Connector 1 -> 2
+    addRect(c.sp, midX - 2, b1Y + topH, 4, 38, colCobalt);
+    addRect(c.sp, midX - 7, b1Y + topH + 30, 14, 8, colOrange);
+
+    const b2Y = b1Y + topH + 38;
+    drawCommandNode(midX - topW / 2, b2Y, topW, topH, 'THE ADMIRALTY BOARD', '(Operational Military Command)', false);
+
+    // Branching connector 2 -> Wings / Corps
+    const splitY = b2Y + topH + 24;
+    const colBoxW = 468;
+    const leftX = x + 32;
+    const rightX = x + w - 32 - colBoxW;
+    const leftMid = leftX + colBoxW / 2;
+    const rightMid = rightX + colBoxW / 2;
+
+    addRect(c.sp, midX - 2, b2Y + topH, 4, 24, colCobalt);
+    addRect(c.sp, leftMid - 2, splitY, rightMid - leftMid + 4, 4, colCobalt);
+    addRect(c.sp, leftMid - 2, splitY, 4, 26, colCobalt);
+    addRect(c.sp, rightMid - 2, splitY, 4, 26, colCobalt);
+    addRect(c.sp, leftMid - 7, splitY + 18, 14, 8, colOrange);
+    addRect(c.sp, rightMid - 7, splitY + 18, 14, 8, colOrange);
+
+    const listTopY = splitY + 26;
+    const listBoxH = 424;
+
+    function drawBranchBox(bx, title, subtitle, items) {
+        addRect(c.sp, bx, listTopY, colBoxW, listBoxH, colIceTint, colBorder, 1.5);
+        addRect(c.sp, bx, listTopY, colBoxW, 74, makeLinearGrad(bx, listTopY, colBoxW, 74, colOrange, colOrangeDeep));
+        addRect(c.sp, bx, listTopY + 71, colBoxW, 3.0, colHull);
+
+        const sbH = StoryBuilder.create(); sbH.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sbH.setGlyphAtts(mkG(fontHeroBold, 21.5, colWhite, 0.02));
+        sbH.setParagraphAtts(mkP(0, 2, 1.05, ParagraphAlignXType.Centre));
+        sbH.addText(title);
+        sbH.addParagraphBreak();
+        sbH.setGlyphAtts(mkG(fontDisplaySemi, 17.5, colWhite, 0.02));
+        sbH.setParagraphAtts(mkP(0, 0, 1.1, ParagraphAlignXType.Centre));
+        sbH.addText(subtitle);
+        addFrame(c.sp, bx + 10, listTopY + 10, colBoxW - 20, 60, sbH, `OrgBH_${++frameSeq}`);
+
+        const sbL = StoryBuilder.create(); sbL.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        items.forEach((txt, idx) => {
+            if (idx > 0) sbL.addParagraphBreak();
+            sbL.setParagraphAtts(mkP(0, idx === items.length - 1 ? 0 : 7, 1.25));
+            sbL.setGlyphAtts(mkG(fontMonoBold, 25, colCobalt));
+            sbL.addText(`${idx + 1}. `);
+            sbL.setGlyphAtts(mkG(fontBodyBold, 28, colHull));
+            sbL.addText(txt);
+        });
+        addFrame(c.sp, bx + 26, listTopY + 90, colBoxW - 44, listBoxH - 102, sbL, `OrgBL_${++frameSeq}`);
+    }
+
+    drawBranchBox(leftX, 'THE SIX WINGS', '(Strategic Objectives)', [
+        'Administrative',
+        'Transit',
+        'Patrol',
+        'Scout',
+        'Bastion',
+        'Sword',
+    ]);
+
+    drawBranchBox(rightX, 'THE SEVEN CORPS', '(Technical Specialties)', [
+        'Marine Corps',
+        'Pilot Corps',
+        'Engineering Corps',
+        'Medical Corps',
+        'Officer Corps',
+        'Sailor Corps',
+        'Admin Corps',
+    ]);
+
+    curY = y + boxH + 20;
+}
+
+function renderParagraphBlock(blk) {
+    const lineH = 46.8;
+    const totalLines = estimateLines(cleanLatexText(blk.text), 54);
+    const estH = Math.ceil(totalLines * lineH + 16);
+    const remH = curCol().botY - curY;
+
+    const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    sb.setParagraphAtts(mkP(0, 0, 1.38));
+    appendRuns(sb, blk.runs, BODY_STYLES);
+
+    if (estH <= remH) {
+        const c = curCol();
+        setSpread(c.sp);
+        addFrame(c.sp, c.x, curY, COL_W, estH, sb, `Para_${++frameSeq}`);
+        curY += estH + 14;
+        return;
+    }
+
+    const rawLinesHere = Math.floor((remH - 6) / lineH);
+    const linesHere = (totalLines >= 5) ? Math.min(rawLinesHere, totalLines - 2) : rawLinesHere;
+    if (linesHere >= 3 && (totalLines - linesHere) >= 2) {
+        const c1 = curCol();
+        setSpread(c1.sp);
+        const h1 = Math.ceil(linesHere * lineH + 4);
+        doc.addNode(FrameTextNodeDefinition.createFromStoryBuilder({ x: c1.x, y: curY, width: COL_W, height: h1 }, sb), c1.sp);
+        const node1 = c1.sp.lastChild;
+        curY += h1;
+
+        nextCol();
+        const c2 = curCol();
+        setSpread(c2.sp);
+        const remLines = totalLines - linesHere;
+        const h2 = Math.ceil((remLines + 1) * lineH + 12);
+        const sb2 = StoryBuilder.create(); sb2.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        const node2 = addFrame(c2.sp, c2.x, curY, COL_W, Math.min(c2.botY - curY, h2), sb2, `ParaCont_${++frameSeq}`);
+        doc.executeCommand(DocumentCommand.createLinkTextFrame(node1, node2));
+        curY += h2 + 14;
+        return;
+    }
+
+    nextCol();
+    const c = curCol();
+    setSpread(c.sp);
+    addFrame(c.sp, c.x, curY, COL_W, Math.min(c.botY - curY, estH), sb, `Para_${++frameSeq}`);
+    curY += estH + 14;
+}
+
+function renderListBlock(blk) {
+    const lineH = 45.8;
+    let topNum = 0;
+    blk.items.forEach((item, idx) => {
+        const isSub = (item.indent || 0) > 0;
+        const indentPx = isSub ? 42 : 0;
+        if (blk.ordered && !isSub) topNum++;
+        const prefix = (blk.ordered && !isSub)
+            ? `${String(topNum).padStart(2, '0')}. `
+            : (isSub ? '▪  ' : '◈  ');
+        const cpl = Math.max(40, Math.floor(54 * ((COL_W - indentPx) / COL_W)));
+        const totalLines = estimateLines(prefix + cleanLatexText(item.text), cpl);
+        const estH = Math.ceil(totalLines * lineH + 14);
+        const afterGap = (idx === blk.items.length - 1 ? 16 : 8);
+
+        const nextItem = blk.items[idx + 1];
+        if (!isSub && nextItem && (nextItem.indent || 0) > 0 && totalLines <= 3) {
+            const subLines = Math.min(3, estimateLines('▪  ' + cleanLatexText(nextItem.text), 48));
+            const subH = Math.ceil(subLines * lineH + 14);
+            if (curY + estH + afterGap + subH > curCol().botY && curY > curCol().topY + 20) {
+                nextCol();
+            }
+        }
+
+        const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sb.setParagraphAtts(mkP(0, 0, 1.35));
+        if (blk.ordered && !isSub) {
+            sb.setGlyphAtts(mkG(fontMonoBold, 29, colCobalt));
+            sb.addText(prefix);
+        } else if (isSub) {
+            sb.setGlyphAtts(mkG(fontBodyBold, 28, colCobalt));
+            sb.addText(prefix);
+        } else {
+            sb.setGlyphAtts(mkG(fontBodyBold, 31, colOrange));
+            sb.addText(prefix);
+        }
+        appendRuns(sb, item.runs, BODY_STYLES);
+
+        const remH = curCol().botY - curY;
+        if (estH <= remH) {
+            const c = curCol();
+            setSpread(c.sp);
+            addFrame(c.sp, c.x + indentPx, curY, COL_W - indentPx, estH, sb, `List_${++frameSeq}`);
+            curY += estH + afterGap;
+            return;
+        }
+
+        const rawLinesHere = Math.floor((remH - 6) / lineH);
+        const linesHere = (totalLines >= 5) ? Math.min(rawLinesHere, totalLines - 2) : rawLinesHere;
+        if (linesHere >= 3 && (totalLines - linesHere) >= 2) {
+            const c1 = curCol();
+            setSpread(c1.sp);
+            const h1 = Math.ceil(linesHere * lineH + 4);
+            doc.addNode(FrameTextNodeDefinition.createFromStoryBuilder({ x: c1.x + indentPx, y: curY, width: COL_W - indentPx, height: h1 }, sb), c1.sp);
+            const node1 = c1.sp.lastChild;
+            curY += h1;
+
+            nextCol();
+            const c2 = curCol();
+            setSpread(c2.sp);
+            const remLines = totalLines - linesHere;
+            const h2 = Math.ceil((remLines + 1) * lineH + 14);
+            const sb2 = StoryBuilder.create(); sb2.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+            const node2 = addFrame(c2.sp, c2.x + indentPx, curY, COL_W - indentPx, Math.min(c2.botY - curY, h2), sb2, `ListCont_${++frameSeq}`);
+            doc.executeCommand(DocumentCommand.createLinkTextFrame(node1, node2));
+            curY += h2 + afterGap;
+            return;
+        }
+
+        nextCol();
+        const c = curCol();
+        setSpread(c.sp);
+        addFrame(c.sp, c.x + indentPx, curY, COL_W - indentPx, Math.min(c.botY - curY, estH), sb, `List_${++frameSeq}`);
+        curY += estH + afterGap;
+    });
+}
+
+function estimateListMinKeepH(listBlk) {
+    if (!listBlk || !listBlk.items || !listBlk.items.length) return 150;
+    const l0 = Math.min(3, estimateLines('◈  ' + cleanLatexText(listBlk.items[0].text), 54));
+    let h = Math.ceil(l0 * 45.8 + 18);
+    if (l0 <= 1 && listBlk.items.length >= 2) {
+        const l1 = Math.min(2, estimateLines('◈  ' + cleanLatexText(listBlk.items[1].text), 54));
+        h += Math.ceil(l1 * 45.8 + 12);
+    }
+    return h;
+}
+
+function estimateBlockMinKeepH(blocks, startIdx) {
+    const blk = blocks[startIdx];
+    if (!blk) return 200;
+    if (blk.type === 'code_block') return 770;
+    if (blk.type === 'paragraph') {
+        const lines = estimateLines(cleanLatexText(blk.text), 55);
+        let h = Math.ceil(Math.min(lines, 6) * 46.8 + 20);
+        const nextBlk = blocks[startIdx + 1];
+        if ((lines <= 3 || blk.text.trim().endsWith(':')) && nextBlk) {
+            if (nextBlk.type === 'list' && nextBlk.items && nextBlk.items.length) {
+                h = Math.ceil(lines * 46.8 + 20 + estimateListMinKeepH(nextBlk));
+            } else if (nextBlk.type === 'paragraph') {
+                h = Math.ceil(lines * 46.8 + 20 + Math.min(3, estimateLines(cleanLatexText(nextBlk.text), 55)) * 46.8 + 16);
+            }
+        }
+        return Math.max(h, 210);
+    }
+    if (blk.type === 'list' && blk.items && blk.items.length) {
+        return Math.max(estimateListMinKeepH(blk) + 12, 190);
+    }
+    if (blk.type === 'heading') {
+        if (blk.level === 3) return measureH3Banner(blk.text).h + 16 + estimateBlockMinKeepH(blocks, startIdx + 1);
+        if (blk.level === 4) return measureH4Tag(blk.text).h + 14 + estimateBlockMinKeepH(blocks, startIdx + 1);
+        if (blk.level >= 5) return 56 + estimateBlockMinKeepH(blocks, startIdx + 1);
+        return 260;
+    }
+    return 200;
+}
+
+// 8. Flow All 9 Sections Continuously in Smooth 2-Column Flow
+for (let sIdx = 0; sIdx < AST.sections.length; sIdx++) {
+    const sec = AST.sections[sIdx];
+    const blocks = sec.blocks;
+    for (let i = 0; i < blocks.length; i++) {
+        const blk = blocks[i];
+        const nextBlk = blocks[i + 1] || null;
+
+        if (blk.type === 'thematic_break') {
+            if (nextBlk && nextBlk.type === 'heading' && nextBlk.level <= 3) {
+                continue;
+            }
+            if (curY > curCol().topY + 40 && curY < curCol().botY - 160) {
+                addRect(curCol().sp, curCol().x, curY + 4, COL_W, 2.0, colBorder);
+                addRect(curCol().sp, curCol().x, curY + 3, 120, 4.0, colOrange);
+                curY += 22;
+            }
+            continue;
+        }
+
+        if (blk.type === 'heading') {
+            if (blk.level === 1 && sIdx === 0) continue;
+
+            const nextMinH = estimateBlockMinKeepH(blocks, i + 1);
+            if (blk.level <= 2) {
+                const mh = measureH2Banner(blk.text).h;
+                if (curY > curCol().topY + 20) curY += 18;
+                ensureSpace(mh + 18 + Math.max(220, Math.min(nextMinH, 420)) + 20);
+                const c = curCol();
+                setSpread(c.sp);
+                curY += addH2Banner(c.sp, c.x, curY, COL_W, blk.text, `H2_${++frameSeq}`) + 18;
+                continue;
+            }
+            if (blk.level === 3) {
+                const mh = measureH3Banner(blk.text).h;
+                if (curY > curCol().topY + 20) curY += 14;
+                ensureSpace(mh + 16 + Math.min(nextMinH, 360) + 14);
+                const c = curCol();
+                setSpread(c.sp);
+                curY += addH3BlazeBanner(c.sp, c.x, curY, COL_W, blk.text, `H3_${++frameSeq}`) + 16;
+                continue;
+            }
+            if (blk.level === 4) {
+                const mh = measureH4Tag(blk.text).h;
+                if (curY > curCol().topY + 20) curY += 12;
+                ensureSpace(mh + 14 + Math.min(nextMinH, 300) + 12);
+                const c = curCol();
+                setSpread(c.sp);
+                curY += addH4BlazeTag(c.sp, c.x, curY, blk.text, `H4_${++frameSeq}`) + 14;
+                continue;
+            }
+            if (blk.level >= 5) {
+                if (curY > curCol().topY + 20) curY += 10;
+                ensureSpace(42 + 12 + Math.min(nextMinH, 240) + 12);
+                const c = curCol();
+                setSpread(c.sp);
+                curY += addH5Subhead(c.sp, c.x, curY, COL_W, blk.text, `H5_${++frameSeq}`) + 12;
+                continue;
+            }
+        }
+
+        if (blk.type === 'code_block') {
+            if (/COLONIAL FORUM/i.test(blk.text || '')) {
+                renderFlotillaOrgChart();
+            }
+            continue;
+        }
+
+        if (blk.type === 'paragraph') {
+            if (nextBlk) {
+                const pLines = estimateLines(cleanLatexText(blk.text), 55);
+                if (pLines <= 3 || blk.text.trim().endsWith(':')) {
+                    const pH = Math.ceil(pLines * 46.8 + 20);
+                    if (nextBlk.type === 'list' && nextBlk.items && nextBlk.items.length) {
+                        ensureSpace(pH + estimateListMinKeepH(nextBlk));
+                    }
+                }
+            }
+            renderParagraphBlock(blk);
+            continue;
+        }
+        if (blk.type === 'list') {
+            renderListBlock(blk);
+            continue;
+        }
+    }
+    console.log(`AFTER_SEC_${sIdx}: colIdx=${colIdx} pageIdx=${curCol().pageIdx} folio=${curCol().page} y=${Math.round(curY)}`);
+}
+
+console.log('USED_PAGES=' + curCol().pageIdx);
+
+// Closing Winged Split Corsair Star ornament centered cleanly on the final page (or final column)
+{
+    const c = curCol();
+    const maxUsedY = (c.col === 2) ? Math.max(pageCol1EndY[c.page] || c.topY, curY) : curY;
+    const fullRemH = c.botY - maxUsedY;
+    const colRemH = c.botY - curY;
+    if (fullRemH >= 250) {
+        setSpread(c.sp);
+        const ox = c.pageX;
+        const ow = CONTENT_W;
+        const oy = maxUsedY + Math.round((fullRemH - 200) / 2);
+        const lineW = Math.min(480, Math.round((ow - 260) / 2));
+        const starH = 175;
+        const starW = Math.round(starH * (bmStar.width / bmStar.height));
+        const cxMid = ox + ow / 2;
+        addRect(c.sp, cxMid - starW / 2 - 28 - lineW, oy + 98, lineW, 2.5, colBorder);
+        addRect(c.sp, cxMid + starW / 2 + 28, oy + 98, lineW, 2.5, colBorder);
+        const stNode = addImage(c.sp, Math.round(cxMid - starW / 2), oy + 10, starW, starH, bmStar);
+        applyDropShadow(stNode, colHull, 0.22, 16.0, 6.0, -0.85);
+    } else if (colRemH >= 250) {
+        setSpread(c.sp);
+        const ox = c.x;
+        const ow = COL_W;
+        const oy = curY + Math.round((colRemH - 180) / 2);
+        const starH = 155;
+        const starW = Math.round(starH * (bmStar.width / bmStar.height));
+        const lineW = Math.min(280, Math.round((ow - starW - 56) / 2));
+        const cxMid = ox + ow / 2;
+        addRect(c.sp, cxMid - starW / 2 - 24 - lineW, oy + 86, lineW, 2.5, colBorder);
+        addRect(c.sp, cxMid + starW / 2 + 24, oy + 86, lineW, 2.5, colBorder);
+        const stNode = addImage(c.sp, Math.round(cxMid - starW / 2), oy + 8, starW, starH, bmStar);
+        applyDropShadow(stNode, colHull, 0.22, 16.0, 6.0, -0.85);
+    }
+}
+
+// 9. Overflow Audit & Save
+let overflowCount = 0;
+for (const tf of trackedFrames) {
+    try {
+        const ov = tf.node.textFrameInterface.textFlow.getOverflowInfo();
+        const st = ov.state.toString();
+        if (st !== 'None' && st !== 'Safe') {
+            console.log('OVERFLOW_DETECTED:', tf.label, st);
+            overflowCount++;
+        }
+    } catch (e) {}
+}
+console.log('TOTAL_OVERFLOWS=' + overflowCount);
+
+console.log('SESSION_UUID=' + doc.sessionUuid);
+const savePath = Application.userDesktopPath + '/__SAVE_NAME__';
+doc.saveAs(savePath);
+console.log('SAVED=' + savePath);
+"""
+
+
+def run_affinity_mcp(js_code: str, render_previews: bool = True) -> dict:
+    q: queue.Queue = queue.Queue()
+    url = "http://[::1]:6767/sse"
+    req = urllib.request.Request(url, headers={"Accept": "text/event-stream"})
+
+    def read_sse():
+        with urllib.request.urlopen(req) as resp:
+            while True:
+                raw = resp.readline()
+                if not raw:
+                    break
+                s = raw.decode("utf-8").strip()
+                if s.startswith("data:"):
+                    payload = s[5:].strip()
+                    try:
+                        q.put(json.loads(payload))
+                    except Exception:
+                        q.put(payload)
+
+    threading.Thread(target=read_sse, daemon=True).start()
+    session_endpoint = q.get(timeout=10)
+    while not isinstance(session_endpoint, str) or not session_endpoint.startswith("/"):
+        session_endpoint = q.get(timeout=10)
+    post_url = "http://[::1]:6767" + session_endpoint
+
+    def send_rpc(msg):
+        data = json.dumps(msg).encode("utf-8")
+        r = urllib.request.Request(post_url, data=data, headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(r, timeout=30):
+            pass
+
+    def wait_for(req_id, timeout=360):
+        while True:
+            item = q.get(timeout=timeout)
+            if isinstance(item, dict) and item.get("id") == req_id:
+                if "error" in item:
+                    raise RuntimeError(f"JSON-RPC Error for id={req_id}: {item['error']}")
+                return item
+
+    send_rpc({
+        "jsonrpc": "2.0", "id": 1, "method": "initialize",
+        "params": {"protocolVersion": "2025-11-25", "capabilities": {}, "clientInfo": {"name": "Antigravity", "version": "1.0.0"}}
+    })
+    wait_for(1)
+    send_rpc({"jsonrpc": "2.0", "method": "notifications/initialized"})
+    send_rpc({
+        "jsonrpc": "2.0", "id": 2, "method": "tools/call",
+        "params": {"name": "read_sdk_documentation_topic", "arguments": {"filename": "preamble"}}
+    })
+    wait_for(2)
+
+    send_rpc({
+        "jsonrpc": "2.0", "id": 3, "method": "tools/call",
+        "params": {"name": "execute_script", "arguments": {"script": js_code}}
+    })
+    res = wait_for(3, timeout=360)
+    content = res.get("result", {}).get("content", [])
+    output = "\n".join(c.get("text", "") for c in content if isinstance(c, dict))
+    print("=== AFFINITY SCRIPT OUTPUT ===")
+    print(output)
+    if res.get("error") or res.get("result", {}).get("isError"):
+        raise RuntimeError(f"Affinity script error: {res}")
+
+    m_uuid = re.search(r"SESSION_UUID=([A-Fa-f0-9\-]+)", output)
+    m_sp = re.search(r"SPREAD_COUNT=(\d+)", output)
+    m_used = re.search(r"USED_PAGES=(\d+)", output)
+    m_ov = re.search(r"TOTAL_OVERFLOWS=(\d+)", output)
+    doc_uuid = m_uuid.group(1) if m_uuid else None
+    spread_count = int(m_sp.group(1)) if m_sp else 10
+    used_pages = int(m_used.group(1)) if m_used else PAGE_COUNT_DEFAULT
+    overflows = int(m_ov.group(1)) if m_ov else -1
+
+    m_saved = re.search(r"SAVED=(.+)", output)
+    desktop_afpub = Path(m_saved.group(1).strip()) if m_saved else (DESKTOP / "09_Factions.afpub")
+    CHAPTERS_DIR.mkdir(parents=True, exist_ok=True)
+    dest_afpub = CHAPTERS_DIR / "09_Factions.afpub"
+    if render_previews and desktop_afpub.exists():
+        shutil.copy2(desktop_afpub, dest_afpub)
+        print(f"[OK] Copied {desktop_afpub} -> {dest_afpub}")
+
+    if render_previews and doc_uuid:
+        PREVIEWS_DIR.mkdir(parents=True, exist_ok=True)
+        for old_p in PREVIEWS_DIR.glob("ch09_spread_*.jpg"):
+            old_p.unlink()
+        for sp_idx in range(spread_count):
+            send_rpc({
+                "jsonrpc": "2.0", "id": 10 + sp_idx, "method": "tools/call",
+                "params": {"name": "render_spread", "arguments": {"document_session_uuid": doc_uuid, "spread_index": sp_idx}}
+            })
+            sp_res = wait_for(10 + sp_idx, timeout=60)
+            c_list = sp_res.get("result", {}).get("content", [])
+            for item in c_list:
+                if isinstance(item, dict) and item.get("data"):
+                    out_jpg = PREVIEWS_DIR / f"ch09_spread_{sp_idx}.jpg"
+                    out_jpg.write_bytes(base64.b64decode(item["data"]))
+                    print(f"[OK] Rendered spread {sp_idx} -> {out_jpg}")
+                    break
+
+    return {"used_pages": used_pages, "overflows": overflows, "output": output}
+
+
+PAGE_COUNT_DEFAULT = 14
+
+
+def build_js(page_count: int, save_name: str) -> str:
+    return (
+        JS_TEMPLATE
+        .replace("__START_FOLIO__", "145")
+        .replace("__PAGE_COUNT__", str(page_count))
+        .replace("__SAVE_NAME__", save_name)
+    )
+
+
+def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--stage-only", action="store_true", help="Stage assets and write JS script without running Affinity MCP.")
+    ap.add_argument("--pages", type=int, default=PAGE_COUNT_DEFAULT, help="Page count for Chapter 9 (starts at folio 145).")
+    ap.add_argument("--no-previews", action="store_true", help="Run layout pass without rendering spread previews.")
+    args = ap.parse_args()
+
+    stage_assets()
+    save_name = f"09_Factions_{int(time.time() * 1000)}.afpub"
+    js_code = build_js(args.pages, save_name)
+    JS_OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    JS_OUT_PATH.write_text(js_code, encoding="utf-8")
+    shutil.copy2(JS_OUT_PATH, DESKTOP_ASSETS / "build_chapter_09_specimen_l.js")
+    print(f"[OK] Staged assets and wrote {JS_OUT_PATH} ({len(js_code)} bytes, pages={args.pages}, save={save_name})")
+    if args.stage_only:
+        return
+
+    run_affinity_mcp(js_code, render_previews=(not args.no_previews))
+
+
+if __name__ == "__main__":
+    main()

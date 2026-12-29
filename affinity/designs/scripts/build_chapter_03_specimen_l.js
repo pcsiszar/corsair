@@ -22,7 +22,7 @@ const { LTRB } = require('/documentproperties.js');
 const { File } = require('/fs.js');
 
 const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_generated_assets/ast/03_classes.json').toString());
-const START_FOLIO = 37;
+const START_FOLIO = 39;
 const PAGE_COUNT = 29;
 
 // Note: Do not call d.close() on previously open documents, as Affinity's GUI can block on a close/save prompt.
@@ -1376,6 +1376,6 @@ for (const tf of trackedFrames) {
 console.log('TOTAL_OVERFLOWS=' + overflowCount);
 
 console.log('SESSION_UUID=' + doc.sessionUuid);
-const savePath = Application.userDesktopPath + '/03_Classes_1797406277126.afpub';
+const savePath = Application.userDesktopPath + '/03_Classes_1798443906149.afpub';
 doc.saveAs(savePath);
 console.log('SAVED=' + savePath);

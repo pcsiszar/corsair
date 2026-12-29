@@ -26,7 +26,7 @@ const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_gene
 const INTERLUDE_ROMAN = 'INTERLUDE IV';
 const INTERLUDE_TITLE = 'Space Tourism';
 const RUNNING_TITLE   = 'Interlude — ' + INTERLUDE_TITLE;
-const START_FOLIO = 191;
+const START_FOLIO = 159;
 const PAGE_COUNT = 11;
 
 // Note: Do not call d.close() on previously open documents, as Affinity's GUI can block on a close/save prompt.
@@ -381,6 +381,6 @@ console.log('FINAL_FRAME_OVERFLOW=' + lastOv);
 console.log('TOTAL_OVERFLOWS=' + overflowCount);
 
 console.log('SESSION_UUID=' + doc.sessionUuid);
-const savePath = Application.userDesktopPath + '/09b_Interlude_Space_Tourism_1797409618378.afpub';
+const savePath = Application.userDesktopPath + '/09b_Interlude_Space_Tourism_1798544985478.afpub';
 doc.saveAs(savePath);
 console.log('SAVED=' + savePath);

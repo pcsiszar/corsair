@@ -1431,13 +1431,13 @@ def run_affinity_mcp(js_code: str, render_previews: bool = True) -> dict:
     return {"used_pages": used_pages, "overflows": overflows, "output": output}
 
 
-PAGE_COUNT_DEFAULT = 16
+PAGE_COUNT_DEFAULT = 15
 
 
 def build_js(page_count: int, save_name: str) -> str:
     return (
         JS_TEMPLATE
-        .replace("__START_FOLIO__", "81")
+        .replace("__START_FOLIO__", "85")
         .replace("__PAGE_COUNT__", str(page_count))
         .replace("__SAVE_NAME__", save_name)
     )
@@ -1447,7 +1447,7 @@ def main():
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage-only", action="store_true", help="Stage assets and write JS script without running Affinity MCP.")
-    ap.add_argument("--pages", type=int, default=PAGE_COUNT_DEFAULT, help="Page count for Chapter 5 (starts at folio 81).")
+    ap.add_argument("--pages", type=int, default=PAGE_COUNT_DEFAULT, help="Page count for Chapter 5 (starts at folio 85).")
     ap.add_argument("--no-previews", action="store_true", help="Run layout pass without rendering spread previews (for exact page sizing).")
     args = ap.parse_args()
 

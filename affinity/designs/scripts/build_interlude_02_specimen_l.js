@@ -26,7 +26,7 @@ const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_gene
 const INTERLUDE_ROMAN = 'INTERLUDE II';
 const INTERLUDE_TITLE = 'Post War Head- and Heartaches';
 const RUNNING_TITLE   = 'Interlude — ' + INTERLUDE_TITLE;
-const START_FOLIO = 67;
+const START_FOLIO = 69;
 const PAGE_COUNT = 7;
 
 // Note: Do not call d.close() on previously open documents, as Affinity's GUI can block on a close/save prompt.
@@ -381,6 +381,6 @@ console.log('FINAL_FRAME_OVERFLOW=' + lastOv);
 console.log('TOTAL_OVERFLOWS=' + overflowCount);
 
 console.log('SESSION_UUID=' + doc.sessionUuid);
-const savePath = Application.userDesktopPath + '/03b_Interlude_Post_War_1797409610707.afpub';
+const savePath = Application.userDesktopPath + '/03b_Interlude_Post_War_1798445296163.afpub';
 doc.saveAs(savePath);
 console.log('SAVED=' + savePath);

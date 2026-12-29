@@ -23,7 +23,7 @@ const { File } = require('/fs.js');
 
 const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_generated_assets/ast/02_characters.json').toString());
 const START_FOLIO = 23;
-const PAGE_COUNT = 14;
+const PAGE_COUNT = 16;
 
 for (const d of Array.from(Document.all)) {
     try { d.close(); } catch (e) {}
@@ -1466,6 +1466,6 @@ for (const tf of trackedFrames) {
 console.log('TOTAL_OVERFLOWS=' + overflowCount);
 
 console.log('SESSION_UUID=' + doc.sessionUuid);
-const savePath = Application.userDesktopPath + '/02_Characters_1797328104867.afpub';
+const savePath = Application.userDesktopPath + '/02_Characters_1798443905658.afpub';
 doc.saveAs(savePath);
 console.log('SAVED=' + savePath);

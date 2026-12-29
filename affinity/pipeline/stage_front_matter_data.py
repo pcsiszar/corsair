@@ -197,6 +197,15 @@ def build_manifest_toc() -> list:
                     "label": f"Interlude — {e['title']}",
                     "page": str(page_cursor),
                 })
+        elif etype == "appendix":
+            part_name = e.get("part", "Back Matter")
+            if current_group is None or current_group["part_title"] != part_name:
+                current_group = {"part_title": part_name, "items": []}
+                groups.append(current_group)
+            current_group["items"].append({
+                "label": f"Appendix: {e['title']}",
+                "page": str(page_cursor),
+            })
         page_cursor += pages
 
     return groups
