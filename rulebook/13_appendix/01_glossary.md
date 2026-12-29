@@ -166,6 +166,7 @@ This glossary collects the mechanical rules terminology and public setting vocab
 ### P
 
 * **Patience:** Ticking round deadline (`1–2 rounds`) in a **Social Interaction**; reaching `0` before clearing **Determination** and landing the final Hit ends talks or triggers hostilities.
+* **Perilous Terrain:** Dangerous 4m tactical map spaces defined by a **Trigger** (**Contact:** triggers on entry and once/round at the start of the occupant's side's Turn; **Exposure:** safe to sprint through, triggers once/round at the start of the occupant's side's Turn) and an **Effect** (Damaging, Displacing, or Stressing `Rating 3–6` Success Tests Contestable for `1 AP`, passive `1–3 Downgrades`, or `1–2` **Sustained Blocker** Hits). Can be bypassed by matching protective gear or cleared via a `1 AP` Simple Test.
 * **Pilot:** Exodrone-linked MANTLE class (**Power**, **Speed**, **Precision**) fighting in **Attached** or **Detached Mode** powered by **Batteries** (`10` max).
 * **Place to Place:** Mid-level exploration pacing (`1 round = ~15–30 minutes` to hours, `3 AP` per actor) used for investigations, infiltration, Short Rests, and macro manhunts.
 * **Player Turn:** Opening turn of every round; players act in any order until spending **2+ AP** and resolving their current action.

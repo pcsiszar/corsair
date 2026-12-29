@@ -23,7 +23,7 @@ const { File } = require('/fs.js');
 
 const AST = JSON.parse(File.readAll(Application.userDesktopPath + '/corsair_generated_assets/ast/04_combat.json').toString());
 const START_FOLIO = 77;
-const PAGE_COUNT = 3;
+const PAGE_COUNT = 8;
 
 // Note: Do not call d.close() on previously open documents, as Affinity's GUI can block on a close/save prompt.
 
@@ -317,6 +317,47 @@ function addH4BlazeTag(sp, x, y, rawTitle, label, h = 46, baseFontSize = 22.0) {
     return h;
 }
 
+function parseCellRuns(raw) {
+    const runs = [];
+    const re = /(\*\*\*[^*]+\*\*\*|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g;
+    let pos = 0, m;
+    while ((m = re.exec(raw)) !== null) {
+        if (m.index > pos) runs.push({ style: 'regular', text: raw.slice(pos, m.index) });
+        const tok = m[0];
+        if (tok.startsWith('***')) runs.push({ style: 'bold_italic', text: tok.slice(3, -3) });
+        else if (tok.startsWith('**')) runs.push({ style: 'bold', text: tok.slice(2, -2) });
+        else if (tok.startsWith('*')) runs.push({ style: 'italic', text: tok.slice(1, -1) });
+        else if (tok.startsWith('`')) runs.push({ style: 'mono', text: tok.slice(1, -1) });
+        pos = m.index + tok.length;
+    }
+    if (pos < raw.length) runs.push({ style: 'regular', text: raw.slice(pos) });
+    return runs;
+}
+
+const TABLE_STYLES = {
+    regular:    mkG(fontBody, 29.0, colBodyInk),
+    bold:       mkG(fontBodyBold, 29.0, colHull),
+    italic:     mkG(fontBodyItal, 30.0, colBodyInk),
+    boldItalic: mkG(fontBodyBold, 29.0, colCobalt),
+    mono:       mkG(fontMonoBold, 26.0, colOrangeDeep),
+};
+
+const ONE_COL_TABLE_STYLES = {
+    regular:    mkG(fontBody, 26.5, colBodyInk),
+    bold:       mkG(fontBodyBold, 26.5, colHull),
+    italic:     mkG(fontBodyItal, 27.5, colBodyInk),
+    boldItalic: mkG(fontBodyBold, 26.5, colCobalt),
+    mono:       mkG(fontMonoBold, 24.5, colOrangeDeep),
+};
+
+const CALLOUT_LIGHT_STYLES = {
+    regular:    mkG(fontBody, 31.5, colBodyInk),
+    bold:       mkG(fontBodyBold, 31.5, colHull),
+    italic:     mkG(fontBodyItal, 32.5, colBodyInk),
+    boldItalic: mkG(fontBodyBold, 31.5, colCobalt),
+    mono:       mkG(fontMonoBold, 28.0, colOrangeDeep),
+};
+
 const DATAPAD_EX_STYLES = {
     regular:    mkG(fontBody, 29.5, colBodyInk),
     bold:       mkG(fontBodyBold, 29.5, colOrangeDeep),
@@ -570,9 +611,9 @@ function renderListBlock(blk) {
         const prefix = (blk.ordered && !isSub)
             ? `${String(topNum).padStart(2, '0')}. `
             : (isSub ? '▪  ' : (hasMechIcon ? '' : '◈  '));
-        const cpl = Math.max(42, Math.floor(56 * ((COL_W - indentPx) / COL_W)));
+        const cpl = Math.max(40, Math.floor(52 * ((COL_W - indentPx) / COL_W)));
         const totalLines = estimateLines(prefix + item.text, cpl);
-        const estH = Math.ceil(totalLines * lineH + 8);
+        const estH = Math.ceil(totalLines * lineH + 14);
         const afterGap = (idx === blk.items.length - 1 ? 16 : 8);
 
         const nextItem = blk.items[idx + 1];
@@ -765,6 +806,243 @@ function renderOneColDatapadExample(rawTitle, childBlocks) {
     curY += usedH + 20;
 }
 
+function renderOneColTable(tblBlk) {
+    const numCols = tblBlk.headers.length;
+    let colWidths;
+    if (numCols === 4) {
+        if (/trigger/i.test(tblBlk.headers[1] || '')) {
+            const w0 = 215;
+            const w1 = 140;
+            const w2 = 290;
+            colWidths = [w0, w1, w2, COL_W - w0 - w1 - w2];
+        } else {
+            const w0 = 215;
+            const w1 = 185;
+            const w2 = 185;
+            colWidths = [w0, w1, w2, COL_W - w0 - w1 - w2];
+        }
+    } else if (numCols === 3) {
+        colWidths = [290, 260, COL_W - 550];
+    } else {
+        const eq = Math.floor(COL_W / numCols);
+        colWidths = Array(numCols).fill(eq);
+        colWidths[numCols - 1] = COL_W - eq * (numCols - 1);
+    }
+
+    const hasWrappedHead = tblBlk.headers.some((h, ci) => estimateLines((h || '').toUpperCase(), Math.max(8, Math.floor((colWidths[ci] - 24) / 13.5))) > 1);
+    const headH = hasWrappedHead ? 78 : 62;
+    const rowHeights = tblBlk.rows.map(row => {
+        let maxLines = 1;
+        row.forEach((cell, cIdx) => {
+            const clean = (cell || '').replace(/[*`]/g, '');
+            const icons = (cIdx === 0) ? getMechanicIconsForText(clean) : [];
+            const iconReserve = icons.length ? (icons.length * 32 + 12) : 0;
+            const cpl = Math.max(8, Math.floor((colWidths[cIdx] - 28 - iconReserve) / 13.5));
+            maxLines = Math.max(maxLines, estimateLines(clean, cpl));
+        });
+        return Math.max(66, Math.ceil(maxLines * 35.0 + 28));
+    });
+    const tableH = headH + rowHeights.reduce((a, b) => a + b, 0);
+
+    if (curY > curCol().topY + 12) curY += 8;
+    ensureSpace(tableH + 18);
+    const c = curCol();
+    setSpread(c.sp);
+
+    const shadowBase = addRect(c.sp, c.x, curY, COL_W, tableH, colWhite);
+    applyDropShadow(shadowBase, colHull, 0.16, 18.0, 8.0, -0.85);
+
+    addRect(c.sp, c.x, curY, COL_W, headH, makeLinearGrad(c.x, curY, COL_W, headH, colHull, colCobalt));
+    let cx = c.x;
+    for (let ci = 0; ci < numCols; ci++) {
+        const sbH = StoryBuilder.create(); sbH.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sbH.setGlyphAtts(mkG(fontDisplayBold, 21.5, colWhite, 0.03));
+        sbH.setParagraphAtts(mkP(0, 0, 1.15));
+        sbH.addText(tblBlk.headers[ci].toUpperCase());
+        addFrame(c.sp, cx + 12, curY + (hasWrappedHead ? 13 : 17), colWidths[ci] - 24, hasWrappedHead ? 56 : 34, sbH, null);
+        cx += colWidths[ci];
+    }
+
+    let ry = curY + headH;
+    tblBlk.rows.forEach((row, rIdx) => {
+        const rh = rowHeights[rIdx];
+        const bg = rIdx % 2 === 0 ? colCardGlass : colIceTint;
+        addRect(c.sp, c.x, ry, COL_W, rh, bg, colBorder, 1.0);
+        cx = c.x;
+        for (let ci = 0; ci < numCols; ci++) {
+            const rawCell = row[ci] || '';
+            const cleanCell = rawCell.replace(/[*`]/g, '');
+            const icons = (ci === 0) ? getMechanicIconsForText(cleanCell) : [];
+            let padR = 12;
+            if (icons.length > 0) {
+                const icSz = 28;
+                const icGap = 6;
+                const totalIcW = icons.length * icSz + (icons.length - 1) * icGap;
+                let ix = cx + colWidths[ci] - 12 - totalIcW;
+                for (const k of icons) {
+                    if (ICONS[k]) addImage(c.sp, ix, ry + 16, icSz, icSz, ICONS[k]);
+                    ix += icSz + icGap;
+                }
+                padR = totalIcW + 18;
+            }
+            const sbC = StoryBuilder.create(); sbC.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+            sbC.setParagraphAtts(mkP(0, 0, 1.28));
+            appendRuns(sbC, parseCellRuns(rawCell), ONE_COL_TABLE_STYLES);
+            addFrame(c.sp, cx + 12, ry + 14, colWidths[ci] - 12 - padR, rh - 18, sbC, `Tbl1C_${++frameSeq}`);
+            cx += colWidths[ci];
+        }
+        ry += rh;
+    });
+
+    addRect(c.sp, c.x, curY + headH - 2, COL_W, 3.5, colOrange);
+    addRect(c.sp, c.x, curY, COL_W, tableH, null, colCobalt, 2.0);
+    curY = ry + 22;
+}
+
+let inEndSummaryZone = false;
+let summaryY = COL_TOP_Y;
+
+function renderEndOfChapterSummaryTable(headingTitle, tblBlk) {
+    const numCols = tblBlk.headers.length;
+    const colWidths = numCols === 4
+        ? [420, 260, 380, CONTENT_W - 420 - 260 - 380]
+        : [440, 440, CONTENT_W - 880];
+    const headH = 68;
+    const bannerH = headingTitle ? 72 : 0;
+    const bannerGap = headingTitle ? 16 : 0;
+
+    const rowHeights = tblBlk.rows.map(row => {
+        let maxLines = 1;
+        row.forEach((cell, cIdx) => {
+            const clean = (cell || '').replace(/[*`]/g, '');
+            const icons = (cIdx === 0) ? getMechanicIconsForText(clean) : [];
+            const iconReserve = icons.length ? (icons.length * 38 + 18) : 0;
+            const cpl = Math.max(14, Math.floor((colWidths[cIdx] - 40 - iconReserve) / 14.5));
+            maxLines = Math.max(maxLines, estimateLines(clean, cpl));
+        });
+        return Math.max(72, Math.ceil(maxLines * 38.0 + 30));
+    });
+    const tableH = headH + rowHeights.reduce((a, b) => a + b, 0);
+    const totalBlockH = bannerH + bannerGap + tableH;
+
+    let c = curCol();
+    if (!inEndSummaryZone) {
+        inEndSummaryZone = true;
+        if (c.col === 2) {
+            summaryY = Math.max(pageCol1EndY[c.page] || c.topY, curY) + 34;
+        } else {
+            summaryY = (curY <= c.topY + 20) ? c.topY : (curY + 34);
+        }
+    }
+
+    if (summaryY + totalBlockH > c.botY) {
+        if (c.col === 1) nextCol();
+        nextCol();
+        c = curCol();
+        summaryY = COL_TOP_Y;
+    }
+
+    const pageX = (c.col === 1) ? c.x : (c.x - COL_W - COL_GAP);
+    setSpread(c.sp);
+
+    let y = summaryY;
+    if (headingTitle) {
+        y += addH2Banner(c.sp, pageX, y, CONTENT_W, headingTitle, `TblH_${++frameSeq}`, bannerH, 32) + bannerGap;
+    }
+
+    const shadowBase = addRect(c.sp, pageX, y, CONTENT_W, tableH, colWhite);
+    applyDropShadow(shadowBase, colHull, 0.16, 20.0, 10.0, -0.85);
+
+    addRect(c.sp, pageX, y, CONTENT_W, headH, makeLinearGrad(pageX, y, CONTENT_W, headH, colHull, colCobalt));
+    let cx = pageX;
+    for (let ci = 0; ci < numCols; ci++) {
+        const sbH = StoryBuilder.create(); sbH.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+        sbH.setGlyphAtts(mkG(fontDisplayBold, 25, colWhite, 0.05));
+        sbH.setParagraphAtts(mkP(0, 0, 1.15));
+        sbH.addText(tblBlk.headers[ci].toUpperCase());
+        addFrame(c.sp, cx + 20, y + 19, colWidths[ci] - 40, 38, sbH, null);
+        cx += colWidths[ci];
+    }
+
+    let ry = y + headH;
+    tblBlk.rows.forEach((row, rIdx) => {
+        const rh = rowHeights[rIdx];
+        const bg = rIdx % 2 === 0 ? colCardGlass : colIceTint;
+        addRect(c.sp, pageX, ry, CONTENT_W, rh, bg, colBorder, 1.0);
+        cx = pageX;
+        for (let ci = 0; ci < numCols; ci++) {
+            const rawCell = row[ci] || '';
+            const cleanCell = rawCell.replace(/[*`]/g, '');
+            const icons = (ci === 0) ? getMechanicIconsForText(cleanCell) : [];
+            let padR = 18;
+            if (icons.length > 0) {
+                const icSz = 34;
+                const icGap = 8;
+                const totalIcW = icons.length * icSz + (icons.length - 1) * icGap;
+                let ix = cx + colWidths[ci] - 18 - totalIcW;
+                for (const k of icons) {
+                    if (ICONS[k]) addImage(c.sp, ix, ry + 15, icSz, icSz, ICONS[k]);
+                    ix += icSz + icGap;
+                }
+                padR = totalIcW + 28;
+            }
+            const sbC = StoryBuilder.create(); sbC.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+            sbC.setParagraphAtts(mkP(0, 0, 1.30));
+            appendRuns(sbC, parseCellRuns(rawCell), TABLE_STYLES);
+            addFrame(c.sp, cx + 20, ry + 16, colWidths[ci] - 20 - padR, rh - 22, sbC, `TblC_${++frameSeq}`);
+            cx += colWidths[ci];
+        }
+        ry += rh;
+    });
+
+    addRect(c.sp, pageX, y + headH - 2, CONTENT_W, 4.0, colOrange);
+    addRect(c.sp, pageX, y, CONTENT_W, tableH, null, colCobalt, 2.0);
+
+    summaryY = ry + 34;
+    curY = summaryY;
+}
+
+function calcCalloutHeight(blk) {
+    const paras = blk.paragraphs || [];
+    let totalLines = 0;
+    for (const pRuns of paras) {
+        totalLines += estimateLines(pRuns.map(r => r.text).join(''), 49);
+    }
+    const textH = Math.ceil((blk.title ? 44 : 0) + totalLines * 44.0 + Math.max(0, paras.length - 1) * 14 + 20);
+    return { textH, boxH: textH + 52 };
+}
+
+function renderCalloutBlock(blk) {
+    const paras = blk.paragraphs || [];
+    const { textH, boxH } = calcCalloutHeight(blk);
+    const padTop = 26;
+
+    ensureSpace(boxH + 22);
+    const c = curCol();
+    setSpread(c.sp);
+
+    const bg = addRect(c.sp, c.x, curY, COL_W, boxH, colCardGlass);
+    applyDropShadow(bg, colHull, 0.12, 16.0, 6.0, -0.85);
+    addRect(c.sp, c.x, curY, 10, boxH, colCobalt);
+    addRect(c.sp, c.x + 10, curY, COL_W - 10, 2.0, colBorder);
+    addRect(c.sp, c.x + 10, curY + boxH - 2.0, COL_W - 10, 2.0, colBorder);
+
+    const sb = StoryBuilder.create(); sb.setToFrameTextDefaultStyle(doc.dpi, doc.format);
+    if (blk.title) {
+        sb.setGlyphAtts(mkG(fontHeroBold, 24, colCobalt, 0.03));
+        sb.setParagraphAtts(mkP(0, 10, 1.15));
+        sb.addText(blk.title.toUpperCase());
+        sb.addParagraphBreak();
+    }
+    paras.forEach((pRuns, pIdx) => {
+        sb.setParagraphAtts(mkP(0, pIdx === paras.length - 1 ? 0 : 14, 1.35));
+        appendRuns(sb, pRuns, CALLOUT_LIGHT_STYLES);
+        if (pIdx < paras.length - 1) sb.addParagraphBreak();
+    });
+    addFrame(c.sp, c.x + 36, curY + padTop, COL_W - 64, textH, sb, `Callout_${++frameSeq}`);
+    curY += boxH + 22;
+}
+
 function estimateListMinKeepH(listBlk) {
     if (!listBlk || !listBlk.items || !listBlk.items.length) return 150;
     const l0 = Math.min(3, estimateLines('◈  ' + listBlk.items[0].text, 48));
@@ -811,6 +1089,9 @@ for (let sIdx = 0; sIdx < AST.sections.length; sIdx++) {
         const nextBlk = blocks[i + 1] || null;
 
         if (blk.type === 'thematic_break') {
+            if (nextBlk && nextBlk.type === 'heading' && /^summary:/i.test(nextBlk.text.trim())) {
+                continue;
+            }
             if (curY > curCol().topY + 40 && curY < curCol().botY - 120) {
                 addRect(curCol().sp, curCol().x, curY + 4, COL_W, 2.0, colBorder);
                 addRect(curCol().sp, curCol().x, curY + 3, 120, 4.0, colOrange);
@@ -821,6 +1102,13 @@ for (let sIdx = 0; sIdx < AST.sections.length; sIdx++) {
 
         if (blk.type === 'heading') {
             if (blk.level === 1 && sIdx === 0) continue;
+
+            // End-of-Chapter Full-Width Summary Tables
+            if (/^summary:/i.test(blk.text.trim()) && nextBlk && nextBlk.type === 'table') {
+                renderEndOfChapterSummaryTable(blk.text, nextBlk);
+                i++;
+                continue;
+            }
 
             // Play Examples -> 1-Col 3-Sliced Ruggedized Datapad!
             const isPlayExample = (blk.level >= 3 && /\bexample\b/i.test(blk.text));
@@ -840,30 +1128,19 @@ for (let sIdx = 0; sIdx < AST.sections.length; sIdx++) {
 
             const nextMinH = estimateBlockMinKeepH(blocks, i + 1);
             if (blk.level <= 2) {
-                const upTitle = blk.text.trim().toUpperCase();
-                // Keep CQC cleanly at top of Page 3 Col 1 and Cover at top of Page 3 Col 2
-                if (upTitle.startsWith('CLOSE QUARTERS COMBAT') && curCol().pageIdx === 2 && curCol().col === 2) {
-                    nextCol();
-                } else if (upTitle === 'COVER' && curCol().pageIdx === 3 && curCol().col === 1) {
-                    nextCol();
-                } else {
-                    if (curY > curCol().topY + 20) curY += 16;
-                    ensureSpace(76 + 18 + Math.max(nextMinH, 280) + 20);
-                }
+                if (curY > curCol().topY + 20) curY += 16;
+                ensureSpace(76 + 18 + Math.max(nextMinH, 280) + 20);
                 const c = curCol();
                 setSpread(c.sp);
                 curY += addH2Banner(c.sp, c.x, curY, COL_W, blk.text, `H2_${++frameSeq}`, 76, 35) + 18;
                 continue;
             }
             if (blk.level === 3) {
-                const upTitle = blk.text.trim().toUpperCase();
-                // Keep Outnumbering intact at top of Page 2 Col 2
-                if (upTitle === 'OUTNUMBERING' && curCol().pageIdx === 2 && curCol().col === 1 && curY > curCol().botY - 650) {
+                if (/GM TURN 2/i.test(blk.text) && curCol().page === 84 && curCol().col === 1) {
                     nextCol();
-                } else {
-                    if (curY > curCol().topY + 20) curY += 12;
-                    ensureSpace(58 + 16 + nextMinH + 14);
                 }
+                if (curY > curCol().topY + 20) curY += 12;
+                ensureSpace(58 + 16 + nextMinH + 14);
                 const c = curCol();
                 setSpread(c.sp);
                 curY += addH3BlazeBanner(c.sp, c.x, curY, COL_W, blk.text, `H3_${++frameSeq}`, 58, 26.5) + 16;
@@ -877,6 +1154,15 @@ for (let sIdx = 0; sIdx < AST.sections.length; sIdx++) {
                 curY += addH4BlazeTag(c.sp, c.x, curY, blk.text, `H4_${++frameSeq}`, 46, 22.0) + 12;
                 continue;
             }
+        }
+
+        if (blk.type === 'callout') {
+            renderCalloutBlock(blk);
+            continue;
+        }
+        if (blk.type === 'table') {
+            renderOneColTable(blk);
+            continue;
         }
 
         if (blk.type === 'paragraph') {
@@ -905,12 +1191,12 @@ console.log('USED_PAGES=' + curCol().pageIdx);
 // Closing Winged Split Corsair Star ornament centered cleanly in remaining space on final page
 {
     const c = curCol();
-    const maxUsedY = (c.col === 2) ? Math.max(pageCol1EndY[c.page] || c.topY, curY) : curY;
+    const maxUsedY = inEndSummaryZone ? summaryY : ((c.col === 2) ? Math.max(pageCol1EndY[c.page] || c.topY, curY) : curY);
     const remH = c.botY - maxUsedY;
     if (remH >= 250) {
         setSpread(c.sp);
         const pageX = (c.col === 1) ? c.x : (c.x - COL_W - COL_GAP);
-        const fullSpan = (c.col === 2);
+        const fullSpan = inEndSummaryZone || (c.col === 2);
         const ox = fullSpan ? pageX : c.x;
         const ow = fullSpan ? CONTENT_W : COL_W;
         const oy = maxUsedY + Math.round((remH - 200) / 2);
@@ -940,6 +1226,6 @@ for (const tf of trackedFrames) {
 console.log('TOTAL_OVERFLOWS=' + overflowCount);
 
 console.log('SESSION_UUID=' + doc.sessionUuid);
-const savePath = Application.userDesktopPath + '/04_Combat_1797407182487.afpub';
+const savePath = Application.userDesktopPath + '/04_Combat_1798541551448.afpub';
 doc.saveAs(savePath);
 console.log('SAVED=' + savePath);

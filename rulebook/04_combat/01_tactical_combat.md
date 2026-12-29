@@ -206,6 +206,59 @@ In the middle of Moment-to-Moment combat, an ally in the same or an adjacent spa
 
 ---
 
+## Perilous Terrain
+
+Not every threat on a battlefield is holding a rifle. Ruptured fuel lines, exposed high-voltage junctions, venting steam manifolds, spilled industrial acids, unshielded reactor leaks, and choking chemical clouds can turn a routine breach into a lethal puzzle. Alongside **Difficult Terrain** and **Cover**, the Game Master can mark specific 4-meter spaces on the battle map as **Perilous Terrain**—active environmental zones that punish careless footing and reward clever positioning, **Push Effects**, and tactical countermeasures.
+
+Every **Perilous Terrain** space is defined by two traits: its **Trigger** (when it affects creatures in the space) and its **Effect** (what happens when it triggers).
+
+### Trigger Types: Contact vs. Exposure
+
+Because *Corsair* alternates between **Player Turns** and **GM Turns** within a single combat round, Perilous Terrain uses two distinct trigger timings so that lingering in a dangerous space is genuinely risky without double-triggering multiple times in the same round:
+
+* **Contact Terrain (Enter or Start):** Immediate physical dangers such as open fuel fires, live electrical arcs, pressurized steam jets, corrosive puddles, or tangled razor wire. A Contact space triggers **immediately whenever a creature enters the space** (whether voluntarily or forced inside by a **Push Effect** or shove), and also triggers **once per Round at the start of that creature's side's Turn** if the creature is already inside the space.
+* **Exposure Terrain (Start Only):** Accumulating environmental threats such as radiation pockets, toxic gas clouds, cryo-leaks, strobing floodlights, or low-oxygen vents. Creatures can safely sprint *through* an Exposure space during a movement action without triggering it. However, if a creature is inside the space **at the start of its side's Turn**, the Exposure terrain triggers (**once per Round** per creature). Ending your turn inside an Exposure space—or getting shoved into one during the opposing side's turn—means you will absorb its effect the moment control passes back to your side.
+
+*(A creature can only suffer a given space's start-of-turn trigger once per Round, regardless of how many Player Turns or GM Turns occur during that Round. Entering a **Contact** space multiple times in a single round—such as getting knocked back in—triggers it each time you enter.)*
+
+### Perilous Terrain Effects
+
+Perilous Terrain is not limited to raw damage. A single space can inflict physical harm, disrupt vision and aim, lock down movement or electronics, or shove combatants across the deck. When placing Perilous Terrain on a map, the Game Master assigns one (or a combination) of the following Effects:
+
+* **Damaging (Rating 3–6):** The terrain rolls a pure **Success Test** using its **Rating** (typically **3** for minor burns or shocks, **4–5** for serious industrial fires or acid baths, and **6** for extreme lethal zones), following the same resolution as an **Ordnance** Area Attack. Extra **Hits** (`8+`) can be spent on **Crit Effects** (`+2` damage per Hit) for severe or unstable terrain. Affected creatures may spend **1 AP** to **Contest** their own personal copy of the roll (for example, rolling **Agility** to leap clear of an electrical arc or **Strength** to brace against a steam blast); eliminating all `8+` dice avoids the damage completely. Physical, thermal, and electrical damage is reduced by **Protection** as normal, while **Unmitigated** dangers—such as hard radiation, inhaled toxins, or vacuum exposure—bypass standard armor Protection unless the creature wears sealed environmental gear.
+* **Downgrading (1–3 Downgrades):** Dense smoke, blinding steam, slick hydraulic oil, or disorienting strobe flares impose **1 to 3 Downgrades** on specific tests—such as ranged attacks, **Agility** movement rolls, or vision-based **Instinct** tests—while the creature occupies the space (or until the end of the current turn if triggered on Contact).
+* **Blocking (Sustained Blocker 1–2):** Sticky fire-suppressant foam, tangled cables, intense electromagnetic interference, or thick particulate static acts as a **Sustained Blocker** (`1` or `2` set-aside Hits) against a designated action type—such as moving out of the space, firing guided or electronic gear, or maintaining a comm link. Because the terrain itself sustains the effect, the set-aside Hits reset for each affected action until the creature leaves the space or clears the terrain.
+* **Displacing (Rating 3–6):** Venting airlocks, high-pressure water mains, or heavy exhaust fans roll a **Rating (3–6) Success Test** (Contestable for **1 AP**, typically with **Strength** or **Agility**). For each surviving **Hit** (`8+`), the creature is pushed **4 meters (1 space)** in the terrain's fixed direction. If solid terrain blocks the push, the creature slams into the obstacle and suffers physical damage equal to the test's **Success Points** (reduced by Protection as normal), just like a non-attack movement shove.
+* **Stressing (Rating 3–6):** Deafening hull-breach klaxons, claustrophobic collapsing ceilings, or nerve-jangling industrial resonance roll a **Rating (3–6) Success Test** (Contestable for **1 AP** with **Willpower** or **Instinct**), inflicting **Light Stress** equal to the highest remaining die on the creature's **Mental Condition Tracks** (bypassing physical Protection).
+
+### Reference: Sample Perilous Terrain
+
+| Terrain Example | Trigger | Effect & Rating | Countermeasure / Notes |
+| :--- | :---: | :--- | :--- |
+| **Burning Fuel Slick** | Contact | Damaging (`Rating 4`), physical thermal | Reduced by Protection; extinguished by foam or venting atmosphere. |
+| **Exposed Power Junction** | Contact | Damaging (`Rating 5`) + `1 Downgrade` to electronics | Reduced by Protection; disabled at breaker panel (`1 AP`, **Knowledge**). |
+| **Pressurized Steam Vent** | Contact | Damaging (`Rating 4`) + `2 Downgrades` (vision) | Shut off via manifold valve (`1 AP`, **Strength** or **Finesse**). |
+| **Toxic Coolant Leak** | Exposure | Damaging (`Rating 4`, Unmitigated) | Bypassed by `Environmental Immunity` (**Vacuum / Thermal Hazard Suit**). |
+| **Magnetic Coil Discharge** | Exposure | Sustained Blocker (`1 Hit` vs firearms & comms) | Affects electronic sights and links; purely mechanical gear ignores it. |
+| **Venting Cargo Airlock** | Exposure | Displacing (`Rating 5`, toward outer hatch) | Magnetic boots or tethers grant **+2 Upgrades** on Contest rolls. |
+
+### Countermeasures & Clearing Terrain
+
+Perilous Terrain is meant to be interacted with, not just endured. Operatives can turn the environment to their advantage or neutralize it outright:
+
+* **Protective Gear:** Equipment with matching defensive properties bypasses relevant terrain automatically. For example, a **Vacuum / Thermal Hazard Suit** (`Environmental Immunity`) renders its wearer immune to extreme heat, cold, atmospheric toxins, and vacuum tiles.
+* **Disabling & Clearing (`1 AP`):** A character in an adjacent or matching space who has a sensible narrative method—turning a shutoff wheel, flipping a breaker, welding a ruptured pipe, or tossing a fire-suppression canister—can spend **1 AP** to make a **Simple Test** (typically **Knowledge**, **Finesse**, or **Strength**). A single Hit shuts down or clears the Perilous Terrain in that space (or reduces its Rating/Blocker strength on larger multi-space zones at the GM's discretion).
+* **Weaponizing the Map:** Shoving or pushing a hostile combatant into a **Contact** space triggers its effect immediately—making **Push Effects**, melee shoves, and choke-point positioning devastating tools in cramped ship corridors and industrial bays.
+
+> #### Example: Navigating Perilous Terrain
+> During a warrant raid inside a **Port Zenith** refinery bay, the GM marks two adjacent spaces near a ruptured manifold: a **Burning Fuel Slick** (**Contact**, Damaging `Rating 4`) and a drifting **Toxic Coolant Cloud** (**Exposure**, Damaging `Rating 4`, Unmitigated).
+>
+> **Tessa** needs to reach the manifold shutoff valve on the far side of the **Toxic Coolant Cloud**. She spends **1 AP** to move (`Agility 4`), sprinting straight through the Exposure space and ending her move in the clear space beside the valve. Because **Exposure** terrain only triggers if you are still inside it at the start of your side's Turn, Tessa passes through safely with no roll.
+>
+> Meanwhile, **Jax** is locked in melee with an **Iron Fang** bruiser right next to the **Burning Fuel Slick**. Jax hits with his **Boarding Axe** and spends `1 Hit` from his Success Roll on a **Push Effect**, driving the bruiser `4 meters` into the burning fuel. Because the slick is **Contact** terrain, it triggers immediately: the GM rolls `Rating 4` (`4d10`), getting `[9, 6, 4, 2]`. The bruiser has already spent all his AP this round and cannot **Contest**, taking `9` thermal damage (reduced by his `Protection 2` to `7` net damage). If the bruiser is still standing in the flames when the next GM Turn begins in the following round, the fire will trigger again.
+
+---
+
 ## Combat Walkthrough: The Dockside Warrant Breach
 
 To see how movement, range bands, favored melee pairs, squad volleys, ordnance blasts, and CQC penalties lock together in live play, follow this breach inside Bay 14 of **Port Zenith**, where **Jax**, **Tessa**, and **Silas** execute an ICC seizure warrant against an **Iron Fang** smuggling crew loading illegal coilgun parts.
@@ -286,3 +339,4 @@ With two smugglers down, Silas covering the deck from high overwatch, and Tessa 
 | **Close Quarters (CQC)** | `3` or `2 Downgrades` | Enemy in your space = CQC. **Firing in CQC:** `3 Downgrades`. **Firing into CQC:** `2 Downgrades`. |
 | **Area Attack / Ordnance** | `1 AP` (Success Test) | Shared roll vs all in zone (**Blast X** = `+X` dmg/Hit). Targets Contest vs **personal copy**; **APS** contests shared pool. |
 | **Cover & Protection** | `+1 / +2 / +3` Prot | Light (`12 HP`), Med (`24 HP`), Heavy (`36 HP`) vs outside fire; stacks with Armor + Shield. Triage (`1 AP`) revives unconscious PCs. |
+| **Perilous Terrain** | Contact or Exposure | **Contact:** triggers on entry + once/round at side's Turn start. **Exposure:** start of side's Turn only (safe to sprint through). Rolled `Rating 3–6` Success Test (Contestable `1 AP`), Downgrades (`1–3`), or Sustained Blocker (`1–2`). |
